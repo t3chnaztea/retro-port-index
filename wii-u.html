@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wii U game ports | Retro Port Index</title><meta name="description" content="Sonic CD and Sonic Mania both use Data.rsdk. They look in different folders. Check the paths here.">
+<link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/wii-u.html"><meta property="og:type" content="website">
+<meta property="og:title" content="Wii U game ports | Retro Port Index"><meta property="og:description" content="Sonic CD and Sonic Mania both use Data.rsdk. They look in different folders. Check the paths here.">
+<meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/wii-u.html"><link rel="stylesheet" href="style.css">
+</head><body>
+<header><nav><span><a href="index.html">Tech Nasty / Retro Port Index</a></span><a href="evidence.html">How I rate evidence</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+
+<h1>Wii U ports<span>.</span></h1><p>Sonic CD and Sonic Mania both use Data.rsdk. They look in different folders. Check the paths here.</p>
+<div class="links"><a href="index.html">← All ports</a><a href="evidence.html">Reading the reports</a></div>
+</header><main><section><article id="doom-wii-u" data-kind="Setup" data-system="Wii U" data-ready="no" data-search=" https://github.com/thearst3rd/crispy-doom-u">
+<small>PC → Wii U</small>
+<h2><a href="#doom-wii-u">Doom</a></h2><b>Setup notes only</b>
+<h3>What you need</h3><p>Crispy Doom U and a compatible IWAD. Use sd:/wiiu/apps/crispy-doom-u/wads for game data.</p>
+<h3>What we know</h3><p>The launcher lets you select the base IWAD and optional PWADs. The author reports intermittent music with Freedoom.</p>
+<details><summary>Next test</summary><p>Check audio before and after a level change. Identify the IWAD.</p></details>
+<footer><a href="https://github.com/thearst3rd/crispy-doom-u">thearst3rd ↗</a></footer></article>
+<article id="sonic-cd-wii-u" data-kind="Setup" data-system="Wii U" data-ready="no" data-search=" https://github.com/Clownacy/Sonic-CD-11-Decompilation-Wii-U/releases/tag/wiiu-v1.0">
+<small>2011 remaster → Wii U</small>
+<h2><a href="#sonic-cd-wii-u">Sonic CD</a></h2><b>Setup notes only</b>
+<h3>What you need</h3><p>2011 Data.rsdk on SD at /SonicCD/Data.rsdk.</p>
+<h3>What we know</h3><p>wiiu-v1.0 includes a WUHB build for Aroma. The author says the game will not boot without the data file.</p>
+<details><summary>Next test</summary><p>Check the path before launch. Record the loader and whether the first stage loads.</p></details>
+<footer><a href="https://github.com/Clownacy/Sonic-CD-11-Decompilation-Wii-U/releases/tag/wiiu-v1.0">Clownacy ↗</a></footer></article>
+<article id="sonic-mania-wii-u" data-kind="Setup" data-system="Wii U" data-ready="no" data-search=" https://github.com/Clownacy/Sonic-Mania-Decompilation-Wii-U/releases/tag/v1.0.7">
+<small>2017 game → Wii U</small>
+<h2><a href="#sonic-mania-wii-u">Sonic Mania</a></h2><b>Setup notes only</b>
+<h3>What you need</h3><p>Place the game&#x27;s Data.rsdk at /RSDK/v5/Data.rsdk on SD.</p>
+<h3>What we know</h3><p>v1.0.7 can stop at Mod Loading Done if the file is missing. The other Wii U entry uses a different folder.</p>
+<details><summary>Next test</summary><p>Try a clean start without mods. Record whether you reach the first stage.</p></details>
+<footer><a href="https://github.com/Clownacy/Sonic-Mania-Decompilation-Wii-U/releases/tag/v1.0.7">Clownacy ↗</a></footer></article></section><div class="links"><a href="saturn.html">Saturn · 3</a><a href="gamecube.html">GameCube · 3</a><a href="psp.html">PSP · 4</a><a href="vita.html">PS Vita · 10</a><a href="3ds.html">Nintendo 3DS · 9</a><a href="wii-u.html">Wii U · 3</a><a href="switch.html">Switch · 5</a><a href="desktop.html">Desktop · 13</a><a href="portmaster.html">PortMaster · 52</a></div>
+<div class="end">Sources checked 17 December 2026. Reports apply to the builds and hardware named. <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Add a port or report a test</a> · <a href="ports.json">Download JSON</a></div>
+</main></body></html>

@@ -1,0 +1,7 @@
+# Private research and planning
+/research-local/
+/PLAN.md
+/PROPOSAL.md
+/.seo/
+.DS_Store
+__pycache__/
