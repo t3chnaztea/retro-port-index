@@ -56,7 +56,8 @@ th:first-child{width:40%}
 .links a{padding:5px 10px}
 .intro{gap:14px}.intro h1{font-size:1.65rem}
 }
-.scroll{margin-top:24px;max-height:78vh;overflow:auto;overscroll-behavior-x:contain}
+.scroll{margin-top:24px}
+@media (max-width:900px){.scroll{overflow-x:auto;overscroll-behavior-x:contain}}
 .catalog{min-width:760px}
 .catalog th:first-child{width:29%}
 .catalog th:nth-child(2){width:17%}
