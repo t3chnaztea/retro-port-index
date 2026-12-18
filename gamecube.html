@@ -1,23 +1,41 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nintendo GameCube game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Nintendo GameCube games including Cannon Fodder, Mario Kart Arcade GP 2, Quake.">
+<title>Nintendo GameCube game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Nintendo GameCube games including 3D Pinball: Space Cadet, Cannon Fodder, Doom.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/gamecube.html"><meta property="og:type" content="website">
-<meta property="og:title" content="Nintendo GameCube game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Nintendo GameCube games including Cannon Fodder, Mario Kart Arcade GP 2, Quake.">
+<meta property="og:title" content="Nintendo GameCube game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Nintendo GameCube games including 3D Pinball: Space Cadet, Cannon Fodder, Doom.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/gamecube.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/gamecube.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/gamecube.png" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>Nintendo GameCube ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#cannon-fodder-gamecube">Cannon Fodder</a></td><td><a href="https://github.com/rvansoest/fodder-gc">rvansoest</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-gamecube">Quake</a></td><td><a href="https://github.com/niuus/Quake-Wii-GX">niuus</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#mario-kart-arcade-gp-2-gamecube">Mario Kart Arcade GP 2</a></td><td><a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube">t3chnaztea</a></td><td>Console report</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="cannon-fodder-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
+<h1>Nintendo GameCube ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>4</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#3d-pinball-space-cadet-gamecube">3D Pinball: Space Cadet</a></td><td><a href="https://github.com/gameblabla/SpaceCadetPinballGC/releases/tag/1.0">gameblabla</a></td><td>Setup notes</td></tr><tr><td><a href="#cannon-fodder-gamecube">Cannon Fodder</a></td><td><a href="https://github.com/rvansoest/fodder-gc">rvansoest</a></td><td>Setup notes</td></tr><tr><td><a href="#doom-gamecube">Doom</a></td><td><a href="https://github.com/fromdustz/doom_gc">fromdustz</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-gamecube">Quake</a></td><td><a href="https://github.com/niuus/Quake-Wii-GX">niuus</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#jazz-jackrabbit-2-gamecube">Jazz Jackrabbit 2</a></td><td><a href="https://github.com/deathkiller/jazz2">deathkiller</a></td><td>Setup notes</td></tr><tr><td><a href="#mario-kart-arcade-gp-2-gamecube">Mario Kart Arcade GP 2</a></td><td><a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube">t3chnaztea</a></td><td>Console report</td></tr></tbody></table><h2 id="tier-4">Build from source <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#quake-iii-arena-gamecube">Quake III Arena</a></td><td><a href="https://github.com/Mayo1970/ioQuake3-GC">Mayo1970</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="3d-pinball-space-cadet-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
+<small>Windows → GameCube</small><h2><a href="#3d-pinball-space-cadet-gamecube">3D Pinball: Space Cadet</a></h2>
+<b>Add game files</b>
+<h3>What you need</h3><p>Put your game assets in apps/SpaceCadetPinball/Data on SD. Use a recent Swiss build with SD Gecko or SD2SP2.</p>
+<h3>Setup notes</h3><p>Optional music uses PINBALL.OGG. The developer tested files under 500 KB.</p>
+<details><summary>Next test</summary><p>Play a full ball and check the music after a drain.</p></details>
+<footer><a href="https://github.com/gameblabla/SpaceCadetPinballGC/releases/tag/1.0">gameblabla ↗</a> </footer></article><article id="cannon-fodder-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
 <small>DOS CD → GameCube</small><h2><a href="#cannon-fodder-gamecube">Cannon Fodder</a></h2>
 <b>Add game files</b>
 <h3>What you need</h3><p>First game, DOS CD edition only. Put CF_ENG.DAT in apps/fodder/Data/Dos_CD/ on SD.</p>
 <h3>Setup notes</h3><p>Start from Swiss. The port saves to SD. Press Start in menus to confirm a save.</p>
 <details><summary>Next test</summary><p>Save after a mission. Restart from Swiss and reload.</p></details>
-<footer><a href="https://github.com/rvansoest/fodder-gc">rvansoest ↗</a> </footer></article><article id="mario-kart-arcade-gp-2-gamecube" data-kind="Console" data-system="GameCube" data-ready="0">
+<footer><a href="https://github.com/rvansoest/fodder-gc">rvansoest ↗</a> </footer></article><article id="doom-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
+<small>DOS → GameCube</small><h2><a href="#doom-gamecube">Doom</a></h2>
+<b>Add game files</b>
+<h3>What you need</h3><p>Place doom_gc.dol and the doom directory at the SD root. Put your WAD beside doom.cfg in that directory.</p>
+<h3>Setup notes</h3><p>The developer tested Doom 1.9. LAN play with a Broadband Adapter remains untested.</p>
+<details><summary>Next test</summary><p>Save mid-level and reload after returning to Swiss.</p></details>
+<footer><a href="https://github.com/fromdustz/doom_gc">fromdustz ↗</a> </footer></article><article id="jazz-jackrabbit-2-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
+<small>PC → GameCube</small><h2><a href="#jazz-jackrabbit-2-gamecube">Jazz Jackrabbit 2</a></h2>
+<b>Convert or patch files</b>
+<h3>What you need</h3><p>Use Content Swapper on a computer to prepare the disc with your original PC game files. Launch Jazz2/Jazz2.dol through Swiss.</p>
+<h3>Setup notes</h3><p>The console cannot convert the assets itself.</p>
+<details><summary>Next test</summary><p>Load the prepared disc and finish a level.</p></details>
+<footer><a href="https://github.com/deathkiller/jazz2">deathkiller ↗</a> </footer></article><article id="mario-kart-arcade-gp-2-gamecube" data-kind="Console" data-system="GameCube" data-ready="0">
 <small>Triforce → GameCube</small><h2><a href="#mario-kart-arcade-gp-2-gamecube">Mario Kart Arcade GP 2</a></h2>
 <b>Convert or patch files</b><a class="shot" href="images/gp2.png"><img loading="lazy" src="images/gp2.png" alt="Mario Kart Arcade GP 2 gameplay"><span>Mario Kart Arcade GP 2 · GameCube · DOL-001</span></a>
 <h3>What you need</h3><p>Supported US arcade dump (GGPE02). Single player. In Swiss, set Prefer Clean Boot to No and Disable Hypervisor to Yes. Press A alone. R accelerates.</p>
@@ -29,6 +47,12 @@
 <h3>What you need</h3><p>QuakeGX GCN build. Put PAK0.PAK in /apps/quake/ID1/ on SD. Add PAK1.PAK for the full game.</p>
 <h3>Setup notes</h3><p>Use a GCN archive from the WIP releases. The Wii channel installer is for Wii.</p>
 <details><summary>Next test</summary><p>Load the first map and report the archive name and controller response.</p></details>
-<footer><a href="https://github.com/niuus/Quake-Wii-GX">niuus ↗</a> </footer></article></div>
+<footer><a href="https://github.com/niuus/Quake-Wii-GX">niuus ↗</a> </footer></article><article id="quake-iii-arena-gamecube" data-kind="Setup" data-system="GameCube" data-ready="0">
+<small>PC → GameCube</small><h2><a href="#quake-iii-arena-gamecube">Quake III Arena</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Use the devkitPPC Docker build script and supply your Quake III Arena PK3 files. See INSTALLATION.md for SD layout.</p>
+<h3>Setup notes</h3><p>Pre-alpha. The developer reports 22 of 30 maps work with bots on a stock console. Music is missing.</p>
+<details><summary>Next test</summary><p>Run a bot match on a 24 MB GameCube and record the map.</p></details>
+<footer><a href="https://github.com/Mayo1970/ioQuake3-GC">Mayo1970 ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

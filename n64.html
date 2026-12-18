@@ -1,22 +1,58 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nintendo 64 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Nintendo 64 games including Doom.">
+<title>Nintendo 64 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Nintendo 64 games including Another World, Cave Story, Cosmo&#x27;s Cosmic Adventure.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/n64.html"><meta property="og:type" content="website">
-<meta property="og:title" content="Nintendo 64 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Nintendo 64 games including Doom.">
+<meta property="og:title" content="Nintendo 64 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Nintendo 64 games including Another World, Cave Story, Cosmo&#x27;s Cosmic Adventure.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/n64.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/n64.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/n64.jpg" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>Nintendo 64 ports</h1></div></div></header><main><h2 id="tier-4">Build from source <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#doom-n64">Doom</a></td><td><a href="https://github.com/thekovic/doom-libdragon">thekovic</a></td><td>Setup notes</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="doom-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<h1>Nintendo 64 ports</h1></div></div></header><main><h2 id="tier-1">Install the port <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#cosmo-s-cosmic-adventure-n64">Cosmo&#x27;s Cosmic Adventure</a></td><td><a href="https://github.com/Ryzee119/Cosmo64">Ryzee119</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>3</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#cave-story-n64">Cave Story</a></td><td><a href="https://github.com/Hydr8gon/NXEngine64">Hydr8gon</a></td><td>Setup notes</td></tr><tr><td><a href="#half-life-n64">Half-Life</a></td><td><a href="https://github.com/ToxyCola/Half-Life-Nintendo-64-Port">ToxyCola</a></td><td>Setup notes</td></tr><tr><td><a href="#jazz-jackrabbit-2-n64">Jazz Jackrabbit 2</a></td><td><a href="https://github.com/deathkiller/jazz2">deathkiller</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-4">Build from source <small>3</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#another-world-n64">Another World</a></td><td><a href="https://github.com/meeq/AnotherWorld-N64">meeq</a></td><td>Setup notes</td></tr><tr><td><a href="#doom-n64">Doom</a></td><td><a href="https://github.com/thekovic/doom-libdragon">thekovic</a></td><td>Setup notes</td></tr><tr><td><a href="#grand-theft-auto-2-n64">Grand Theft Auto 2</a></td><td><a href="https://github.com/Sunshinin11/GTA-2-N64-Recomp">Sunshinin11</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="another-world-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>DOS → Nintendo 64</small><h2><a href="#another-world-n64">Another World</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Put BANK files and MEMLIST.BIN from the English DOS release in game/. Build with libdragon and cross-compiled zlib.</p>
+<h3>Setup notes</h3><p>The developer describes this Out of This World engine port as unfinished.</p>
+<details><summary>Next test</summary><p>Check the transition from the opening cinematic to the pool.</p></details>
+<footer><a href="https://github.com/meeq/AnotherWorld-N64">meeq ↗</a> </footer></article><article id="cave-story-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>Windows → Nintendo 64</small><h2><a href="#cave-story-n64">Cave Story</a></h2>
+<b>Convert or patch files</b>
+<h3>What you need</h3><p>Use the Aeon Genesis translation. Copy Doukutsu.exe into the NXEngine64 folder, merge both data folders and run nxextract.exe.</p>
+<h3>Setup notes</h3><p>The extractor appends the game assets to NXEngine64.z64.</p>
+<details><summary>Next test</summary><p>Load the patched image and check saving in the first cave.</p></details>
+<footer><a href="https://github.com/Hydr8gon/NXEngine64">Hydr8gon ↗</a> </footer></article><article id="cosmo-s-cosmic-adventure-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>DOS → Nintendo 64</small><h2><a href="#cosmo-s-cosmic-adventure-n64">Cosmo&#x27;s Cosmic Adventure</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Use the prebuilt Cosmo64 release for the shareware first episode.</p>
+<h3>Setup notes</h3><p>Later episodes require rebuilding with the matching COSMO2.VOL or COSMO3.VOL and EP flag.</p>
+<details><summary>Next test</summary><p>Use a bomb in the first stage and check the next level loads.</p></details>
+<footer><a href="https://github.com/Ryzee119/Cosmo64">Ryzee119 ↗</a> </footer></article><article id="doom-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
 <small>PC → Nintendo 64</small><h2><a href="#doom-n64">Doom</a></h2>
 <b>Build from source</b>
 <h3>What you need</h3><p>Build DOOM-libdragon with a supported IWAD in iwads/. Use doom1 for shareware or doom2 for Doom II.</p>
 <h3>Setup notes</h3><p>The libdragon port runs the PC game. Doom 64 uses different data.</p>
 <details><summary>Next test</summary><p>Check controls and map progression with the shareware episode.</p></details>
-<footer><a href="https://github.com/thekovic/doom-libdragon">thekovic ↗</a> </footer></article></div>
+<footer><a href="https://github.com/thekovic/doom-libdragon">thekovic ↗</a> </footer></article><article id="grand-theft-auto-2-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>PC → Nintendo 64</small><h2><a href="#grand-theft-auto-2-n64">Grand Theft Auto 2</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Copy the PC data folder into gamedata/ and build with the pinned libdragon toolchain, Python 3 and FFmpeg. Use an Expansion Pak.</p>
+<h3>Setup notes</h3><p>This fork stores profiles and game progress in 32 KB of SRAM. The optional intro uses data/movie/intro.bik.</p>
+<details><summary>Next test</summary><p>Save a profile and reload it after a power cycle.</p></details>
+<footer><a href="https://github.com/Sunshinin11/GTA-2-N64-Recomp">Sunshinin11 ↗</a> </footer></article><article id="half-life-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>PC → Nintendo 64</small><h2><a href="#half-life-n64">Half-Life</a></h2>
+<b>Convert or patch files</b>
+<h3>What you need</h3><p>Use the release builder with your Steam installation. The console needs an Expansion Pak.</p>
+<h3>Setup notes</h3><p>Split-screen Head-to-Head also needs a copy of the PlayStation 2 game.</p>
+<details><summary>Next test</summary><p>Finish the tram ride and check the first map transition on hardware.</p></details>
+<footer><a href="https://github.com/ToxyCola/Half-Life-Nintendo-64-Port">ToxyCola ↗</a> </footer></article><article id="jazz-jackrabbit-2-n64" data-kind="Setup" data-system="Nintendo 64" data-ready="0">
+<small>PC → Nintendo 64</small><h2><a href="#jazz-jackrabbit-2-n64">Jazz Jackrabbit 2</a></h2>
+<b>Convert or patch files</b>
+<h3>What you need</h3><p>Run Content Swapper with the original PC files to create jazz2.z64. Use an EverDrive-64 or SC64 with an Expansion Pak.</p>
+<h3>Setup notes</h3><p>The blank cartridge image contains no playable episodes.</p>
+<details><summary>Next test</summary><p>Check loading across two levels with the Expansion Pak.</p></details>
+<footer><a href="https://github.com/deathkiller/jazz2">deathkiller ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

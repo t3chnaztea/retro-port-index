@@ -1,12 +1,12 @@
 # Retro Port Index
 
-**[Browse 273 retro game ports](https://t3chnaztea.github.io/retro-port-index/)** · [Suggest a port](https://github.com/t3chnaztea/retro-port-index/issues/new?title=Missing+port%3A+) · [Report a hardware test](https://github.com/t3chnaztea/retro-port-index/issues/new?title=Hardware+test%3A+) · [Download the catalog](ports.json)
+**[Browse 527 retro game ports](https://t3chnaztea.github.io/retro-port-index/)** · [Sortable table](https://t3chnaztea.github.io/retro-port-index/all.html) · [Suggest a port](https://github.com/t3chnaztea/retro-port-index/issues/new?title=Missing+port%3A+) · [Report a hardware test](https://github.com/t3chnaztea/retro-port-index/issues/new?title=Hardware+test%3A+) · [Download the catalog](ports.json)
 
 When I tested Mario Kart Arcade GP 2 on my GameCube, Clean Boot sent me right back to Swiss. I turned off **Prefer Clean Boot**, set **Disable Hypervisor** to **Yes** and got into a race.
 
 That's the kind of detail I want to find when I look up a game port.
 
-The Retro Port Index covers **273 fan ports, source ports and homebrew projects** across 71 systems and platforms. Each system page groups games by what you need to do to play them. That can mean copying a folder to a memory card or compiling the port yourself.
+The Retro Port Index covers **527 fan ports, source ports and homebrew projects** across 71 systems and platforms. Each system page groups games by what you need to do to play them. That can mean copying a folder to a memory card or compiling the port yourself.
 
 ## Browse by system
 
@@ -36,7 +36,7 @@ I recorded Mario Kart Arcade GP 2 on a GameCube. Night Trap and Snatcher are run
 
 ## Which copy do I need?
 
-[Search for Sonic CD](https://t3chnaztea.github.io/retro-port-index/#q=Sonic+CD) and you'll find two ports. My Saturn patcher uses the Japanese and US Sega CD discs plus the US BIOS. [Clownacy's Wii U port](https://github.com/Clownacy/Sonic-CD-11-Decompilation-Wii-U/releases/tag/wiiu-v1.0) uses `Data.rsdk` from the 2011 remaster. Owning one edition doesn't get you both.
+[Search for Sonic CD](https://t3chnaztea.github.io/retro-port-index/#q=Sonic+CD) to compare releases. My Saturn patcher uses the Japanese and US Sega CD discs plus the US BIOS. [Clownacy's Wii U port](https://github.com/Clownacy/Sonic-CD-11-Decompilation-Wii-U/releases/tag/wiiu-v1.0) uses `Data.rsdk` from the 2011 remaster. Owning one edition doesn't get you both.
 
 ## Does it run on real hardware?
 
@@ -58,6 +58,8 @@ I made the Saturn ports of Sonic CD, Snatcher and Night Trap, plus Mario Kart Ar
 
 The [r/PSP megathread](https://www.reddit.com/r/PSP/comments/1x1qrgu/megathread_the_ultimate_collection_of_psp_ports/) by u/supersoaker_fan inspired the setup groups and supplied PSP-1000 compatibility reports. I use the developer’s instructions where they differ. [Image credits and licenses](https://t3chnaztea.github.io/retro-port-index/credits.html) cover the hardware photos and gameplay captures.
 
-To update the site, edit [ports.json](ports.json) and run `python3 build.py` with Python 3.10 or newer. [systems.json](systems.json) maps each destination to its page and photo. [survey.json](survey.json) tracks the hardware survey. [filter.js](filter.js) supports links shared before the redesign. You can browse the directory without JavaScript.
+I check community lists for projects that are easy to miss. Those include the [3DS ports thread](https://www.reddit.com/r/3dshacks/comments/1xdcrsa/a_list_of_all_playable_cfw_ports/), the [Switch source ports thread](https://www.reddit.com/r/SwitchHacks/comments/l3ezxt/the_big_list_of_switch_source_ports/), [WiiBrew](https://wiibrew.org/wiki/List_of_homebrew_games), [Android ports for Vita](https://www.rinnegatamante.eu/android/) and the [PortMaster catalog](https://portmaster.games/assets/json/port_details.json). The table includes experimental builds and partial conversions. Open a game to check the limitations.
+
+To update the site, edit [ports.json](ports.json) and run `python3 build.py` with Python 3.10 or newer. [systems.json](systems.json) maps each destination to its page and photo. [survey.json](survey.json) tracks the hardware survey. [filter.js](filter.js) sorts the tables and supports older links. You can browse the directory without JavaScript.
 
 Last updated December 17, 2026.

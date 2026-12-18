@@ -1,22 +1,58 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlayStation game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation games including Cave Story.">
+<title>PlayStation game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation games including Cave Story, Cube, Duke Nukem 3D.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/ps1.html"><meta property="og:type" content="website">
-<meta property="og:title" content="PlayStation game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation games including Cave Story.">
+<meta property="og:title" content="PlayStation game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation games including Cave Story, Cube, Duke Nukem 3D.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/ps1.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/ps1.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/ps1.png" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>PlayStation ports</h1></div></div></header><main><h2 id="tier-1">Install the port <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#cave-story-ps1">Cave Story</a></td><td><a href="https://github.com/fgsfdsfgs/doukutsupsx">fgsfdsfgs</a></td><td>Setup notes</td></tr></tbody></table>
+<h1>PlayStation ports</h1></div></div></header><main><h2 id="tier-1">Install the port <small>4</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#cave-story-ps1">Cave Story</a></td><td><a href="https://github.com/fgsfdsfgs/doukutsupsx">fgsfdsfgs</a></td><td>Setup notes</td></tr><tr><td><a href="#cube-ps1">Cube</a></td><td><a href="https://github.com/xenocide21/Cube-PSX">xenocide21</a></td><td>Setup notes</td></tr><tr><td><a href="#friday-night-funkin-ps1">Friday Night Funkin&#x27;</a></td><td><a href="https://github.com/cuckydev/PSXFunkin">cuckydev</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-ps1">Quake</a></td><td><a href="https://github.com/fgsfdsfgs/quakepsx">fgsfdsfgs</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-4">Build from source <small>3</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#duke-nukem-3d-ps1">Duke Nukem 3D</a></td><td><a href="https://github.com/Sojiroh/duke3dpsx">Sojiroh</a></td><td>Setup notes</td></tr><tr><td><a href="#half-life-ps1">Half-Life</a></td><td><a href="https://github.com/EBonura/hl-psx">EBonura</a></td><td>Setup notes</td></tr><tr><td><a href="#super-mario-64-ps1">Super Mario 64</a></td><td><a href="https://github.com/Carl-Llewellyn/sm64-psx">Carl-Llewellyn</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
 <h2>Game details</h2><div class="cards"><article id="cave-story-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
 <small>PC → PlayStation</small><h2><a href="#cave-story-ps1">Cave Story</a></h2>
 <b>Install the port</b>
 <h3>What you need</h3><p>Use the v0.7 disc image with a homebrew-enabled PlayStation or DuckStation.</p>
 <h3>Setup notes</h3><p>The developer tested this CSE2 port on a modified SCPH-9002 and in DuckStation.</p>
 <details><summary>Next test</summary><p>Check save and reload on a memory card.</p></details>
-<footer><a href="https://github.com/fgsfdsfgs/doukutsupsx">fgsfdsfgs ↗</a> </footer></article></div>
+<footer><a href="https://github.com/fgsfdsfgs/doukutsupsx">fgsfdsfgs ↗</a> </footer></article><article id="cube-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>PC → PlayStation</small><h2><a href="#cube-ps1">Cube</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Boot cubepsx.cue from the release with the matching BIN file.</p>
+<h3>Setup notes</h3><p>The maps and models stay on the disc. CUBEPSX.EXE alone cannot load them.</p>
+<details><summary>Next test</summary><p>Finish a map with a DualShock controller.</p></details>
+<footer><a href="https://github.com/xenocide21/Cube-PSX">xenocide21 ↗</a> </footer></article><article id="duke-nukem-3d-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>PC → PlayStation</small><h2><a href="#duke-nukem-3d-ps1">Duke Nukem 3D</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Use PSn00bSDK, CMake and Python with DUKE3D.GRP from v1.3D. Run tools/mkdata.py to create DUKE.DAT.</p>
+<h3>Setup notes</h3><p>The renderer streams textures from the disc as you move through a level.</p>
+<details><summary>Next test</summary><p>Check texture loading in the cinema.</p></details>
+<footer><a href="https://github.com/Sojiroh/duke3dpsx">Sojiroh ↗</a> </footer></article><article id="friday-night-funkin-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>PC → PlayStation</small><h2><a href="#friday-night-funkin-ps1">Friday Night Funkin&#x27;</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Use the PSXFunkin t0.12 release on a homebrew-enabled PlayStation.</p>
+<h3>Setup notes</h3><p>This release includes the Week 2 and Week 3 backgrounds. Interpolation starts off.</p>
+<details><summary>Next test</summary><p>Check note timing through Week 2.</p></details>
+<footer><a href="https://github.com/cuckydev/PSXFunkin">cuckydev ↗</a> </footer></article><article id="half-life-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>PC → PlayStation</small><h2><a href="#half-life-ps1">Half-Life</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Use the project’s Rust toolchain through rustup. Build from a retail or Steam installation and keep hl-psx.bin beside hl-psx.cue.</p>
+<h3>Setup notes</h3><p>The developer tests this unfinished port on original hardware and in PSoXide.</p>
+<details><summary>Next test</summary><p>Play the Hazard Course and reload a save.</p></details>
+<footer><a href="https://github.com/EBonura/hl-psx">EBonura ↗</a> </footer></article><article id="quake-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>PC → PlayStation</small><h2><a href="#quake-ps1">Quake</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Use the QuakePSX shareware disc image on a homebrew-enabled PlayStation or in DuckStation.</p>
+<h3>Setup notes</h3><p>The author reports about 15 fps on average. Most registered episodes still have problems.</p>
+<details><summary>Next test</summary><p>Check frame rate in the first underwater section.</p></details>
+<footer><a href="https://github.com/fgsfdsfgs/quakepsx">fgsfdsfgs ↗</a> </footer></article><article id="super-mario-64-ps1" data-kind="Setup" data-system="PlayStation" data-ready="0">
+<small>Nintendo 64 → PlayStation</small><h2><a href="#super-mario-64-ps1">Super Mario 64</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Supply a US cartridge dump named baserom.us.z64 at the repository root. Follow the PSX build instructions.</p>
+<h3>Setup notes</h3><p>The DualShock fork supports only the US build. It adds variable rumble strength.</p>
+<details><summary>Next test</summary><p>Check the analog stick and rumble after a fall.</p></details>
+<footer><a href="https://github.com/Carl-Llewellyn/sm64-psx">Carl-Llewellyn ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

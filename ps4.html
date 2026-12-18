@@ -1,17 +1,23 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlayStation 4 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation 4 games including Quake III Arena.">
+<title>PlayStation 4 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation 4 games including OutRun 2006: Coast 2 Coast, Quake III Arena.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/ps4.html"><meta property="og:type" content="website">
-<meta property="og:title" content="PlayStation 4 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation 4 games including Quake III Arena.">
+<meta property="og:title" content="PlayStation 4 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation 4 games including OutRun 2006: Coast 2 Coast, Quake III Arena.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/ps4.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/ps4.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/ps4.jpg" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>PlayStation 4 ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#quake-iii-arena-ps4">Quake III Arena</a></td><td><a href="https://github.com/Mayo1970/Ioquake3-PS4">Mayo1970</a></td><td>Setup notes</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="quake-iii-arena-ps4" data-kind="Setup" data-system="PlayStation 4" data-ready="0">
+<h1>PlayStation 4 ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#quake-iii-arena-ps4">Quake III Arena</a></td><td><a href="https://github.com/Mayo1970/Ioquake3-PS4">Mayo1970</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-4">Build from source <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#outrun-2006-coast-2-coast-ps4">OutRun 2006: Coast 2 Coast</a></td><td><a href="https://github.com/r4dius/outrun2-decomp/blob/HEAD/ps4/README.md">r4dius</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="outrun-2006-coast-2-coast-ps4" data-kind="Setup" data-system="PlayStation 4" data-ready="0">
+<small>PC → PlayStation 4</small><h2><a href="#outrun-2006-coast-2-coast-ps4">OutRun 2006: Coast 2 Coast</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Use OpenOrbis and tools/build_ps4.sh to build the homebrew package. Copy the Steam files with OR2006C2C.EXE to /data/OutRun2006/pc.</p>
+<h3>Setup notes</h3><p>The experimental build uses Vulkan. The reference CPU renderer is for menus.</p>
+<details><summary>Next test</summary><p>Check a complete race using Vulkan.</p></details>
+<footer><a href="https://github.com/r4dius/outrun2-decomp/blob/HEAD/ps4/README.md">r4dius ↗</a> </footer></article><article id="quake-iii-arena-ps4" data-kind="Setup" data-system="PlayStation 4" data-ready="0">
 <small>PC → PlayStation 4</small><h2><a href="#quake-iii-arena-ps4">Quake III Arena</a></h2>
 <b>Add game files</b>
 <h3>What you need</h3><p>Install the standard QUAK03000 package on a homebrew-enabled PS4. Copy the PC baseq3 folder to /data/ioq3/.</p>

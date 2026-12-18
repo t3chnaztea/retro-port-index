@@ -24,6 +24,56 @@
     "tier": 1
   },
   {
+    "game": "2048",
+    "origin": "Web",
+    "target": "Game Boy",
+    "evidence": "Setup",
+    "requirements": "Open 2048.gb in a Game Boy emulator.",
+    "notes": "Use the D-pad to slide tiles. Select resets the board.",
+    "next_test": "Merge two pairs in one move and check the score.",
+    "source": "https://github.com/wyattferguson/2048-gb/",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "2048",
+    "origin": "Web",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install 2048 through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian. Architecture: aarch64, armhf. Package updated 2026-04-12.",
+    "next_test": "Check that a suspended game restores the same board and score.",
+    "source": "https://portmaster.games/port/?name=2048",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
+  },
+  {
+    "game": "32 Secs",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Copy libgame.so from lib/armeabi-v7a and the contents of assets from the APK into ux0:data/32secs. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The author tested v1.15.20 and reports frame drops. L brakes and R activates nitro.",
+    "next_test": "Check stutter during a nitro boost.",
+    "source": "https://github.com/Rinnegatamante/32secs_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "3D Pinball: Space Cadet",
+    "origin": "Windows",
+    "target": "GameCube",
+    "evidence": "Setup",
+    "requirements": "Put your game assets in apps/SpaceCadetPinball/Data on SD. Use a recent Swiss build with SD Gecko or SD2SP2.",
+    "notes": "Optional music uses PINBALL.OGG. The developer tested files under 500 KB.",
+    "next_test": "Play a full ball and check the music after a drain.",
+    "source": "https://github.com/gameblabla/SpaceCadetPinballGC/releases/tag/1.0",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "3D Pinball: Space Cadet",
     "origin": "PC",
     "target": "PSP",
@@ -50,6 +100,32 @@
     "tier": 2
   },
   {
+    "game": "3D Pinball: Space Cadet",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Place the Switch executable beside your original Windows or Full Tilt game resources.",
+    "notes": "Use A to launch the ball. The port creates imgui_pb.ini for controls and audio on first launch.",
+    "next_test": "Check both flippers and high scores after a full game.",
+    "source": "https://github.com/averne/SpaceCadetPinball-NX",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "A Key(s) Path",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install A Key(s) Path through PortMaster. The package includes the game data.",
+    "notes": "Ported by tabreturn. Architecture: . Package updated 2025-06-24.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=akeyspath",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "tabreturn"
+  },
+  {
     "game": "Abuse",
     "origin": "DOS",
     "target": "PortMaster (Linux handhelds)",
@@ -59,6 +135,18 @@
     "next_test": "Try moving and aiming in opposite directions.",
     "source": "https://portmaster.games/port/?name=abuse",
     "ready": true,
+    "tier": 1
+  },
+  {
+    "game": "Abuse",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy abuse into /apps on SD or USB. Keep data/ beside boot.dol and preserve save/ for progress and settings.",
+    "notes": "The port detects its installation path when the Homebrew Channel starts it.",
+    "next_test": "Save a checkpoint and reload after leaving the Homebrew Channel.",
+    "source": "https://wiibrew.org/wiki/Abuse_Wii",
+    "checked": "2026-12-17",
     "tier": 1
   },
   {
@@ -72,6 +160,44 @@
     "source": "https://www.smspower.org/Homebrew/Akalabeth1000-SG",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Alien vs Predator",
+    "origin": "Atari Jaguar",
+    "target": "Nintendo DS",
+    "evidence": "Setup",
+    "requirements": "Load Alien_vs_Predator_v1.0.2.nds with a DS homebrew loader.",
+    "notes": "The stylus handles turning and weapon selection. A player reported a launch freeze on an original DS with an R4 Gold Pro.",
+    "next_test": "Retest startup on an original DS and record the flash cart model.",
+    "source": "https://old-pirate.itch.io/alien-vs-predator-nds",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Alien vs Predator",
+    "origin": "Atari Jaguar",
+    "target": "Saturn",
+    "evidence": "Setup",
+    "requirements": "Extract the 1.0.5 Saturn release and load the game on a Saturn homebrew setup.",
+    "notes": "The port supports custom controls. A player reported missing marine sounds on SAROO with 1.0.2.",
+    "next_test": "Check marine dialogue and gunshots on SAROO with 1.0.5.",
+    "source": "https://old-pirate.itch.io/alien-vs-predator-sega-saturn",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Aliens versus Predator",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the 1999 PC release. Copy the original files into ports/avp.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2026-03-22.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=avp",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Cebion"
   },
   {
     "game": "Altered Beast",
@@ -100,6 +226,106 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "Anomaly 2",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Put libAndroidGame.so from the APK’s lib/armeabi folder in ux0:data/anomaly2 with the OBB renamed main.obb. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The configurator can limit the game to 30 fps and adjust texture quality.",
+    "next_test": "Compare the same mission with and without the frame limit.",
+    "source": "https://github.com/Rinnegatamante/anomaly2_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Anomaly Defenders",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Copy libAndroidGame.so from the APK’s lib/armeabi folder and the OBB renamed main.obb to ux0:data/anomaly_defenders. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "L freezes time. R speeds it up.",
+    "next_test": "Check the timer through a wave with both triggers.",
+    "source": "https://github.com/Rinnegatamante/anomaly-defenders_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Anomaly Korea",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Copy libAndroidAnomaly.so from lib/armeabi in the APK to ux0:data/anomaly_korea. Put the OBB there as main.obb. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "L shows mission goals. R fast-forwards.",
+    "next_test": "Check mission goals and resume a paused convoy.",
+    "source": "https://github.com/Rinnegatamante/anomaly-korea_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Anomaly Warzone Earth HD",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Extract libAndroidGame.so from lib/armeabi and the assets folder from the APK into ux0:data/anomaly. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "Start pauses and resumes the mission. Version 1.1 added precompiled shaders.",
+    "next_test": "Check load times on the first two maps.",
+    "source": "https://github.com/Rinnegatamante/anomaly-we_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Another World",
+    "origin": "DOS",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Put BANK files and MEMLIST.BIN from the English DOS release in game/. Build with libdragon and cross-compiled zlib.",
+    "notes": "The developer describes this Out of This World engine port as unfinished.",
+    "next_test": "Check the transition from the opening cinematic to the pool.",
+    "source": "https://github.com/meeq/AnotherWorld-N64",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Another World",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "The Out of This World demo is included. Put supported retail files in ports/rawgl/gamedata.",
+    "notes": "Listed as RAWGL. Ported by Jetup. Architecture: aarch64. Package updated 2024-05-09.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=rawgl",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Jetup"
+  },
+  {
+    "game": "Another World",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Place your BANK files and MEMLIST.BIN beside the raw engine's DOL file.",
+    "notes": "The author reports that launching after REminiscence can prevent startup.",
+    "next_test": "Compare a cold start with a launch after REminiscence.",
+    "source": "https://wiibrew.org/wiki/Raw",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Apotris",
+    "origin": "Game Boy Advance",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Apotris through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64, armhf. Package updated 2026-10-20.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=apotris",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
     "game": "Atop the Witch's Tower",
     "origin": "ZZT",
     "target": "WonderSwan",
@@ -126,6 +352,32 @@
     "next_test": "Try every chapter on a PSP-1000 with plugins off."
   },
   {
+    "game": "Axiom Verge",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the DRM-free Epic release. Put its data in ports/axiom-verge/gamedata.",
+    "notes": "Ported by Johnny on Flame, Overflask, Nuxx. Architecture: . Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=axiom.verge",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame, Overflask, Nuxx"
+  },
+  {
+    "game": "Baba Is You",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Extract all folders from your Android APK to ux0:data/baba. Install BABA.vpk. Use kubridge. Add FdFix only if rePatch is absent.",
+    "notes": "Check for ux0:data/baba/assets/Arrow.png to verify the folder layout.",
+    "next_test": "Undo a move and restart a puzzle.",
+    "source": "https://github.com/Rinnegatamante/baba-is-you-vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Balatro",
     "author": "Luxotick",
     "model": "yes",
@@ -140,6 +392,32 @@
     "next_test": "Check that card art loads in the first blind."
   },
   {
+    "game": "Balatro",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use Balatro.exe on Windows or Balatro.love from the Mac app bundle. Put it in balatro.",
+    "notes": "Ported by nkahoang, Guandor, juanvillacortac. Architecture: aarch64, armhf. Package updated 2026-12-06.",
+    "next_test": "Save a run between blinds and resume after closing the game.",
+    "source": "https://portmaster.games/port/?name=balatro",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "nkahoang, Guandor, juanvillacortac"
+  },
+  {
+    "game": "Baldi's Basics Classic",
+    "origin": "PC",
+    "target": "Nintendo DS",
+    "evidence": "Setup",
+    "requirements": "Use the baldis_basics.nds build from the developer's download section with a DS homebrew loader.",
+    "notes": "This DS Homebrew Jam entry follows the original seven-notebook objective.",
+    "next_test": "Collect a notebook and check that the next classroom opens.",
+    "source": "https://the-wurld.itch.io/baldis-basics-classic-nds",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Ball (Game-No-Watch Ball)",
     "origin": "Game & Watch",
     "target": "Channel F",
@@ -150,6 +428,72 @@
     "source": "https://mikebloke.itch.io/game-no-watch-ball-channel-f",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Banana Duck",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Banana Duck through PortMaster. The package includes the game data.",
+    "notes": "Ported by tabreturn. Architecture: aarch64, x86_64. Package updated 2025-08-14.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=banana.duck",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "tabreturn"
+  },
+  {
+    "game": "Banjo-Kazooie",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Save a US Rev 1 cartridge dump as baserom.z64 in the project folder. Run build.bat with RXDK installed.",
+    "notes": "The author tested US Rev 1. The other listed versions passed extraction only.",
+    "next_test": "Collect a Jiggy and reload a save.",
+    "source": "https://github.com/Team-Resurgent/Banjo-Kazooie-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Battle for Wesnoth",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "The package includes game data. Allow more than 1.5 GB for installation.",
+    "notes": "Ported by beniamino, bmdhacks, Cebion. Architecture: aarch64. PortMaster device tags: !lowres. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=wesnoth",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "beniamino, bmdhacks, Cebion"
+  },
+  {
+    "game": "Battlefield: Bad Company 2",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Copy the Amazon Android release’s bc2 OBB folder to ux0:data/bc2 and add libbc2.so from lib/armeabi in the APK. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "BC2.vpk uses the ARMv6 mobile game files.",
+    "next_test": "Check loading and sound after the first checkpoint.",
+    "source": "https://github.com/Rinnegatamante/bc2_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Beat2x",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Beat2x through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=beat2x",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
   },
   {
     "game": "Bermuda Syndrome",
@@ -164,6 +508,18 @@
     "tier": 2
   },
   {
+    "game": "Bermuda Syndrome",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Extract the archive to SD or USB. Copy the contents of your BERMUDA directory to /bermuda/data on the same drive.",
+    "notes": "Version 0.2 adds IOS58 support for USB storage.",
+    "next_test": "Save to a second slot and reload from USB.",
+    "source": "https://wiibrew.org/wiki/Bermuda_Syndrome_Wii",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Billy Frontier",
     "origin": "Mac",
     "target": "Desktop",
@@ -173,6 +529,34 @@
     "next_test": "Test turning during a shootout.",
     "source": "https://github.com/jorio/BillyFrontier/releases/tag/v1.1.1",
     "tier": 1
+  },
+  {
+    "game": "Blake Stone - Aliens of Gold",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes shareware. For the retail game, add .BS6 files to ports/bstone-aog/gamedata/aliens_of_gold.",
+    "notes": "Ported by Cebion, romadu, Slayer366. Architecture: aarch64, armhf, x86_64. Package updated 2025-09-08.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=bstone-aog",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion, romadu, Slayer366"
+  },
+  {
+    "game": "BlockOut II",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install BlockOut II through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2025-05-21.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=blockout2",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
   },
   {
     "game": "Blood",
@@ -187,6 +571,20 @@
     "requirements": "Point the BloodPSP Windows setup tool at Blood: Fresh Supply or One Unit Whole Blood and copy its output to the memory stick.",
     "notes": "For manual setup, copy the listed RFF, DAT and ART files beside nblood.cfg and EBOOT.PBP in PSP/GAME/BloodPSP.",
     "next_test": "Check speech and textures in the first level."
+  },
+  {
+    "game": "Blood",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use version 1.21. Place the full game files in ports/Blood.",
+    "notes": "Ported by romadu. Architecture: aarch64. Package updated 2025-01-14.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=blood",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "romadu"
   },
   {
     "game": "Blood",
@@ -311,6 +709,18 @@
   {
     "game": "Carmageddon",
     "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Use a New 3DS. Copy the original files into /3ds/dethrace/CARMA/ and start the 3DSX or CIA build.",
+    "notes": "The v0.0.2 release supports the CARMDEMO folder too. Put OGG tracks in CARMA/MUSIC.",
+    "next_test": "Check sound during a race and configure steering.",
+    "source": "https://github.com/MrHuu/dethrace-3ds/releases",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Carmageddon",
+    "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
     "evidence": "Setup",
     "requirements": "Copy the original game files into ports/carmageddon.",
@@ -319,6 +729,32 @@
     "source": "https://portmaster.games/port/?name=carmageddon",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Carmageddon",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Run python tools/build.py with RXDK on Windows. Put the PC DATA folder beside default.xbe.",
+    "notes": "For CD music add MUSIC/Track02.ogg and the following tracks. Special Edition already includes race music.",
+    "next_test": "Check analog steering and throttle through a race.",
+    "source": "https://github.com/Team-Resurgent/Dethrace-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Castlevania 2 Simon's Quest Revamped",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Castlevania 2 Simon's Quest Revamped through PortMaster. The package includes the game data.",
+    "notes": "Ported by MadShmupper, Tekkenfede, Johnny on Flame. Architecture: aarch64. Package updated 2026-01-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=simonsqrev",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "MadShmupper, Tekkenfede, Johnny on Flame"
   },
   {
     "game": "Cave Story",
@@ -331,6 +767,18 @@
     "source": "https://github.com/andwn/cave-story-md",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Cave Story",
+    "origin": "Windows",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Use the Aeon Genesis translation. Copy Doukutsu.exe into the NXEngine64 folder, merge both data folders and run nxextract.exe.",
+    "notes": "The extractor appends the game assets to NXEngine64.z64.",
+    "next_test": "Load the patched image and check saving in the first cave.",
+    "source": "https://github.com/Hydr8gon/NXEngine64",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Cave Story",
@@ -371,6 +819,20 @@
     "tier": 1
   },
   {
+    "game": "Celeste",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the DRM-free Linux release from itch.io. Copy its files into celeste/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: aarch64. Package updated 2025-05-08.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=celeste",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
     "game": "Celeste Classic",
     "origin": "PICO-8",
     "target": "Game Boy",
@@ -381,6 +843,18 @@
     "source": "https://joshop.itch.io/celeste-game-boy",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Celeste Classic",
+    "origin": "PICO-8",
+    "target": "Game Boy Advance",
+    "evidence": "Setup",
+    "requirements": "Install devkitPro with GBA Development support and run make from the project directory.",
+    "notes": "The port changes a few graphics to fit the handheld.",
+    "next_test": "Check wall jumps and dash timing on a GBA.",
+    "source": "https://github.com/JeffRuLz/Celeste-Classic-GBA",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "Celeste Classic",
@@ -409,6 +883,56 @@
     "next_test": "Check wall jumps and dash recovery after a death."
   },
   {
+    "game": "Celeste Classic",
+    "origin": "PICO-8",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Celeste Classic through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=cceleste",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
+    "game": "Celeste Classic",
+    "origin": "PICO-8",
+    "target": "Saturn",
+    "evidence": "Setup",
+    "requirements": "Extract Celeste_Classic_Saturn_v1.01.zip and load the Saturn build on hardware or a compatible emulator.",
+    "notes": "This adaptation uses ccleste and Jo Engine. B or Z jumps. C or Y dashes.",
+    "next_test": "Check both button layouts during the first climb.",
+    "source": "https://en83.itch.io/celeste-classic-for-sega-saturn",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Celeste Classic",
+    "origin": "PICO-8",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Build the Celeste-RXDK source with RXDK for the original Xbox.",
+    "notes": "A jumps and B dashes. White saves a state and Black restores it.",
+    "next_test": "Reload a state between rooms.",
+    "source": "https://github.com/Team-Resurgent/Celeste-RXDK",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Celeste Classic 2",
+    "origin": "PICO-8",
+    "target": "Game Boy Advance",
+    "evidence": "Setup",
+    "requirements": "Install devkitPro with GBA Development selected. Run make to create the GBA file in the project folder.",
+    "notes": "The developer tested on an original GBA. The audio differs from the original.",
+    "next_test": "Compare grapple timing and audio on the first climb.",
+    "source": "https://github.com/Skaleee/Celeste2-GBA",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Centipede",
     "origin": "Arcade",
     "target": "Channel F",
@@ -421,6 +945,34 @@
     "tier": 1
   },
   {
+    "game": "Chasm",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the GOG installation script in ports/chasm/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: . Package updated 2026-04-08.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=chasm",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Chip n Dale Rescue Rangers: Remastered",
+    "origin": "NES remake",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Chip n Dale Rescue Rangers: Remastered through PortMaster. The package includes the game data.",
+    "notes": "Ported by Tekkenfede, Slayer366. Architecture: armhf. Package updated 2024-06-09.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=chipndale",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Tekkenfede, Slayer366"
+  },
+  {
     "game": "Chris Sawyer’s Locomotion",
     "origin": "Windows",
     "target": "Desktop",
@@ -430,6 +982,34 @@
     "next_test": "Build a rail line and reopen the save.",
     "source": "https://github.com/OpenLoco/OpenLoco",
     "tier": 2
+  },
+  {
+    "game": "Command & Conquer",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes the demo. See the package README for retail installation.",
+    "notes": "Listed as VanillaTD. Ported by kloptops, Snoopy. Architecture: aarch64, armhf. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=vanillatd",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "kloptops, Snoopy"
+  },
+  {
+    "game": "Command & Conquer: Red Alert",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes the demo. The package README explains how to add the full game.",
+    "notes": "Listed as VanillaRA. Ported by kloptops, Snoopy. Architecture: aarch64, armhf. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=vanillara",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "kloptops, Snoopy"
   },
   {
     "game": "Commander Keen",
@@ -444,6 +1024,42 @@
     "tier": 1
   },
   {
+    "game": "Commander Keen",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Use Commander K. Wii for the first episode demo. For owned episodes one through three, copy matching CK files beside boot.dol.",
+    "notes": "The Wii engine builds on the Nintendo DS adaptation of CloneKeen.",
+    "next_test": "Finish a level in the demo and return to the world map.",
+    "source": "https://wiibrew.org/wiki/Commander_K._Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Commander Keen 4: Secret of the Oracle",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Use the Omnispeak 3DS v1.0.2 package. It includes the fourth episode and a converted Keen 7 mod.",
+    "notes": "Mod support is limited in this release.",
+    "next_test": "Save on the map and reenter a level.",
+    "source": "https://github.com/RetroGamer02/omnispeak-3ds/releases",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Commander Keen 4: Secret of the Oracle",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Use the Omnispeak Xbox 1.0 release. Its XISO and binaries include Keen 4 shareware data.",
+    "notes": "The same engine accepts retail files for episodes five and six in keen_data/.",
+    "next_test": "Finish the first level and save on the world map.",
+    "source": "https://github.com/Ryzee119/omnispeakX",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Computer Space",
     "origin": "Arcade via FPGA recreation",
     "target": "Vectrex",
@@ -454,6 +1070,30 @@
     "source": "https://github.com/djmips/computerspace-vectrex",
     "checked": "2026-12-17",
     "tier": 4
+  },
+  {
+    "game": "Contra",
+    "origin": "NES",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Put a US NES dump named baserom.nes in the project folder. Run build.bat with RXDK installed.",
+    "notes": "The setup tool builds an Xbox disc image using the annotated NES disassembly.",
+    "next_test": "Finish the first stage in two-player mode.",
+    "source": "https://github.com/Team-Resurgent/Contra-NES-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Cosmo's Cosmic Adventure",
+    "origin": "DOS",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Use the prebuilt Cosmo64 release for the shareware first episode.",
+    "notes": "Later episodes require rebuilding with the matching COSMO2.VOL or COSMO3.VOL and EP flag.",
+    "next_test": "Use a bomb in the first stage and check the next level loads.",
+    "source": "https://github.com/Ryzee119/Cosmo64",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Cosmo’s Cosmic Adventure",
@@ -482,6 +1122,20 @@
     "next_test": "Complete a bot round and load a second map."
   },
   {
+    "game": "Counter-Strike 1.6",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy valve and cstrike from Steam to /roms/ports/counter-strike. Preserve the port’s existing files.",
+    "notes": "Ported by ryangunn313. Architecture: aarch64. PortMaster device tags: analog_2. Package updated 2026-03-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=counter-strike",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "ryangunn313"
+  },
+  {
     "game": "Crazy Climber",
     "origin": "Arcade",
     "target": "Bally Astrocade",
@@ -494,6 +1148,30 @@
     "tier": 1
   },
   {
+    "game": "Crazy Taxi Classic",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Copy libgl2jni.so from lib/armeabi-v7a in the Google Play APK to ux0:data/crazytaxi. Put the OBB there as main.obb. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The CRAZYTAXI.vpk loader uses the ARMv7 Android release.",
+    "next_test": "Finish a fare and check the next passenger pickup.",
+    "source": "https://github.com/Rinnegatamante/crazytaxi_vita-1",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Crisis Force",
+    "origin": "Famicom",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Put the Japanese .nes dump in the project folder. Run python build.py to generate output/CrisisForce.j64.",
+    "notes": "The developer played through the first boss. Two-player mode remains untested.",
+    "next_test": "Start a two-player game and finish stage one.",
+    "source": "https://github.com/eastchild/Crisis-Force-Jaguar",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Cro-Mag Rally",
     "origin": "Mac",
     "target": "Desktop",
@@ -503,6 +1181,20 @@
     "next_test": "Test two controllers in split screen.",
     "source": "https://github.com/jorio/CroMagRally/releases/tag/3.0.1",
     "tier": 1
+  },
+  {
+    "game": "Cro-Mag Rally",
+    "origin": "Mac",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Cro-Mag Rally through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion, brooksytech. Architecture: aarch64, x86_64. Package updated 2025-08-14.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=cromagrally",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion, brooksytech"
   },
   {
     "game": "Crossy Road",
@@ -519,6 +1211,46 @@
     "next_test": "Unlock a character and restart the game."
   },
   {
+    "game": "Cube",
+    "origin": "PC",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Boot cubepsx.cue from the release with the matching BIN file.",
+    "notes": "The maps and models stay on the disc. CUBEPSX.EXE alone cannot load them.",
+    "next_test": "Finish a map with a DualShock controller.",
+    "source": "https://github.com/xenocide21/Cube-PSX",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Cuphead",
+    "origin": "Mac",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Mac version 1.3.4. Copy Cuphead.app or the GOG .pkg installers to ports/cuphead.",
+    "notes": "Ported by wild1walker. Architecture: aarch64. Package updated 2026-11-02.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=cuphead",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "wild1walker"
+  },
+  {
+    "game": "Curse of the Arrow",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Curse of the Arrow through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: aarch64, x86_64. Package updated 2025-07-27.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=curseofthearrow",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
+  },
+  {
     "game": "Dangerous Dave",
     "origin": "DOS",
     "target": "SNES",
@@ -529,6 +1261,18 @@
     "source": "https://ludufre.itch.io/dangerous-dave-snes",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "DARIUSBURST SP",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Put libdariusburst.so from the APK and dariusburst120.bnd, db_sp.acf and se.acb from the OBB in ux0:data/dariusburst. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The developer used Android v1.2.0. The Vita v1.1 update fixes a texture freeze.",
+    "next_test": "Check textures after several stages in one session.",
+    "source": "https://github.com/Rinnegatamante/dariusburst-vita",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Daytona USA",
@@ -543,6 +1287,20 @@
     "model": "no",
     "evidence": "Setup",
     "checked": "2026-12-17"
+  },
+  {
+    "game": "Dead Cells",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the GOG Linux installer in gamedata. An installed copy can supply res.pak and hlboot.dat.",
+    "notes": "Ported by bmdhacks. Architecture: aarch64. Package updated 2026-08-19.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=deadcells",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "bmdhacks"
   },
   {
     "game": "Dead Space",
@@ -566,6 +1324,18 @@
     "source": "https://forums.atariage.com/topic/228178-death-race-odyssey-2/",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Descent",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Place descent.hog and descent.pig from the original game in /3ds/D1/ for DXX 3DS.",
+    "notes": "Launch from the Homebrew Launcher. The developer reports a crash with the CIA build. The port exports MIDI on first launch. Convert those files to WAV for music playback.",
+    "next_test": "Check music and controls after the first mine.",
+    "source": "https://github.com/RossMeikleham/DXX-3DS",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Descent",
@@ -605,6 +1375,18 @@
   },
   {
     "game": "Descent II",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Copy descent2.ham, descent2.hog, descent2.s22 and all PIG files into /3ds/D2/.",
+    "notes": "Launch from the Homebrew Launcher. The developer reports a crash with the CIA build. DXX 3DS exports music to /3ds/D2/midi for conversion. It cannot play MIDI directly.",
+    "next_test": "Check a level change with converted music.",
+    "source": "https://github.com/RossMeikleham/DXX-3DS",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Descent II",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
     "evidence": "Setup",
@@ -614,6 +1396,30 @@
     "source": "https://portmaster.games/port/?name=descent2",
     "ready": true,
     "tier": 1
+  },
+  {
+    "game": "Desert Golfing",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Extract the APK’s assets folder and libcrusty.so from lib/armeabi-v7a into ux0:data/desertgolfing. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The developer tested Android v1.61.",
+    "next_test": "Check the hole number after closing and reopening the game.",
+    "source": "https://github.com/Rinnegatamante/desertgolfing_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Diablo",
+    "origin": "PC",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Run the DevilutionX DC Disc Builder on the original Diablo CD files or the GOG installation.",
+    "notes": "The builder adds Hellfire when it finds the expansion archives.",
+    "next_test": "Enter the cathedral and reload a save.",
+    "source": "https://github.com/BrianBGamblin/devilutionx-dreamcast-ultimate",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Diablo",
@@ -642,6 +1448,30 @@
     "tier": 1
   },
   {
+    "game": "Diddy Kong Racing",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Use a US v1.0 or v1.1 dump named baserom.z64. Run build.bat with RXDK installed.",
+    "notes": "The port supports four-player split screen and keeps the original 30 Hz physics.",
+    "next_test": "Finish a four-player race.",
+    "source": "https://github.com/Team-Resurgent/Diddy-Kong-Racing-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Dink Smallwood",
+    "origin": "PC",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Set DINK_DATA to the freeware Dink or GNU FreeDink folder containing Dink.dat. Run make dc followed by make cdi with KallistiOS.",
+    "notes": "The author documents testing in the opening house. A complete playthrough remains unconfirmed.",
+    "next_test": "Leave the house and check the next screen.",
+    "source": "https://github.com/benthepoet/dinkcast",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Dink Smallwood",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -652,6 +1482,32 @@
     "source": "https://portmaster.games/port/?name=freedink",
     "ready": true,
     "tier": 1
+  },
+  {
+    "game": "Doki Doki Literature Club!",
+    "origin": "PC",
+    "target": "Nintendo DS",
+    "evidence": "Setup",
+    "requirements": "Use the DS builder with the Windows edition of DDLC. Put the resulting NDS file on a DS flash cart.",
+    "notes": "The top screen shows the game. The touch screen handles settings and controls.",
+    "next_test": "Start a new game and check touch input after loading a save.",
+    "source": "https://viktorsgames.itch.io/ddlcds",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Dome Romantik",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Dome Romantik through PortMaster. The package includes the game data.",
+    "notes": "Ported by Tekkenfede. Architecture: . Package updated 2024-04-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=domeromantik",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Tekkenfede"
   },
   {
     "game": "Doom",
@@ -716,6 +1572,18 @@
   },
   {
     "game": "Doom",
+    "origin": "DOS",
+    "target": "GameCube",
+    "evidence": "Setup",
+    "requirements": "Place doom_gc.dol and the doom directory at the SD root. Put your WAD beside doom.cfg in that directory.",
+    "notes": "The developer tested Doom 1.9. LAN play with a Broadband Adapter remains untested.",
+    "next_test": "Save mid-level and reload after returning to Swiss.",
+    "source": "https://github.com/fromdustz/doom_gc",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Doom",
     "origin": "PC",
     "target": "NUON",
     "evidence": "Setup",
@@ -723,6 +1591,18 @@
     "notes": "The Aries 3 build improves speed on RCA and Samsung N504/N505 players. The author reports a low frame rate.",
     "next_test": "Record the player model and check whether the first level exit works.",
     "source": "https://www.nuon-dome.com/doom.html",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Doom",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Put the prboom3ds release files and your Doom WADs together in /3ds/prboom3ds.",
+    "notes": "The v0.7 alpha changes stereoscopic rendering.",
+    "next_test": "Compare the first level with the 3D slider on and off.",
+    "source": "https://github.com/elhobbs/prboom3ds/releases",
     "checked": "2026-12-17",
     "tier": 2
   },
@@ -765,6 +1645,18 @@
   {
     "game": "Doom",
     "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Extract the PS2 PrBoom-Plus release to USB. Add your Doom WAD and launch the ELF from mass0: in wLaunchELF.",
+    "notes": "The maintainer has not verified hard drive or memory card installs.",
+    "next_test": "Finish E1M1 from USB.",
+    "source": "https://github.com/israpps/prboom-plus",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Doom",
+    "origin": "PC",
     "target": "PlayStation 3",
     "evidence": "Setup",
     "requirements": "Install CrispyDoom-1.6.pkg on a homebrew-enabled PS3. Put your IWAD or shareware DOOM1.WAD in /dev_hdd0/game/CRISPDOOM/USRDIR/.",
@@ -801,6 +1693,32 @@
   {
     "game": "Doom",
     "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes Doom shareware and Freedoom. Add your own IWAD for the full commercial game.",
+    "notes": "Listed as Doom Engines. Ported by Slayer366, DDRSoul, Jeod, Speedrun. Architecture: aarch64. Package updated 2026-04-28.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=doomengines",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Slayer366, DDRSoul, Jeod, Speedrun"
+  },
+  {
+    "game": "Doom",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy WiiDoom under apps/ and put an IWAD in apps/wiidoom/data/.",
+    "notes": "Custom PWADs go under data/pwad/ and require a full copy of Doom or Doom II.",
+    "next_test": "Start a custom map with the matching IWAD.",
+    "source": "https://wiibrew.org/wiki/WiiDoom",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Doom",
+    "origin": "PC",
     "target": "Wii U",
     "evidence": "Setup",
     "requirements": "Crispy Doom U and a compatible IWAD. Use sd:/wiiu/apps/crispy-doom-u/wads for game data.",
@@ -820,6 +1738,20 @@
     "source": "https://sunnychowtheguy.itch.io/thoom",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Doom 2D",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Doom 2D through PortMaster. The package includes the game data.",
+    "notes": "Ported by Slayer366. Architecture: aarch64, x86_64. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=doom2d",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Slayer366"
   },
   {
     "game": "Doom 3",
@@ -885,6 +1817,18 @@
     "author": "wesleydaflita"
   },
   {
+    "game": "Doom 64",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Supply a US v1.0 or v1.1 dump as doom64.z64. Run build.bat with RXDK installed.",
+    "notes": "The optional doom64.wad from the 2020 PC release adds the Lost Levels.",
+    "next_test": "Finish the first map and test a password.",
+    "source": "https://github.com/Team-Resurgent/Doom-64-DC-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Doom RPG",
     "author": "dadcapgamer",
     "model": "unknown",
@@ -897,6 +1841,20 @@
     "requirements": "Use BarToZip from DoomRPG-RE to convert your BREW game data. Keep DoomRPG.zip intact beside EBOOT.PBP in PSP/GAME/DoomRPG.",
     "notes": "The game retains its 320 by 240 view with side borders. Triangle opens the map.",
     "next_test": "Check combat and numeric passcode input."
+  },
+  {
+    "game": "DoomRL",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install DoomRL through PortMaster. The package includes the game data.",
+    "notes": "Ported by ohol-vitaliy. Architecture: aarch64. PortMaster device tags: !lowres. Package updated 2024-11-19.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=doomrl",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "ohol-vitaliy"
   },
   {
     "game": "Driver 2",
@@ -936,12 +1894,62 @@
   {
     "game": "Duke Nukem 3D",
     "origin": "PC",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Use PSn00bSDK, CMake and Python with DUKE3D.GRP from v1.3D. Run tools/mkdata.py to create DUKE.DAT.",
+    "notes": "The renderer streams textures from the disc as you move through a level.",
+    "next_test": "Check texture loading in the cinema.",
+    "source": "https://github.com/Sojiroh/duke3dpsx",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Duke Nukem 3D",
+    "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Boot the ps2uke v0.1.0 shareware ISO in PCSX2 or on a homebrew-enabled PS2.",
+    "notes": "The launcher can save the selected video mode to a memory card.",
+    "next_test": "Switch to 480p and check that the setting survives a restart.",
+    "source": "https://github.com/Arawn-Davies/ps2uke",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Duke Nukem 3D",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use Atomic Edition. Put duke3d.grp and duke.rts in ports/rednukem/gamedata.",
+    "notes": "Ported by romadu. Architecture: aarch64. Package updated 2024-10-24.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=duke.nukem.3d",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
+    "game": "Duke Nukem 3D",
+    "origin": "PC",
     "target": "Switch",
     "evidence": "Setup",
     "requirements": "Copy DUKE3D.GRP and DUKE3D.RTS if present to sdmc:/switch/eduke32/.",
     "notes": "For r8093_nx_2, exit through the game menu to save settings. Restart hbmenu before relaunching to avoid a reported crash.",
     "next_test": "Change one setting, quit through the menu and verify it persists.",
     "source": "https://github.com/fgsfdsfgs/eduke32/releases/tag/r8093_nx_2",
+    "tier": 2
+  },
+  {
+    "game": "Duke Nukem 3D",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Extract EDuke32 Wii to the SD root. Put DUKE3D.GRP and DUKE.RTS in apps/eduke32/.",
+    "notes": "MIDI music needs a soundfont for the bundled Timidity player.",
+    "next_test": "Check music and sound effects in Hollywood Holocaust.",
+    "source": "https://wiibrew.org/wiki/EDuke32_Wii",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -955,6 +1963,44 @@
     "source": "https://portmaster.games/port/?name=dunelegacy",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Dungeon Crawl Stone Soup",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install the Wii release through the Homebrew Browser. Hold the Wii Remote sideways to walk.",
+    "notes": "The port adds menus for common and context-sensitive commands.",
+    "next_test": "Use the on-screen keyboard and descend a staircase.",
+    "source": "https://wiibrew.org/wiki/DungeonCrawlStoneSoup",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Echo Chamber",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Echo Chamber through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: . PortMaster device tags: analog_2. Package updated 2026-10-15.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=echo_chamber",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "Eight",
+    "origin": "PICO-8",
+    "target": "Game Boy Advance",
+    "evidence": "Setup",
+    "requirements": "Use the purchased GBA edition or load the free bedroom demo in a GBA emulator.",
+    "notes": "The demo covers the first room. The full mystery spans four rooms.",
+    "next_test": "Follow the spider's silk back to a ledge and check movement.",
+    "source": "https://farjer.itch.io/eight-gba",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Elansar",
@@ -1007,6 +2053,46 @@
     "tier": 2
   },
   {
+    "game": "F-Zero Pocket",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install F-Zero Pocket through PortMaster. The package includes the game data.",
+    "notes": "Ported by Tekkenfede, MadShmupper, Jeod. Architecture: aarch64. Package updated 2025-09-23.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=f-zeropocket",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Tekkenfede, MadShmupper, Jeod"
+  },
+  {
+    "game": "F1 Spirit",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install F1 Spirit through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2025-05-12.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=f1spirit",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "Fallout",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Put CRITTER.DAT, MASTER.DAT and the original DATA folder in sdmc:/3ds/fallout/. Launch the CIA or 3DSX build.",
+    "notes": "A swaps screens. Hold Select and press up or down to change scaling.",
+    "next_test": "Check dialogue and inventory text on both screens.",
+    "source": "https://github.com/MrHuu/fallout1-ce-3ds/releases",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Fallout",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -1016,6 +2102,18 @@
     "next_test": "Test inventory drag and drop.",
     "source": "https://portmaster.games/port/?name=fallout1",
     "ready": false,
+    "tier": 2
+  },
+  {
+    "game": "Fallout",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Copy the original Windows installation into /switch/fallout1/. Put the Community Edition executable in /switch/.",
+    "notes": "The port creates fallout1_nx.ini on first launch. Imported saves are experimental.",
+    "next_test": "Create a new save and reload it outside Vault 13.",
+    "source": "https://github.com/ryandeering/fallout-ce-switch",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -1029,6 +2127,30 @@
     "source": "https://portmaster.games/port/?name=fallout2",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Fallout 2",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Place the original Windows game files in /switch/fallout2/. Create fallout2_nx.ini there using both sections from the developer’s example. Put the executable in /switch/.",
+    "notes": "The port crashes on startup if the configuration file is missing.",
+    "next_test": "Check the interface bar and save after the temple.",
+    "source": "https://github.com/ryandeering/fallout2-ce-switch",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Fallout 2",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Build with OXDK and RXDK-SDL2x. Run make dist and place master.dat, critter.dat, patch000.dat and the data and sound folders beside default.xbe.",
+    "notes": "The developer reports reaching combat in the Temple of Trials.",
+    "next_test": "Save in the temple and reload after a restart.",
+    "source": "https://github.com/MrMilenko/fallout2-ce-oxdk",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "Final Fantasy",
@@ -1088,6 +2210,18 @@
     "tier": 2
   },
   {
+    "game": "Flashback",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy the original Flashback files listed by REminiscence into DATA. Rename the SSI logo and menu files if applicable.",
+    "notes": "Music needs the Amiga MOD files in DATA as well.",
+    "next_test": "Check the opening cutscene and first music cue.",
+    "source": "https://wiibrew.org/wiki/REminiscence",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Flooder",
     "origin": "Game Boy",
     "target": "Analogue Pocket",
@@ -1112,6 +2246,62 @@
     "tier": 1
   },
   {
+    "game": "FreeCiv",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install FreeCiv through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion, kloptops. Architecture: aarch64. Package updated 2024-11-15.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=freeciv",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion, kloptops"
+  },
+  {
+    "game": "Freedom Planet",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Put the Linux release in ports/freedomplanet/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: armhf. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=freedom.planet",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "FreedroidRPG",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install FreedroidRPG through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion, Slayer366. Architecture: aarch64, x86_64. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=freedroid",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion, Slayer366"
+  },
+  {
+    "game": "Freegemas",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Freegemas through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=freegemas",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
     "game": "Friday Night Funkin",
     "origin": "PC",
     "target": "PSP",
@@ -1124,6 +2314,58 @@
     "model": "yes",
     "evidence": "Setup",
     "checked": "2026-12-17"
+  },
+  {
+    "game": "Friday Night Funkin",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Friday Night Funkin through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: . Package updated 2025-01-20.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=fridaynightfunkin",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
+  },
+  {
+    "game": "Friday Night Funkin'",
+    "origin": "PC",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Use the PSXFunkin t0.12 release on a homebrew-enabled PlayStation.",
+    "notes": "This release includes the Week 2 and Week 3 backgrounds. Interpolation starts off.",
+    "next_test": "Check note timing through Week 2.",
+    "source": "https://github.com/cuckydev/PSXFunkin",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Frozen Bubble",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Frozen Bubble through PortMaster. The package includes the game data.",
+    "notes": "Ported by kotzebuedog. Architecture: aarch64. Package updated 2024-07-18.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=frozen-bubble",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "kotzebuedog"
+  },
+  {
+    "game": "Full Tilt! Pinball: Space Cadet",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Copy CADET.DAT and the SOUND folder from Full Tilt! Pinball into XBSCPinball/ beside default.xbe.",
+    "notes": "The Xbox release includes gm.sf2 for MIDI playback.",
+    "next_test": "Check sound effects and music through one ball.",
+    "source": "https://github.com/Darkone83/XBSCPinball",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Galaxian",
@@ -1176,6 +2418,20 @@
     "tier": 1
   },
   {
+    "game": "Globeba",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Globeba through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: aarch64. Package updated 2026-05-24.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=globeba",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
+  },
+  {
     "game": "God of War: Betrayal",
     "author": "Akrgood",
     "model": "yes",
@@ -1216,6 +2472,18 @@
     "tier": 3,
     "model": "unknown",
     "author": "gutster95"
+  },
+  {
+    "game": "Grand Theft Auto 2",
+    "origin": "PC",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Copy the PC data folder into gamedata/ and build with the pinned libdragon toolchain, Python 3 and FFmpeg. Use an Expansion Pak.",
+    "notes": "This fork stores profiles and game progress in 32 KB of SRAM. The optional intro uses data/movie/intro.bik.",
+    "next_test": "Save a profile and reload it after a power cycle.",
+    "source": "https://github.com/Sunshinin11/GTA-2-N64-Recomp",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "Grand Theft Auto 2",
@@ -1270,6 +2538,18 @@
     "author": "st1x51"
   },
   {
+    "game": "Grand Theft Auto III",
+    "origin": "Android",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Put gta3.nro and the data_main split’s assets folder in /switch/gta3/. Copy the ARM64 libGame.so and libc++_shared.so into /switch/gta3/lib/.",
+    "notes": "Allow about 1.3 GB on the SD card. The loader builds a shader cache on first launch.",
+    "next_test": "Compare the opening drive on first and second launch.",
+    "source": "https://github.com/mariob0y/gta3-nx",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Grand Theft Auto: Chinatown Wars",
     "origin": "Android",
     "target": "PS Vita",
@@ -1279,6 +2559,30 @@
     "next_test": "Try the first driving section and check touch input.",
     "source": "https://github.com/TheOfficialFloW/gtactw_vita",
     "tier": 3
+  },
+  {
+    "game": "Grand Theft Auto: Chinatown Wars",
+    "origin": "Android",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Use Android 4.4.243. Put the contents of assets, ARM64 libGame.so and libopenal.so beside gtactw_nx.nro in /switch/gtactw/.",
+    "notes": "The APK contains all game data. Use full-memory mode by holding R while launching a title.",
+    "next_test": "Check music and video in the introduction.",
+    "source": "https://github.com/NaGaa95/gtactw_nx",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Grand Theft Auto: Liberty City Stories",
+    "origin": "Android",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "From the 2.4.379 APK, put data_main.wad, data_music.wad, intro.m4v and ARM64 libGame.so and libopenal.so beside gtalcs_nx.nro in /switch/gtalcs/.",
+    "notes": "Hold R while starting a title to give the port full memory.",
+    "next_test": "Finish the first drive and check radio audio.",
+    "source": "https://github.com/NaGaa95/gtalcs_nx",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Grand Theft Auto: San Andreas",
@@ -1306,6 +2610,18 @@
     "author": "SandstoneDev"
   },
   {
+    "game": "Grand Theft Auto: San Andreas",
+    "origin": "Android",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Use the ARM64 Android v2.11.311 APK and OBB. Extract both data trees into /switch/gtasa/ beside gtasa_nx.nro, libGame.so and libc++_shared.so.",
+    "notes": "Keep the original subdirectories. Album mode lacks enough memory.",
+    "next_test": "Save in Los Santos and reload after a restart.",
+    "source": "https://github.com/NaGaa95/gtasa_nx",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Grand Theft Auto: Vice City",
     "origin": "PC",
     "target": "PSP",
@@ -1318,6 +2634,70 @@
     "tier": 3,
     "model": "no",
     "author": "PSPNATIVEPORTS"
+  },
+  {
+    "game": "Gravity Circuit",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place GravityCircuit.exe from Epic, GOG or Steam in /roms/ports/gravitycircuit/gamedata.",
+    "notes": "Ported by Kompaan, Wark91, ImCoKeMaN. Architecture: aarch64, x86_64. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=gravitycircuit",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Kompaan, Wark91, ImCoKeMaN"
+  },
+  {
+    "game": "Gravity Defied",
+    "origin": "Java ME",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Gravity Defied through PortMaster. The package includes the game data.",
+    "notes": "Ported by ohol-vitaliy, Bamboozler. Architecture: aarch64. Package updated 2024-11-28.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=gravitydefied",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "ohol-vitaliy, Bamboozler"
+  },
+  {
+    "game": "Gun.Smoke",
+    "origin": "Arcade",
+    "target": "Genesis",
+    "evidence": "Setup",
+    "requirements": "Load gunsmoke_v0.5.4.bin on an EverDrive or Mega Drive emulator.",
+    "notes": "The alpha changes the Z80 sound driver and restores battery saves. The author requests hardware reports.",
+    "next_test": "Check sound at boot and high scores after a power cycle.",
+    "source": "https://rester159.itch.io/gunsmoke-md",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Half-Life",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Copy valve from the PC installation to sdmc:/xash3d/ and add extras.pak inside valve. Omit config.cfg, video.cfg and opengl.cfg from the copy.",
+    "notes": "For the Uplink demo, extract uplink_data.zip to the SD card root instead.",
+    "next_test": "Check the flashlight in a dark room.",
+    "source": "https://github.com/masterfeizz/Xash3DS/releases",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Half-Life",
+    "origin": "PC",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Use the release builder with your Steam installation. The console needs an Expansion Pak.",
+    "notes": "Split-screen Head-to-Head also needs a copy of the PlayStation 2 game.",
+    "next_test": "Finish the tram ride and check the first map transition on hardware.",
+    "source": "https://github.com/ToxyCola/Half-Life-Nintendo-64-Port",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Half-Life",
@@ -1343,6 +2723,32 @@
     "requirements": "Copy your valve folder into PSP/GAME/Xash3D and merge the files from build 2603 over it. Keep EBOOT.PBP and start.cmd in Xash3D.",
     "notes": "Blue Shift also needs the bshift folder.",
     "next_test": "Ride the tram through the first loading transition."
+  },
+  {
+    "game": "Half-Life",
+    "origin": "PC",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Use the project’s Rust toolchain through rustup. Build from a retail or Steam installation and keep hl-psx.bin beside hl-psx.cue.",
+    "notes": "The developer tests this unfinished port on original hardware and in PSoXide.",
+    "next_test": "Play the Hazard Course and reload a save.",
+    "source": "https://github.com/EBonura/hl-psx",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Half-Life",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the Steam valve directory to ports/Half-Life/valve.",
+    "notes": "Ported by kloptops. Architecture: aarch64, armhf. Package updated 2025-10-04.",
+    "next_test": "Ride the tram and check the first loading transition.",
+    "source": "https://portmaster.games/port/?name=half-life",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "kloptops"
   },
   {
     "game": "Half-Life",
@@ -1385,6 +2791,20 @@
     "next_test": "Check backgrounds and audio with Windows CD data."
   },
   {
+    "game": "Heart of Darkness",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Put the original game files in ports/hode/gamedata.",
+    "notes": "Ported by Jetup. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=heart.of.darkness",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Jetup"
+  },
+  {
     "game": "Helltaker",
     "author": "surelynotvain",
     "model": "yes",
@@ -1399,6 +2819,32 @@
     "next_test": "Check Examtaker on a 32 MB PSP."
   },
   {
+    "game": "HELP! NO BRAKE",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install HELP! NO BRAKE through PortMaster. The package includes the game data.",
+    "notes": "Ported by tabreturn. Architecture: . Package updated 2024-09-20.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=help.no.brake",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "tabreturn"
+  },
+  {
+    "game": "Heretic",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Extract the app under apps/ and copy heretic.wad to apps/hereticwii/ on SD.",
+    "notes": "Version 0.5 uses the HHeretic 0.2 engine.",
+    "next_test": "Save in the first room and check the inventory after reloading.",
+    "source": "https://wiibrew.org/wiki/Heretic_Wii",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Heroes of Might and Magic II",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -1411,6 +2857,20 @@
     "tier": 2
   },
   {
+    "game": "Heroes of Might and Magic III",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the GOG installer files in ports/vcmi for automatic extraction.",
+    "notes": "Listed as VCMI - Heroes of Might and Magic III. Ported by kloptops. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=vcmi",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "kloptops"
+  },
+  {
     "game": "Hex-a-Hop",
     "origin": "PC",
     "target": "Nintendo 3DS",
@@ -1420,6 +2880,32 @@
     "next_test": "Complete the first puzzle and check undo.",
     "source": "https://github.com/nop90/Hexahop-3ds/releases/tag/v1.1",
     "tier": 1
+  },
+  {
+    "game": "Hexen",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Put hexen.wad in apps/hexenwii/. Add hexdd.wad for the expansion.",
+    "notes": "Disconnect the Nunchuk and Classic Controller from player one's remote to use a GameCube pad.",
+    "next_test": "Enter the first hub with a GameCube controller.",
+    "source": "https://wiibrew.org/wiki/Hexen_Wii",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Hexen II",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use lowercase pak0.pak and pak1.pak in hexen2/data1. The expansion uses pak3.pak in hexen2/portals.",
+    "notes": "Listed as Hexen 2. Ported by Slayer366, Cebion. Architecture: aarch64, armhf, x86_64. Package updated 2026-06-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=hexen2",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Slayer366, Cebion"
   },
   {
     "game": "Hill Climb Racing",
@@ -1450,6 +2936,60 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "Hunt for the Shadow Rider",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Hunt for the Shadow Rider through PortMaster. The package includes the game data.",
+    "notes": "Ported by Tekkenfede. Architecture: . Package updated 2025-09-23.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=hftsr",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Tekkenfede"
+  },
+  {
+    "game": "Hydra Castle Labyrinth",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Hydra Castle Labyrinth through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian. Architecture: aarch64. Package updated 2025-05-21.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=hydra.castle.labyrinth",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
+  },
+  {
+    "game": "Iconoclasts",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy Linux files into ports/iconoclasts/gamedata. Keep the 32, 64 and data directories.",
+    "notes": "Ported by Johnny on Flame. Architecture: armhf. Package updated 2026-01-25.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=iconoclasts",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Indiana Jones and the Fate of Atlantis",
+    "origin": "PC",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Build from the English DOS floppy edition with ATLANTIS.000 and ATLANTIS.001. Keep the manual handy. Use a RetroHQ GameDrive.",
+    "notes": "The game exceeds the standard cartridge window. IQ points disappear at power-off.",
+    "next_test": "Check saving and loading on the Wits path.",
+    "source": "https://github.com/vs-sr-dev/jag-indianajonesfoa",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Jackie Chan Stuntmaster",
     "author": "luckvice",
     "model": "yes",
@@ -1462,6 +3002,42 @@
     "requirements": "Install the PSP edition of ReChan on custom firmware or HEN. Put one NTSC-U SLUS-00684 disc image in discimage and allow 1.3 GB for setup.",
     "notes": "The PSP extracts the files on first launch. The installed game takes about 600 MB.",
     "next_test": "Check the first stage and restart on a PSP-1000."
+  },
+  {
+    "game": "Jak 3",
+    "origin": "PlayStation 2",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Use your jak3.iso with the Windows extractor and goalc tools. Run the documented jak3 ARM64 conversion under MSYS2 for jak3.nro.",
+    "notes": "The v.1.1.3 beta includes the third game’s launcher.",
+    "next_test": "Check the first arena battle and save progress.",
+    "source": "https://github.com/fildicio/jak-project-switch",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jak and Daxter: The Precursor Legacy",
+    "origin": "PlayStation 2",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Use the jak1.nro release and your jak1.iso. Run the supplied extractor and goalc tools from the source directory with the jak1 ARM64 preset.",
+    "notes": "The developer’s Windows workflow requires MSYS2. The v.1.1.2 beta includes jak1.nro.",
+    "next_test": "Reach Sandover Village and reload a save.",
+    "source": "https://github.com/fildicio/jak-project-switch",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jak II",
+    "origin": "PlayStation 2",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Place jak2.iso, extractor.exe and goalc.exe in the source folder. Use the jak2 ARM64 conversion command with MSYS2 and the jak2.nro release.",
+    "notes": "The v.1.1.3 beta includes the launcher. The tools alone cannot start the game.",
+    "next_test": "Check the first trip through Haven City.",
+    "source": "https://github.com/fildicio/jak-project-switch",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Jazz Jackrabbit",
@@ -1500,6 +3076,78 @@
     "tier": 1
   },
   {
+    "game": "Jazz Jackrabbit",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Place the OpenJazzXB executable beside your episode, music, font and panel files from the DOS game.",
+    "notes": "The shareware first episode can supply the starting data.",
+    "next_test": "Finish the first level with music.",
+    "source": "https://github.com/Darkone83/OpenJazzXB",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Use Content Swapper with the PC installation to create jazz2.cdi. Write it as a multisession disc or load it through GDEMU or MODE.",
+    "notes": "The generated disc image also runs in Flycast, lxdream or redream.",
+    "next_test": "Check music and loading on a physical disc.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "GameCube",
+    "evidence": "Setup",
+    "requirements": "Use Content Swapper on a computer to prepare the disc with your original PC game files. Launch Jazz2/Jazz2.dol through Swiss.",
+    "notes": "The console cannot convert the assets itself.",
+    "next_test": "Load the prepared disc and finish a level.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Convert your PC installation in advance using the developer guide. Copy the sdmc contents to the SD root. Put your DSP dump at /3ds/dspfirm.cdc for audio.",
+    "notes": "New 3DS runs at 804 MHz. The author reports slower gameplay on older models in busy scenes.",
+    "next_test": "Check sound and frame rate on an original 3DS.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "Nintendo 64",
+    "evidence": "Setup",
+    "requirements": "Run Content Swapper with the original PC files to create jazz2.z64. Use an EverDrive-64 or SC64 with an Expansion Pak.",
+    "notes": "The blank cartridge image contains no playable episodes.",
+    "next_test": "Check loading across two levels with the Expansion Pak.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Install Jazz2.vpk and copy your PC installation contents into ux0:/data/jazz2/Source/. Place the firmware’s libshacccg.suprx in ur0:/data/.",
+    "notes": "The port compiles shaders on the Vita.",
+    "next_test": "Check level transitions and graphics after suspend.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "Jazz Jackrabbit 2",
     "author": "deathkiller",
     "model": "unknown",
@@ -1530,6 +3178,30 @@
   {
     "game": "Jazz Jackrabbit 2",
     "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Use Content Swapper to generate a disc from the original PC data. For MX4SIO, put the ELF and converted content tree in mass0:/Games/Jazz2/.",
+    "notes": "The MX4SIO build also writes saves in that directory.",
+    "next_test": "Reload a saved game from the SD adapter.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "PlayStation 3",
+    "evidence": "Setup",
+    "requirements": "Install Jazz2.pkg on custom firmware. Copy the PC installation contents into /dev_hdd0/game/JAZZ20000/USRDIR/Source/.",
+    "notes": "The Source folder sits beside EBOOT.BIN. Converting the data on a computer is optional.",
+    "next_test": "Check the cache on a second launch.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
     "evidence": "Setup",
     "requirements": "Copy the original game folder contents into ports/jazz2/Source/. Let the intro finish building the cache on first launch.",
@@ -1537,6 +3209,30 @@
     "next_test": "Replay the intro and compare sound effects.",
     "source": "https://portmaster.games/port/?name=jazz2",
     "ready": false,
+    "tier": 2
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Install Jazz2.nro on a Switch with custom firmware. Copy the contents of the original PC installation to /Games/Jazz2/Source/ on the SD card.",
+    "notes": "The Source folder belongs under Games, separate from the homebrew executable.",
+    "next_test": "Restart the game and check the next episode.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Jazz Jackrabbit 2",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy the supplied sd folder contents to the SD root and your PC installation contents into /apps/Jazz2/Source/.",
+    "notes": "Start Jazz² Resurrection from the Homebrew Channel. Desktop conversion is optional.",
+    "next_test": "Check the first launch and the first checkpoint.",
+    "source": "https://github.com/deathkiller/jazz2",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -1590,6 +3286,20 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "LBreakoutHD",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install LBreakoutHD through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=lbreakouthd",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
     "game": "LEGO Island",
     "origin": "Windows",
     "target": "Desktop",
@@ -1598,6 +3308,18 @@
     "notes": "The installer uses continuous builds. Record the exact revision when reporting a problem.",
     "next_test": "Check the first vehicle ride and speech playback.",
     "source": "https://github.com/isledecomp/isle-portable",
+    "tier": 2
+  },
+  {
+    "game": "Lemmings",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Create /3ds/lemmings/ and populate at least one game folder, such as orig or orig_demo, with the files listed for that edition.",
+    "notes": "Audio requires a DSP firmware dump. The multiplayer host also supplies the 2p files.",
+    "next_test": "Check the first level with music enabled.",
+    "source": "https://github.com/esoteric-programmer/lemmings_3ds",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -1612,6 +3334,62 @@
     "tier": 1
   },
   {
+    "game": "Maldita Castilla",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Maldita Castilla through PortMaster. The package includes the game data.",
+    "notes": "Ported by krishenriksen, JanTrueno. Architecture: armhf. Package updated 2024-07-18.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=maldita.castilla",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "krishenriksen, JanTrueno"
+  },
+  {
+    "game": "Marathon",
+    "origin": "Mac",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Aleph-One Marathon 1 through PortMaster. The package includes the game data.",
+    "notes": "Listed as Aleph-One Marathon 1. Ported by romadu. Architecture: aarch64. Package updated 2024-12-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=alephone-marathon",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
+    "game": "Marathon 2",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Aleph-One Marathon 2 through PortMaster. The package includes the game data.",
+    "notes": "Listed as Aleph-One Marathon 2. Ported by romadu. Architecture: aarch64. Package updated 2024-12-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=alephone-marathon2",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
+    "game": "Marathon Infinity",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Aleph-One Marathon Infinity through PortMaster. The package includes the game data.",
+    "notes": "Listed as Aleph-One Marathon Infinity. Ported by romadu. Architecture: aarch64. Package updated 2024-12-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=alephone-marathoninfinity",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
     "game": "Mario Kart 64",
     "origin": "Nintendo 64",
     "target": "PSP",
@@ -1622,6 +3400,18 @@
     "source": "https://github.com/beckerd/psp_mk64_portable",
     "tier": 2,
     "model": "yes"
+  },
+  {
+    "game": "Mario Kart 64",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Name a big-endian US cartridge dump baserom.us.z64. Run python setup.py with the Xbox RXDK tools installed.",
+    "notes": "The build uses the Dreamcast port as its base. The US dump has MD5 3a67d9986f54eb282924fca4cd5f6dff.",
+    "next_test": "Complete a cup and check the results screen.",
+    "source": "https://github.com/Team-Resurgent/Mario-Kart-64-X",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "Mario Kart Arcade GP 2",
@@ -1672,6 +3462,20 @@
     "tier": 3
   },
   {
+    "game": "Max Payne",
+    "origin": "Android",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use Max Payne Mobile 1.7 or newer. Extract the APK and OBB from your Android installation. The port needs ARM64 libraries.",
+    "notes": "Ported by orktes. Architecture: aarch64. Package updated 2026-08-19.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=maxpayne",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "orktes"
+  },
+  {
     "game": "Medal of Honor: Allied Assault",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -1705,6 +3509,18 @@
     "next_test": "Test charge attacks and map controls.",
     "source": "https://github.com/nop90/Meritous-3ds/releases/tag/v1.4.1",
     "tier": 1
+  },
+  {
+    "game": "Metal Gear",
+    "origin": "MSX2",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Use your English RC750 dump as MetalGear.rom and run build.bat with RXDK installed.",
+    "notes": "The English release has CRC32 E85C5731. The Japanese release needs the --japanese option.",
+    "next_test": "Check the first radio conversation.",
+    "source": "https://github.com/Team-Resurgent/MetalGear-X",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "Might and Magic VII",
@@ -1780,6 +3596,20 @@
     "tier": 1
   },
   {
+    "game": "Need For Speed II SE",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy FEDATA and GAMEDATA from the Special Edition CD into nfs2se.",
+    "notes": "Ported by Cebion. Architecture: armhf. Package updated 2025-01-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=nfs2se",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
     "game": "Need for Speed III: Hot Pursuit",
     "origin": "PlayStation",
     "target": "PSP",
@@ -1820,6 +3650,20 @@
     "tier": 1
   },
   {
+    "game": "Neverball",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Neverball through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=neverball",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
     "game": "Night Trap",
     "origin": "Sega CD 32X",
     "target": "Saturn",
@@ -1842,6 +3686,20 @@
     "source": "https://notaz.gp2x.de/other.php",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Nonny",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Nonny through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=nonny",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
   },
   {
     "game": "OMORI",
@@ -1882,6 +3740,56 @@
     "tier": 1
   },
   {
+    "game": "One Must Fall: 2097",
+    "origin": "PC",
+    "target": "3DO",
+    "evidence": "Setup",
+    "requirements": "Build with the 3do-devkit and the original freeware data, including FIGHTR*.AF, ARENA*.BK and SOUNDS.DAT.",
+    "notes": "Version 0.1 supports one-on-one fights against the computer. This is an early build.",
+    "next_test": "Fight through a knockout and return to the menu.",
+    "source": "https://github.com/vs-sr-dev/3do-omf2097",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "OpenArena",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Extract openarena_data.zip to the SD card root and install OpenArena.cia from the ioQuake3DS release.",
+    "notes": "Wide mode and multithreaded rendering require a New 3DS. The original 3DS has known issues.",
+    "next_test": "Play a bot match and check map rotation.",
+    "source": "https://github.com/masterfeizz/ioQuake3DS/releases",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "OpenArena",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Put the OpenArena PK3 files in baseoa beside the standalone oa.xbe release.",
+    "notes": "OpenArena uses a separate executable from Quake III Arena.",
+    "next_test": "Load a map and play a bot match.",
+    "source": "https://github.com/Mayo1970/ioQuake3-Xbox",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "OpenMRac",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install OpenMRac through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64, x86_64. Package updated 2026-02-21.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=openmrac",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
     "game": "Otto Matic",
     "origin": "Mac",
     "target": "PortMaster (Linux handhelds)",
@@ -1920,6 +3828,92 @@
     "tier": 2
   },
   {
+    "game": "OutRun 2006: Coast 2 Coast",
+    "origin": "PC",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Build the VPK using CMake and VitaSDK. Install libshacccg.suprx and place the Steam files with OR2006C2C.EXE in ux0:app/ORUN20060/pc/.",
+    "notes": "The developer reports about 13 fps in races at 960 by 544 on hardware.",
+    "next_test": "Time a complete race with the standard settings.",
+    "source": "https://github.com/r4dius/outrun2-decomp/blob/HEAD/vita/README.md",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "OutRun 2006: Coast 2 Coast",
+    "origin": "PC",
+    "target": "PlayStation 4",
+    "evidence": "Setup",
+    "requirements": "Use OpenOrbis and tools/build_ps4.sh to build the homebrew package. Copy the Steam files with OR2006C2C.EXE to /data/OutRun2006/pc.",
+    "notes": "The experimental build uses Vulkan. The reference CPU renderer is for menus.",
+    "next_test": "Check a complete race using Vulkan.",
+    "source": "https://github.com/r4dius/outrun2-decomp/blob/HEAD/ps4/README.md",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "OutRun 2006: Coast 2 Coast",
+    "origin": "PC",
+    "target": "PlayStation 5",
+    "evidence": "Setup",
+    "requirements": "Install the test build on a homebrew-enabled PS5. Copy the Steam installation with OR2006C2C.EXE to /data/homebrew/PPSA99106/pc.",
+    "notes": "The developer reports that the experimental Vulkan build runs races on firmware 13.60.",
+    "next_test": "Finish a race and check the next stage.",
+    "source": "https://github.com/r4dius/outrun2-decomp/blob/HEAD/ps5/README.md",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "OutRun 2006: Coast 2 Coast",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Place the Switch NRO in /switch/outrun2 and your Steam installation including OR2006C2C.EXE in its pc folder. Launch in full-memory mode.",
+    "notes": "The first launch builds a cache from the PC executable.",
+    "next_test": "Compare first and second launch times.",
+    "source": "https://github.com/r4dius/outrun2-decomp",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "OutRun 2006: Coast 2 Coast",
+    "origin": "PC",
+    "target": "Xbox One / Series (UWP)",
+    "evidence": "Setup",
+    "requirements": "In Developer Mode, install the test MSIX with Microsoft.VCLibs. Put the Steam installation including OR2006C2C.EXE in LocalState/OutRun2006/pc.",
+    "notes": "The developer has built the UWP package but has not tested it on an Xbox.",
+    "next_test": "Verify startup and the first race on a console.",
+    "source": "https://github.com/r4dius/outrun2-decomp/blob/HEAD/xbox/README.md",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "OutRunners",
+    "origin": "Arcade",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Run the Switch package’s OutRunners NSP tool on your World orunners set. Install the resulting OutRunners.nsp on Atmosphère.",
+    "notes": "The desktop tool runs on Windows, macOS or Linux. The package omits the original arcade data.",
+    "next_test": "Drive both routes at the first fork.",
+    "source": "https://github.com/cheviman/outrunners-port",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
+    "game": "Owlboy",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the Linux game files into ports/owlboy/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: . Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=owlboy",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
     "game": "Pac-Man",
     "origin": "Arcade",
     "target": "NES",
@@ -1956,6 +3950,34 @@
     "tier": 1
   },
   {
+    "game": "Panzer Paladin",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the Steam Windows installation into /roms/ports/panzerpaladin/gamedata. Keep PanzerPaladin.exe alongside Content.",
+    "notes": "Ported by Johnny on Flame. Architecture: . Package updated 2026-03-22.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=panzerpaladin",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Papers, Please",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Steam Linux build 1.2.76 from depot 239033. Check the manifest number on the project page.",
+    "notes": "Ported by beniamino. Architecture: aarch64. PortMaster device tags: !lowres. Package updated 2025-05-08.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=papersplease",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "beniamino"
+  },
+  {
     "game": "Perfect Dark",
     "origin": "Nintendo 64",
     "target": "PSP",
@@ -1972,6 +3994,20 @@
   {
     "game": "Perfect Dark",
     "origin": "Nintendo 64",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the US Rev 1 N64 cartridge dump in ports/perfectdark. Other revisions are unsupported.",
+    "notes": "Ported by beniamino. Architecture: aarch64. Package updated 2025-03-11.",
+    "next_test": "Finish dataDyne Central and check controller sensitivity.",
+    "source": "https://portmaster.games/port/?name=perfectdark",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "beniamino"
+  },
+  {
+    "game": "Perfect Dark",
+    "origin": "Nintendo 64",
     "target": "Switch",
     "evidence": "Setup",
     "requirements": "Match the N64 ROM region to the Switch build. US example: pd.ntsc-final.z64.",
@@ -1979,6 +4015,18 @@
     "next_test": "Record region and build. Test control input in the first mission.",
     "source": "https://github.com/fgsfdsfgs/perfect_dark",
     "tier": 2
+  },
+  {
+    "game": "Perfect Dark",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Place your US v1.1 .z64 dump beside PerfectDarkXAssetInstaller.exe in the extracted release. Run the installer.",
+    "notes": "The installer checks the ROM size and MD5 before extraction.",
+    "next_test": "Finish the opening mission on a 64 MB Xbox.",
+    "source": "https://github.com/GTTeancum/Perfect-Dark-X",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Persona 4",
@@ -2029,6 +4077,46 @@
     "source": "https://github.com/RobertDupuy/Phoenix5200",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "Pingus",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Extract the archive contents to /apps/pingus on SD or USB.",
+    "notes": "WiiBrew archives a compiled build. The original port's source code is missing.",
+    "next_test": "Complete the tutorial and check the next level opens.",
+    "source": "https://wiibrew.org/wiki/Pingus",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Pizza Tower",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the Steam game data in pizzatower/assets.",
+    "notes": "Ported by Regular Character, Johnny on Flame, Jeod, kotzebuedog, wild1walker. Architecture: aarch64. PortMaster device tags: !lowpower. Package updated 2026-11-28.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=pizzatower",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Regular Character, Johnny on Flame, Jeod, kotzebuedog, wild1walker"
+  },
+  {
+    "game": "Plants vs Zombies Neighborhood Defense",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Plants vs Zombies Neighborhood Defense through PortMaster. The package includes the game data.",
+    "notes": "Ported by Ganimoth, JanTrueno. Architecture: aarch64. Package updated 2026-03-22.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=plantsvszombiesnd",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Ganimoth, JanTrueno"
   },
   {
     "game": "Plants vs. Zombies",
@@ -2168,6 +4256,46 @@
     "tier": 1
   },
   {
+    "game": "POWDER",
+    "origin": "Game Boy Advance",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Powder through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=powder",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "POWDER",
+    "origin": "Game Boy Advance",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install POWDER 117-2 from the Homebrew Browser for newer Wii Remote support.",
+    "notes": "High scores survive an update. Active characters do not.",
+    "next_test": "Reload an active character on the same build.",
+    "source": "https://wiibrew.org/wiki/Powder",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Prehistorik 2",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes a demo. Add the full DOS game files in ports/prehistorik2/gamedata.",
+    "notes": "Ported by Jetup. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=prehistorik.2",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Jetup"
+  },
+  {
     "game": "Prince of Persia",
     "author": "chanunnaki",
     "model": "yes",
@@ -2183,6 +4311,18 @@
   },
   {
     "game": "Prince of Persia",
+    "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Run PRINCE.ELF from the PS2 release. The package includes title.cfg for OPL Apps.",
+    "notes": "The executable includes the game data. It needs no external SDLPoP.ini.",
+    "next_test": "Finish the opening level on a PS2 controller.",
+    "source": "https://github.com/alekszverr-jpg/SDLPoP-PS2",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Prince of Persia",
     "origin": "DOS",
     "target": "PortMaster (Linux handhelds)",
     "evidence": "Setup",
@@ -2192,6 +4332,18 @@
     "source": "https://portmaster.games/port/?name=sdlpop",
     "ready": true,
     "tier": 1
+  },
+  {
+    "game": "Prince of Persia",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Extract SDLPoP Wii to SD or USB. Copy the original DAT files into apps/sdlpop/data/.",
+    "notes": "The port supports Wii Remote, Classic Controller, GameCube controller and USB keyboard input.",
+    "next_test": "Save with one controller and resume with another.",
+    "source": "https://wiibrew.org/wiki/SDLPoP_Wii",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Purgatory -NARAKU-",
@@ -2232,6 +4384,56 @@
   },
   {
     "game": "Quake",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Extract ctrQuake to the SD card root. For the full game, put pak1.pak from your installation in ctrQuake/id1.",
+    "notes": "The release includes the shareware episode. ABXY controls the camera on an original 3DS.",
+    "next_test": "Enter the second episode with the full game data.",
+    "source": "https://github.com/masterfeizz/ctrQuake",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Quake",
+    "origin": "PC",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Use the QuakePSX shareware disc image on a homebrew-enabled PlayStation or in DuckStation.",
+    "notes": "The author reports about 15 fps on average. Most registered episodes still have problems.",
+    "next_test": "Check frame rate in the first underwater section.",
+    "source": "https://github.com/fgsfdsfgs/quakepsx",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Quake",
+    "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Load the ps2quake v1 quake.iso release in PCSX2.",
+    "notes": "The release author had not tested this image on a console. A separate source build accepts retail PAK0.PAK and PAK1.PAK.",
+    "next_test": "Boot the ISO on a PS2 and check audio in the first level.",
+    "source": "https://github.com/Arawn-Davies/ps2quake",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Quake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "The shareware episode is included. Add retail PAK files under ports/quake/quakepaks/id1.",
+    "notes": "Listed as Quake 1. Ported by Christian_Haitian. Architecture: aarch64. Package updated 2026-05-14.",
+    "next_test": "Check the first map transition with the bundled shareware data.",
+    "source": "https://portmaster.games/port/?name=quake",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
+  },
+  {
+    "game": "Quake",
     "origin": "PC",
     "target": "Switch",
     "evidence": "Setup",
@@ -2239,6 +4441,18 @@
     "notes": "Mission packs have separate folders. Keep their identically named files out of id1.",
     "next_test": "Load the first map and compare handheld and docked controls.",
     "source": "https://github.com/fgsfdsfgs/QuakespasmNX",
+    "tier": 2
+  },
+  {
+    "game": "Quake",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install Quake GX under apps/quake. Put PAK0.PAK in apps/quake/ID1 and add PAK1.PAK for the full game.",
+    "notes": "The shareware episode only needs PAK0.PAK. Launch through the Homebrew Channel.",
+    "next_test": "Enter the first slipgate and save after the transition.",
+    "source": "https://github.com/niuus/Quake-Wii-GX",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -2252,6 +4466,18 @@
     "source": "https://github.com/lantus/sdlquake-libxenon",
     "checked": "2026-12-17",
     "tier": 4
+  },
+  {
+    "game": "Quake II",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Replace the demo data with your full baseq2 folder under sdmc:/3ds/quake2/.",
+    "notes": "For CD music, put OGG tracks in baseq2/music. The New 3DS also supports camera control with the C stick.",
+    "next_test": "Check music after changing maps.",
+    "source": "https://github.com/masterfeizz/Quake2CTR",
+    "checked": "2026-12-17",
+    "tier": 2
   },
   {
     "game": "Quake II",
@@ -2276,6 +4502,56 @@
     "source": "https://github.com/glampert/quake2-ps2",
     "checked": "2026-12-17",
     "tier": 2
+  },
+  {
+    "game": "Quake II",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place retail PAKs in ports/quake2/baseq2. Expansions use the rogue and xatrix directories.",
+    "notes": "Listed as Quake 2. Ported by romadu, Slayer366, Habbening. Architecture: aarch64, x86_64. Package updated 2025-12-12.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=quake.2",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "romadu, Slayer366, Habbening"
+  },
+  {
+    "game": "Quake II",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Extract NXQuake2 to the SD card root. Put pak0.pak, pak1.pak and pak2.pak in /switch/nxquake2/baseq2/. Launch nxquake2.nro.",
+    "notes": "The release offers several OpenGL renderers plus a software renderer.",
+    "next_test": "Compare lighting across renderers on the first map.",
+    "source": "https://github.com/Thorhax/Quake2-NX-Modern/releases",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Quake III Arena",
+    "origin": "PC",
+    "target": "GameCube",
+    "evidence": "Setup",
+    "requirements": "Use the devkitPPC Docker build script and supply your Quake III Arena PK3 files. See INSTALLATION.md for SD layout.",
+    "notes": "Pre-alpha. The developer reports 22 of 30 maps work with bots on a stock console. Music is missing.",
+    "next_test": "Run a bot match on a 24 MB GameCube and record the map.",
+    "source": "https://github.com/Mayo1970/ioQuake3-GC",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Quake III Arena",
+    "origin": "PC",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Extract quake3_data.zip to the SD card root and install Quake3DS.cia from v1.2.0.",
+    "notes": "The developer warns about bugs on original 3DS hardware. The 3DSX build requires a New 3DS.",
+    "next_test": "Compare frame pacing in wide and standard modes.",
+    "source": "https://github.com/masterfeizz/ioQuake3DS/releases",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Quake III Arena",
@@ -2314,6 +4590,44 @@
     "tier": 2
   },
   {
+    "game": "Quake III Arena",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Add your PAK files and product key to ports/quake3/baseq3.",
+    "notes": "Listed as Quake 3. Ported by brooksytech. Architecture: aarch64. Package updated 2025-01-15.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=quake3",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "brooksytech"
+  },
+  {
+    "game": "Quake III Arena",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install ioQuake3-Wii and put the original game packs numbered 0 through 8 in QUAKE3/baseq3.",
+    "notes": "The standard build supports offline and network play. OpenArena uses a separate data directory.",
+    "next_test": "Complete a local bot match and check score persistence.",
+    "source": "https://wiibrew.org/wiki/IoQuake3-Wii",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Quake III Arena",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Put the PC PK3 files in baseq3 beside the Xbox Quake III executable.",
+    "notes": "Team Arena shares the same folder and needs its own missionpack data.",
+    "next_test": "Finish an offline match against bots.",
+    "source": "https://github.com/Mayo1970/ioQuake3-Xbox",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "R-Type",
     "origin": "PC Engine",
     "target": "SuperGrafx",
@@ -2324,6 +4638,20 @@
     "source": "https://www.equineform.com/retro/r-type-supergrafx.html",
     "checked": "2026-12-17",
     "tier": 3
+  },
+  {
+    "game": "Raptor: Call of the Shadows",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Includes shareware. Follow the package README to add retail data.",
+    "notes": "Listed as Raptor. Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=raptor",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
   },
   {
     "game": "Redneck Rampage",
@@ -2338,6 +4666,20 @@
     "tier": 2
   },
   {
+    "game": "Return to Castle Wolfenstein",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Put pak0.pk3 and sp_pak1.pk3 through sp_pak3.pk3 in ports/iortcw/main.",
+    "notes": "Ported by Johnny on Flame. Architecture: aarch64. Package updated 2026-03-17.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=iortcw",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
     "game": "Rick Dangerous",
     "origin": "Classic computer",
     "target": "Nintendo 3DS",
@@ -2347,6 +4689,20 @@
     "next_test": "Check audio after restarting the first level.",
     "source": "https://github.com/nop90/Xrick-3ds/releases/tag/v1.0",
     "tier": 1
+  },
+  {
+    "game": "Rick Dangerous",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Rick Dangerous through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian. Architecture: aarch64. Package updated 2025-10-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=rick.dangerous",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
   },
   {
     "game": "Rise of the Triad",
@@ -2361,6 +4717,20 @@
     "tier": 1
   },
   {
+    "game": "Risk of Rain (2013)",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the 2013 Windows release from Steam into riskofrain/gamedata.",
+    "notes": "Ported by JanTrueno, kotzebuedog. Architecture: armhf. Package updated 2024-12-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=riskofrain",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "JanTrueno, kotzebuedog"
+  },
+  {
     "game": "RollerCoaster Tycoon 2",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -2371,6 +4741,32 @@
     "source": "https://portmaster.games/port/?name=openrct2",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "ROTA",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install ROTA through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: . Package updated 2024-09-20.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=rota",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "Rygar",
+    "origin": "Arcade",
+    "target": "Genesis",
+    "evidence": "Setup",
+    "requirements": "Extract the game from rygar_v1.01.zip and load it on a Mega Drive flash cart or emulator.",
+    "notes": "The developer used an arcade CPU simulator to measure enemy behavior and timing.",
+    "next_test": "Compare the opening enemies with the arcade release.",
+    "source": "https://rygarxclaude.itch.io/rygar-megadrive",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Sega Rally Championship",
@@ -2387,6 +4783,34 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "Serious Sam - The First Encounter",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the Classic edition into sstfe. Skip Bin and preserve existing files.",
+    "notes": "Ported by Slayer366. Architecture: armhf. Package updated 2025-09-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=serioussam-tfe",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Slayer366"
+  },
+  {
+    "game": "Serious Sam - The Second Encounter",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the Classic edition into sstse. Skip Bin and preserve existing files.",
+    "notes": "Ported by Slayer366. Architecture: armhf. Package updated 2025-09-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=serioussam-tse",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Slayer366"
+  },
+  {
     "game": "Shadow Warrior",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -2397,6 +4821,20 @@
     "source": "https://portmaster.games/port/?name=shadow.warrior",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Shattered Pixel Dungeon",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Shattered Pixel Dungeon through PortMaster. The package includes the game data.",
+    "notes": "Ported by BinaryCounter. Architecture: aarch64. PortMaster device tags: analog_1|analog_2. Package updated 2025-03-26.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=shatteredpixeldungeon",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "BinaryCounter"
   },
   {
     "game": "Shinobi",
@@ -2411,6 +4849,34 @@
     "tier": 1
   },
   {
+    "game": "Shovel Knight Treasure Trove",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Linux edition of Treasure Trove in ports/shovelknight/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: armhf. Package updated 2026-06-29.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=shovel.knight",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Simple Sokoban",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Simple Sokoban through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=simplesokoban",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
     "game": "Skate It",
     "origin": "Nintendo DS",
     "target": "PSP",
@@ -2423,6 +4889,56 @@
     "model": "unknown",
     "evidence": "Setup",
     "checked": "2026-12-17"
+  },
+  {
+    "game": "SkiFree",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install SkiFree through PortMaster. The package includes the game data.",
+    "notes": "Ported by Slayer366. Architecture: aarch64, armhf, x86_64. Package updated 2025-08-14.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=skifree",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Slayer366"
+  },
+  {
+    "game": "SkyRoads",
+    "origin": "PC",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "With RMAC and the Jaguar SDK configured, run build.bat with the original freeware archive or its extracted folder.",
+    "notes": "The build produces a 4 MB skyroads.j64 cartridge. The game records completed roads in EEPROM.",
+    "next_test": "Complete a road and check progress after a power cycle.",
+    "source": "https://github.com/vs-sr-dev/jag-skyroads",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Slendytubbies",
+    "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Extract the PS2 v0.1.0 release and launch SLENDY.ELF with Free McBoot.",
+    "notes": "This experimental port converts Unity scene data ahead of time.",
+    "next_test": "Check collision at the edge of the first map.",
+    "source": "https://github.com/LucianoDoS/slendytubbies-ps2",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Slide-o-Snake",
+    "origin": "PICO-8",
+    "target": "Game Boy Advance",
+    "evidence": "Setup",
+    "requirements": "Load slide_o_snake.gba with a GBA flash cart or emulator.",
+    "notes": "The handheld release includes Easy, Pillar, Bridges and Crater. Crater has a 46-point goal.",
+    "next_test": "Finish Crater and check the move count.",
+    "source": "https://mikebloke.itch.io/slideosnakegba",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Snatcher",
@@ -2465,6 +4981,34 @@
     "author": "MDashK"
   },
   {
+    "game": "Sonic 1 SMS Remake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic 1 SMS Remake through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: armhf. Package updated 2024-07-18.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sonic1sms",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
+  },
+  {
+    "game": "Sonic 2 SMS Remake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic 2 SMS Remake through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: armhf. Package updated 2024-07-18.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sonic2sms",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
+  },
+  {
     "game": "Sonic 3 & Knuckles",
     "origin": "Genesis",
     "target": "PortMaster (Linux handhelds)",
@@ -2475,6 +5019,20 @@
     "source": "https://portmaster.games/port/?name=sonic3air",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Sonic 3 SMS Remake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic 3 SMS Remake through PortMaster. The package includes the game data.",
+    "notes": "Ported by JanTrueno. Architecture: armhf. Package updated 2024-07-18.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sonic3sms",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "JanTrueno"
   },
   {
     "game": "Sonic Adventure",
@@ -2493,6 +5051,18 @@
   {
     "game": "Sonic CD",
     "origin": "PC",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Use generate_assets.sh with Data.rsdk from the 2011 release. Convert the opening and ending videos before building with KallistiOS and mkdcdisc.",
+    "notes": "The build guide lists separate filenames for the US and Japanese videos.",
+    "next_test": "Check playback of both opening movies.",
+    "source": "https://github.com/DCRSDK/SonicCD-DC/blob/main/DC_Build_Guide.md",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Sonic CD",
+    "origin": "PC",
     "target": "PSP",
     "requirements": "Use Sonic CD (2011) data. Run the RSDK Patcher bundled with the PSP release.",
     "notes": "Mods that need text scripts are unsupported.",
@@ -2503,6 +5073,20 @@
     "model": "yes",
     "evidence": "Setup",
     "checked": "2026-12-17"
+  },
+  {
+    "game": "Sonic CD",
+    "origin": "2011 remaster",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the remaster’s Data.rsdk in ports/soniccd.",
+    "notes": "Ported by Christian_Haitian, Jeod. Architecture: aarch64. Package updated 2025-05-01.",
+    "next_test": "Time travel in Palmtree Panic and check that the music changes.",
+    "source": "https://portmaster.games/port/?name=sonic.cd",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian, Jeod"
   },
   {
     "game": "Sonic CD",
@@ -2557,6 +5141,20 @@
   },
   {
     "game": "Sonic Mania",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Put Data.rsdk in ports/sonicmania.",
+    "notes": "Ported by TheGammaSqueeze, Jeod. Architecture: aarch64. Package updated 2025-06-06.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sonic.mania",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "TheGammaSqueeze, Jeod"
+  },
+  {
+    "game": "Sonic Mania",
     "origin": "2017 game",
     "target": "Wii U",
     "evidence": "Setup",
@@ -2565,6 +5163,18 @@
     "next_test": "Try a clean start without mods. Record whether you reach the first stage.",
     "source": "https://github.com/Clownacy/Sonic-Mania-Decompilation-Wii-U/releases/tag/v1.0.7",
     "tier": 2
+  },
+  {
+    "game": "Sonic R",
+    "origin": "PC",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Use the Dreamcast disc builder with the 1998 PC game folders, including GENERAL, AI, BIN and the five tracks.",
+    "notes": "The resulting sonicr.cdi supports VMU saves and up to four controllers.",
+    "next_test": "Finish a multiplayer race and check the VMU.",
+    "source": "https://github.com/jnmartin84/sonic-r/blob/main/docs/dreamcast.md",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Sonic R",
@@ -2593,6 +5203,46 @@
     "tier": 3,
     "model": "experimental",
     "author": "ghurone"
+  },
+  {
+    "game": "Sonic RB2 Kart",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic RB2 Kart through PortMaster. The package includes the game data.",
+    "notes": "Ported by romadu. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=srb2kart",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
+    "game": "Sonic Robo Blast 2",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic Robo Blast 2 through PortMaster. The package includes the game data.",
+    "notes": "Ported by romadu. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=srb2",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "romadu"
+  },
+  {
+    "game": "Sonic the Hedgehog",
+    "origin": "Mobile",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Use the Dreamcast autobuilder with Data.rsdk from the 2013 mobile remaster.",
+    "notes": "The developer has not verified the Sonic Origins data file.",
+    "next_test": "Check music when entering and leaving a special stage.",
+    "source": "https://github.com/DCRSDK/Sonic1-DC",
+    "checked": "2026-12-17",
+    "tier": 3
   },
   {
     "game": "Sonic the Hedgehog",
@@ -2629,6 +5279,32 @@
     "source": "https://portmaster.games/port/?name=sonic.2",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Sonic Time Twisted",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Sonic Time Twisted through PortMaster. The package includes the game data.",
+    "notes": "Ported by Jeod, tekkenfede. Architecture: aarch64. Package updated 2026-04-28.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sonictimetwisted",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Jeod, tekkenfede"
+  },
+  {
+    "game": "Sopwith",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install SDL Sopwith 1.7.1-preview2 from the Homebrew Browser.",
+    "notes": "The Wii build includes throttle, elevator, bomb and return-to-base controls.",
+    "next_test": "Check takeoff and return-to-base behavior.",
+    "source": "https://wiibrew.org/wiki/SDL_Sopwith",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Space Harrier",
@@ -2669,6 +5345,32 @@
     "next_test": "Enter a second cave and check item retention."
   },
   {
+    "game": "Spelunky Classic",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Spelunky through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian, JanTrueno. Architecture: aarch64. Package updated 2025-01-14.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=spelunky",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian, JanTrueno"
+  },
+  {
+    "game": "SpongeBob SquarePants: Battle for Bikini Bottom",
+    "origin": "GameCube",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Use the US GQPE78 revision 0 disc as bfbb.iso. Run the release setup with Python 3.10 or later and FFmpeg. Copy the converted bfbb contents to ux0:data/bfbb.",
+    "notes": "Install the VPK and libshacccg.suprx. Touch the top left corner for graphics settings.",
+    "next_test": "Check music after a respawn on the Jellyfish Fields slide.",
+    "source": "https://github.com/Rinnegatamante/bfbb-vita",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
     "game": "Star Fox 64",
     "origin": "Nintendo 64",
     "target": "Desktop",
@@ -2678,6 +5380,34 @@
     "next_test": "Check radio chatter and steer through Corneria.",
     "source": "https://github.com/HarbourMasters/Starship",
     "tier": 2
+  },
+  {
+    "game": "Star Wars Jedi Knight - Jedi Academy",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place retail game archives in ports/JediAcademy/base.",
+    "notes": "Ported by brooksytech. Architecture: aarch64. PortMaster device tags: power. Package updated 2025-01-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=jediacademy",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "brooksytech"
+  },
+  {
+    "game": "Star Wars Jedi Knight II - Jedi Outcast",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Put the full game archives in ports/JediOutcast/base.",
+    "notes": "Ported by brooksytech. Architecture: aarch64. PortMaster device tags: power. Package updated 2025-01-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=jedioutcast",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "brooksytech"
   },
   {
     "game": "Star Wars Jedi Knight: Dark Forces II",
@@ -2692,6 +5422,60 @@
     "tier": 2
   },
   {
+    "game": "Star Wars Jedi Knight: Dark Forces II",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Add the Jedi Knight resource archives to Resource/ and the episode archives to Episode/ in OpenJKDF2x. Run default.xbe.",
+    "notes": "Mysteries of the Sith also needs its resource and episode GOO files.",
+    "next_test": "Finish the first mission and save.",
+    "source": "https://github.com/GTTeancum/OpenJKDF2ogx",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Stardew Valley",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the compatibility branch on Steam or GOG. Place its data in stardewvalley/gamedata.",
+    "notes": "Listed as Stardew Valley Compatibility. Ported by Johnny on Flame. Architecture: aarch64. Package updated 2026-06-22.",
+    "next_test": "Sleep through the first night and reload the save.",
+    "source": "https://portmaster.games/port/?name=stardewvalley",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Stargrove Scramble",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Stargrove Scramble through PortMaster. The package includes the game data.",
+    "notes": "Ported by Kompaan. Architecture: aarch64. Package updated 2026-09-09.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=stargrovescramble",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Kompaan"
+  },
+  {
+    "game": "Steamworld Dig",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Westonpack. Put the GOG Linux installer in steamworlddig/installer and allow a few minutes on first launch.",
+    "notes": "Ported by Rehex. Architecture: armhf. PortMaster device tags: armhf. Package updated 2025-11-09.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=steamworlddig",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Rehex"
+  },
+  {
     "game": "Street Fighter III: 3rd Strike",
     "origin": "PlayStation 2",
     "target": "PSP",
@@ -2704,6 +5488,20 @@
     "model": "no",
     "evidence": "Setup",
     "checked": "2026-12-17"
+  },
+  {
+    "game": "Streets of Rage Remake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy sorr.dat and the mod and palettes directories to ports/sorr.",
+    "notes": "Listed as SorR. Ported by Christian_Haitian. Architecture: armhf. Package updated 2024-08-16.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=sorr",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
   },
   {
     "game": "Subway Surfers",
@@ -2769,6 +5567,18 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "Super Mario 64",
+    "origin": "Nintendo 64",
+    "target": "PlayStation",
+    "evidence": "Setup",
+    "requirements": "Supply a US cartridge dump named baserom.us.z64 at the repository root. Follow the PSX build instructions.",
+    "notes": "The DualShock fork supports only the US build. It adds variable rumble strength.",
+    "next_test": "Check the analog stick and rumble after a fall.",
+    "source": "https://github.com/Carl-Llewellyn/sm64-psx",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Super Mario 64 DS",
     "origin": "Nintendo DS",
     "target": "PSP",
@@ -2795,6 +5605,18 @@
     "tier": 4
   },
   {
+    "game": "Super Mario War",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy both apps/ and smw/ to the SD root. Launch the Wii build through the Homebrew Channel.",
+    "notes": "The port expects a fixed list of music files. Keep the supplied filenames.",
+    "next_test": "Start a two-player match and check music on the next map.",
+    "source": "https://wiibrew.org/wiki/Super_Mario_War_Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Super Mario World",
     "origin": "SNES",
     "target": "Desktop",
@@ -2804,6 +5626,32 @@
     "next_test": "Check the first overworld save and reload.",
     "source": "https://github.com/snesrev/smw",
     "tier": 4
+  },
+  {
+    "game": "Super Meat Boy",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Linux Steam files in ports/supermeatboy/gamedata.",
+    "notes": "Ported by fexofenadine. Architecture: armhf. Package updated 2024-05-29.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=supermeatboy",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "fexofenadine"
+  },
+  {
+    "game": "Super Pang",
+    "origin": "Arcade",
+    "target": "Saturn",
+    "evidence": "Setup",
+    "requirements": "Load Super Pang Saturn using an optical drive emulator or CD-R with Pseudo Saturn Kai.",
+    "notes": "The developer supports PAL and NTSC consoles without an expansion RAM cartridge.",
+    "next_test": "Compare bubble movement at 50 Hz and 60 Hz.",
+    "source": "https://maringarcia.itch.io/super-pang-sega-saturn",
+    "checked": "2026-12-17",
+    "tier": 1
   },
   {
     "game": "Super Quartet",
@@ -2829,6 +5677,58 @@
     "tier": 1
   },
   {
+    "game": "SuperTux",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install SuperTux through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=supertux",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
+  },
+  {
+    "game": "SuperTux",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Copy the release's apps directory to the root of an SD card or USB drive.",
+    "notes": "Version 1.3 uses SDL Wii and is listed in the Open Shop Channel.",
+    "next_test": "Clear a stage and reload the world map from USB.",
+    "source": "https://wiibrew.org/wiki/SuperTux_Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "SuperTuxKart",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install SuperTuxKart through PortMaster. The package includes the game data.",
+    "notes": "Ported by Bamboozler. Architecture: aarch64. Package updated 2025-10-04.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=supertuxkart",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Bamboozler"
+  },
+  {
+    "game": "SYASokoban",
+    "origin": "PC",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Install the Wii build from the Homebrew Browser and use the Wii Remote pointer.",
+    "notes": "The port includes pathfinding and lets you undo multiple moves.",
+    "next_test": "Push a crate into a corner and undo the last three moves.",
+    "source": "https://wiibrew.org/wiki/SYASokoban_Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Syndicate",
     "origin": "DOS",
     "target": "PortMaster (Linux handhelds)",
@@ -2841,6 +5741,44 @@
     "tier": 2
   },
   {
+    "game": "Syobon Action",
+    "origin": "Windows",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "Launch the Open Shop Channel build with a sideways Wii Remote or a GameCube controller.",
+    "notes": "The port contains nine stages of the freeware platform game.",
+    "next_test": "Check jump timing with both control schemes.",
+    "source": "https://wiibrew.org/wiki/Syobon_Action_Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
+    "game": "Tails Adventure Remake",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Tails Adventure Remake through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2024-06-29.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=tailsadventure",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "Tekken",
+    "origin": "PlayStation",
+    "target": "Saturn",
+    "evidence": "Setup",
+    "requirements": "Use the December 1, 2026 Saturn build with SAROO, Satiator or Mednafen.",
+    "notes": "The developer tested SAROO. The Satiator update fixes ending videos but leaves minor graphics issues.",
+    "next_test": "Finish Arcade mode on Satiator and verify the ending movie.",
+    "source": "https://franmatsusaka.itch.io/tekken-1-sega-saturn",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Tempest 2000",
     "origin": "Atari Jaguar",
     "target": "Sega CD",
@@ -2851,6 +5789,20 @@
     "source": "https://github.com/pleft/mega-tempest",
     "checked": "2026-12-17",
     "tier": 1
+  },
+  {
+    "game": "The Binding Of Isaac: Rebirth",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Steam base game depot specified by the project. DLC and the GOG release are unsupported.",
+    "notes": "Ported by BinaryCounter. Architecture: aarch64. Package updated 2026-08-21.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=tboirebirth",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "BinaryCounter"
   },
   {
     "game": "The Blues Brothers",
@@ -2879,6 +5831,18 @@
     "author": "meetox80"
   },
   {
+    "game": "The Conduit HD",
+    "origin": "Android",
+    "target": "PS Vita",
+    "evidence": "Setup",
+    "requirements": "Put libTheConduit.so from the APK’s lib/armeabi-v7a folder and the OBB renamed main.obb in ux0:data/conduit. Use kubridge and libshacccg.suprx. Add FdFix only if rePatch is absent.",
+    "notes": "The author lists main.11.com.highvoltage.theconduit.obb. Updating an existing setup only requires the new VPK.",
+    "next_test": "Reload a checkpoint and check aiming.",
+    "source": "https://github.com/Rinnegatamante/conduit_vita",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "The Elder Scrolls II: Daggerfall",
     "author": "Gixel225",
     "model": "unknown",
@@ -2902,6 +5866,18 @@
     "next_test": "Test character creation and menu navigation.",
     "source": "https://portmaster.games/port/?name=openmw",
     "ready": false,
+    "tier": 2
+  },
+  {
+    "game": "The Elder Scrolls III: Morrowind",
+    "origin": "PC",
+    "target": "Switch",
+    "evidence": "Setup",
+    "requirements": "Extract the OpenMW Switch release to the SD card’s switch folder. Place Data Files and Morrowind.ini in /switch/openmw/data/.",
+    "notes": "The developer warns that exiting with Home during loading can crash the game.",
+    "next_test": "Check the first indoor-to-outdoor transition.",
+    "source": "https://github.com/fgsfdsfgs/openmw/releases",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -2951,6 +5927,18 @@
     "tier": 4
   },
   {
+    "game": "The Legend of Zelda: Majora's Mask",
+    "origin": "Nintendo 64",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Place the US v1.0 dump in the project folder as baserom.z64. Run build.bat with RXDK installed.",
+    "notes": "The port uses 2Ship2Harkinian and supports a widescreen HUD.",
+    "next_test": "Play the Song of Time and reload the save.",
+    "source": "https://github.com/Team-Resurgent/Majoras-X",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "The Legend of Zelda: Majora’s Mask",
     "origin": "Nintendo 64",
     "target": "Desktop",
@@ -2971,6 +5959,18 @@
     "next_test": "Check analog movement and save in Kokiri Forest.",
     "source": "https://github.com/HarbourMasters/Shipwright",
     "tier": 2
+  },
+  {
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "origin": "GameCube",
+    "target": "Dreamcast",
+    "evidence": "Setup",
+    "requirements": "Use the European GameCube Master Quest debug ROM in baseroms/gc-eu-mq-dbg/. Build with KallistiOS 2.2 or later and sh4zam.",
+    "notes": "This build requires the debug ROM. A retail Nintendo 64 cartridge dump will not work.",
+    "next_test": "Check the first dungeon transition and music.",
+    "source": "https://github.com/jnmartin84/oot-dc",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "The Legend of Zelda: Ocarina of Time",
@@ -2996,6 +5996,18 @@
     "next_test": "Switch characters and check room transitions.",
     "source": "https://github.com/nop90/MazeOfGalious-3ds/releases/tag/v1.0",
     "tier": 1
+  },
+  {
+    "game": "The Secret of Monkey Island",
+    "origin": "PC",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Build from the English or Italian DOS VGA floppies. Put 000.LFL, 901.LFL through 904.LFL and DISK01.LEC through DISK04.LEC in MI_1/.",
+    "notes": "The 6 MB cartridge saves to a RetroHQ GameDrive SD card.",
+    "next_test": "Save at the Scumm Bar and reload after a restart.",
+    "source": "https://github.com/vs-sr-dev/jag-monkeyisland",
+    "checked": "2026-12-17",
+    "tier": 4
   },
   {
     "game": "The Settlers",
@@ -3046,6 +6058,48 @@
     "source": "https://gameblabla.itch.io/time-gal-for-nec-pc-fx",
     "checked": "2026-12-17",
     "tier": 3
+  },
+  {
+    "game": "Timespinner",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Use the Linux files in ports/timespinner/gamedata.",
+    "notes": "Ported by Johnny on Flame. Architecture: . Package updated 2025-01-20.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=timespinner",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
+  },
+  {
+    "game": "Tiny Crate",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Tiny Crate through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2024-04-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=tiny-crate",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
+    "game": "TMNT: Shredder's Revenge",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Copy the game data to ports/tmntsr/gamedata/. Remove older versions of the port first.",
+    "notes": "Ported by Johnny on Flame. Architecture: . Package updated 2026-09-02.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=tmntsr",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Johnny on Flame"
   },
   {
     "game": "Tomb Raider",
@@ -3116,6 +6170,18 @@
     "checked": "2026-12-17"
   },
   {
+    "game": "Touhou 6: The Embodiment of Scarlet Devil",
+    "origin": "PC",
+    "target": "PlayStation 2",
+    "evidence": "Setup",
+    "requirements": "Copy the original Japanese DAT archives and bgm folder into basegame/. Run make iso with PS2DEV.",
+    "notes": "The developer reports a successful build. Runtime remains unverified.",
+    "next_test": "Check that the title screen loads and start stage one.",
+    "source": "https://github.com/sammwyy/th06-ps2",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Touhou 7 Perfect Cherry Blossom",
     "origin": "PC",
     "target": "PSP",
@@ -3184,6 +6250,32 @@
     "tier": 1
   },
   {
+    "game": "Trigger Rally",
+    "origin": "PC",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Install the Python requirements and run make -j4 all. Use releases/trigger-rally-jaguar.j64.",
+    "notes": "The experimental 4 MB build lets you drive. The full game conversion is unfinished.",
+    "next_test": "Drive a lap and check steering response.",
+    "source": "https://github.com/haroldo-ok/trigger-rally-jaguar",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Trigger Rally",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Trigger Rally through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2024-10-21.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=triggerrally",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
     "game": "Triple Punch",
     "origin": "Arcade",
     "target": "Atari 7800",
@@ -3196,6 +6288,18 @@
     "tier": 1
   },
   {
+    "game": "Tutankham",
+    "origin": "Arcade",
+    "target": "Genesis",
+    "evidence": "Setup",
+    "requirements": "Use the v1.1 SRB recipe with ShinobiZ ROM Builder 1.9.1 on Windows. Supply your arcade parent set and run Check ROM.",
+    "notes": "The developer verified emulation. The cartridge save feature still needs a flash cart test.",
+    "next_test": "Change a button assignment and check that it survives a restart.",
+    "source": "https://shinobiz72.itch.io/tutankham",
+    "checked": "2026-12-17",
+    "tier": 3
+  },
+  {
     "game": "Tyrian",
     "origin": "DOS",
     "target": "Nintendo 3DS",
@@ -3205,6 +6309,46 @@
     "next_test": "Check weapon upgrades. The release disables high-score name entry.",
     "source": "https://github.com/nop90/Opentyrian-3ds/releases/tag/v1.1",
     "tier": 1
+  },
+  {
+    "game": "Tyrian",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install OpenTyrian through PortMaster. The package includes the game data.",
+    "notes": "Listed as OpenTyrian. Ported by Christian_Haitian. Architecture: aarch64, x86_64. Package updated 2026-04-02.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=opentyrian",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian"
+  },
+  {
+    "game": "Tyrian",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Place the freeware Tyrian 2.1 data files beside the XbTyrian executable.",
+    "notes": "The developer rules out Tyrian 1.x, 2.0 and Tyrian 2000 files.",
+    "next_test": "Complete an episode stage and visit the shop.",
+    "source": "https://github.com/Darkone83/XbTyrian",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
+    "game": "Tyrian 2000",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Open Tyrian 2000 through PortMaster. The package includes the game data.",
+    "notes": "Listed as Open Tyrian 2000. Ported by t0b10. Architecture: aarch64, x86_64. Package updated 2025-09-23.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=opentyrian2000",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "t0b10"
   },
   {
     "game": "Ugh!",
@@ -3289,6 +6433,20 @@
     "author": "mofazz"
   },
   {
+    "game": "Undertale",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the Steam or GOG installation contents in ports/undertale/assets.",
+    "notes": "Ported by krishenriksen, Jeod, Ganimoth, curious_idiot. Architecture: aarch64. Package updated 2025-08-01.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=undertale",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "krishenriksen, Jeod, Ganimoth, curious_idiot"
+  },
+  {
     "game": "Unreal",
     "origin": "PC",
     "target": "PSP",
@@ -3314,6 +6472,18 @@
     "tier": 3
   },
   {
+    "game": "Unreal Tournament",
+    "origin": "PC",
+    "target": "Xbox",
+    "evidence": "Setup",
+    "requirements": "Merge Maps, Textures, Sounds and Music from the PC Game of the Year edition into the Xbox v1.2 release.",
+    "notes": "Keep the Xbox System folder intact. The first Start press after the intro opens profile selection.",
+    "next_test": "Save a profile and play a bot match.",
+    "source": "https://github.com/GTTeancum/UT99-Xbox-Releases",
+    "checked": "2026-12-17",
+    "tier": 2
+  },
+  {
     "game": "VVVVVV",
     "author": "dntrnk",
     "model": "yes",
@@ -3328,6 +6498,32 @@
     "next_test": "Test startup on a PSP-1000 with Categories Lite enabled."
   },
   {
+    "game": "VVVVVV",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install VVVVVV through PortMaster. The package includes the game data.",
+    "notes": "Ported by Christian_Haitian, Snow, beniamino. Architecture: aarch64. Package updated 2025-05-12.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=vvvvvv",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Christian_Haitian, Snow, beniamino"
+  },
+  {
+    "game": "Wacky Races",
+    "origin": "Game Boy Color",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Put your European six-language .gbc dump in the project folder. Run python build.py to make build/wacky.j64.",
+    "notes": "The developer reports that races run at about half speed on a Jaguar, even when emulators show full speed.",
+    "next_test": "Compare one lap on hardware with the same lap in BigPEmu.",
+    "source": "https://github.com/eastchild/Wacky-Races-Jaguar",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
     "game": "Warcraft II",
     "origin": "PC",
     "target": "PortMaster (Linux handhelds)",
@@ -3337,6 +6533,44 @@
     "next_test": "Train a worker and issue a harvest order.",
     "source": "https://portmaster.games/port/?name=wargus",
     "ready": false,
+    "tier": 2
+  },
+  {
+    "game": "Widelands",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Widelands through PortMaster. The package includes the game data.",
+    "notes": "Ported by Cebion, kloptops. Architecture: aarch64. PortMaster device tags: !lowres. Package updated 2024-11-07.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=widelands",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "Cebion, kloptops"
+  },
+  {
+    "game": "Wolfenstein 3D",
+    "origin": "PC",
+    "target": "Atari Jaguar",
+    "evidence": "Setup",
+    "requirements": "Build the toolchain and run make rom with DATA pointing to the shareware v1.4 WL1 files.",
+    "notes": "Only the first episode works. The six-episode WL6 release is unsupported.",
+    "next_test": "Finish the shareware episode on a Jaguar.",
+    "source": "https://github.com/Jabba/wolf3d-jag",
+    "checked": "2026-12-17",
+    "tier": 4
+  },
+  {
+    "game": "Wolfenstein 3D",
+    "origin": "DOS",
+    "target": "Nintendo 3DS",
+    "evidence": "Setup",
+    "requirements": "Place the matching full or shareware 3DSX in /3ds/wolf4sdl. Copy v1.4 WL6 or WL1 files into its wolf3d folder.",
+    "notes": "Use the shareware build with WL1 files. The full build supports GT, id and Activision releases.",
+    "next_test": "Check the elevator transition to floor two.",
+    "source": "https://github.com/hax0kartik/wolf4sdl-3ds",
+    "checked": "2026-12-17",
     "tier": 2
   },
   {
@@ -3366,6 +6600,18 @@
     "tier": 1
   },
   {
+    "game": "Wolfenstein 3D",
+    "origin": "DOS",
+    "target": "Wii",
+    "evidence": "Setup",
+    "requirements": "The Homebrew Browser build includes shareware. For the full game use the matching engine and put your WL6 files beside boot.dol.",
+    "notes": "Version 1.3 supports AdLib music and a configurable infrared turning dead zone.",
+    "next_test": "Check the turning dead zone on a Wii Remote.",
+    "source": "https://wiibrew.org/wiki/Wolfenstein_3D_Wii",
+    "checked": "2026-12-17",
+    "tier": 1
+  },
+  {
     "game": "Wolfenstein 3D (Akiko Wolf)",
     "origin": "PC",
     "target": "Amiga CD32",
@@ -3392,6 +6638,20 @@
     "author": "wendersondiazx"
   },
   {
+    "game": "World of Goo",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Place the GOG Linux installer in the port folder.",
+    "notes": "Ported by Cebion. Architecture: aarch64. Package updated 2026-04-08.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=worldofgoo",
+    "ready": false,
+    "tier": 2,
+    "checked": "2026-12-17",
+    "author": "Cebion"
+  },
+  {
     "game": "World of Warcraft",
     "origin": "PC",
     "target": "PSP",
@@ -3416,5 +6676,19 @@
     "source": "https://portmaster.games/port/?name=openxcom",
     "ready": false,
     "tier": 2
+  },
+  {
+    "game": "Xmoto",
+    "origin": "PC",
+    "target": "PortMaster (Linux handhelds)",
+    "evidence": "Setup",
+    "requirements": "Install Xmoto through PortMaster. The package includes the game data.",
+    "notes": "Ported by beniamino, Cebion. Architecture: aarch64. PortMaster device tags: !lowres. Package updated 2025-03-03.",
+    "next_test": "Report your device, firmware and how far you got. Check the controls after restarting.",
+    "source": "https://portmaster.games/port/?name=xmoto",
+    "ready": true,
+    "tier": 1,
+    "checked": "2026-12-17",
+    "author": "beniamino, Cebion"
   }
 ]

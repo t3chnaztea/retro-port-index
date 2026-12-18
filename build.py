@@ -73,9 +73,9 @@ def page(file, title, desc, body, photo='gp2.png'):
 <link rel="canonical" href="{url}"><meta property="og:type" content="website">
 <meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}images/{photo}">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav>{link('index.html','Retro Port Index')}{link('all.html','All ports')}{link('coverage.html','Coverage')}{link(REPO,'GitHub ↗')}</nav>
+<header><nav>{link('index.html','Retro Port Index')}{link('all.html','Port table')}{link('coverage.html','Coverage')}{link(REPO,'GitHub ↗')}</nav>
 {body}
 <div class="end">{link('index.html','Systems')} {link('evidence.html','Test reports')} {link('credits.html','Image credits')} {link(REPO+'/issues/new','Suggest a port ↗')} {link('ports.json','JSON')}<br>Updated December 17, 2026</div>
 </main></body></html>
@@ -94,7 +94,7 @@ def tile(t):
 <strong>{h(s['title'])}</strong><small>{n} port{'s' if n!=1 else ''}</small></a>"""
 
 
-def card(p, full=False):
+def card(p):
     t, name, source = p['target'], p['game'], p['source']
     links = [link(source,author(p)+' ↗')]
     if 'patcher' in p:
@@ -105,7 +105,7 @@ def card(p, full=False):
         pkg = parse_qs(urlsplit(source).query)['name'][0]
         links.append(link('https://github.com/PortsMaster/PortMaster-New/tree/main/ports/'+pkg,'Package ↗'))
     key = anchor(p)
-    url = (slug(t)+'.html' if full else '')+'#'+key
+    url = '#'+key
     model = ' · PSP-1000 '+MODELS[p['model']] if t=='PSP' else ''
     img = shot(t,name) if (t,name) in SHOTS else ''
     return f"""<article id="{key}" data-kind="{p['evidence']}" data-system="{h(t)}" data-ready="{int(bool(p.get('ready')))}">
@@ -114,7 +114,26 @@ def card(p, full=False):
 <h3>What you need</h3><p>{h(p['requirements'])}</p>
 <h3>{BADGES[p['evidence']]}</h3><p>{h(p['notes'])}</p>
 <details><summary>Next test</summary><p>{h(p['next_test'])}</p></details>
-<footer>{' '.join(links)} {link("#tier-"+str(p["tier"]),"↑ List") if not full and counts[t]>10 else ""}</footer></article>"""
+<footer>{' '.join(links)} {link("#tier-"+str(p["tier"]),"↑ List") if counts[t]>10 else ""}</footer></article>"""
+
+
+def port_table():
+    headers = ['Game','System','Setup','Project','Evidence']
+    head = ''.join(f'<th scope="col">{name}</th>' for name in headers)
+    rows = []
+    for p in ports:
+        t = p['target']
+        key = anchor(p)
+        device = slug(t)+'.html'
+        cells = [link(device+'#'+key,p['game']), link(device,systems[t]['title']),
+                 TIERS[p['tier']], link(p['source'],author(p)), BADGES[p['evidence']]]
+        search = h(' '.join([p['requirements'],p['notes'],p['source']]))
+        rows.append(f'<tr id="{key}" data-kind="{p["evidence"]}" data-system="{h(t)}" '
+                    f'data-ready="{int(bool(p.get("ready")))}" data-search="{search}">'
+                    + ''.join(f'<td>{c}</td>' for c in cells)+'</tr>')
+    return (f'<div class="scroll" tabindex="0" role="region" aria-label="All ports">'
+            f'<table class="catalog"><thead><tr>{head}</tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
 def listing(t, rows):
@@ -134,7 +153,7 @@ def listing(t, rows):
             status = MODELS[p['model']] if psp else BADGES[p['evidence']]
             out += f"""<tr><td>{link('#'+anchor(p),p['game'])}</td><td>{link(p['source'],author(p))}</td><td>{status}</td></tr>"""
         out += '</tbody></table>'
-    return out
+    return out + '<script defer src="filter.js?v=4"></script>'
 
 
 jumps = ''.join(link('#'+g.lower(),g) for g in groups)
@@ -145,12 +164,13 @@ for g in groups:
 gallery = ''.join(shot(*k) for k in SHOTS)
 desc = f'Browse {total} fan ports, source ports and homebrew projects by system. Find game files, installation notes and hardware reports.'
 page('index.html','Retro Port Index | Console, handheld and PC game ports',desc,f"""
-<h1>Browse by system</h1><div class="links">{jumps}{link('#screenshots','Screenshots')}{link('all.html',f'All {total} ports →')}</div>
+<h1>Browse by system</h1><div class="links">{jumps}{link('#screenshots','Screenshots')}{link('all.html',f'Table view · {total} ports')}</div>
 </header><main>{tiles}<h2 id="screenshots">Gameplay screenshots</h2><div class="cards">{gallery}</div>
-<script src="filter.js?v=3"></script>""")
+<script src="filter.js?v=4"></script>""")
 page('all.html','All retro game ports | Retro Port Index',desc,f"""
-<h1>All {total} ports</h1></header><main><p hidden id="result"></p>
-<div class="cards">{''.join(card(p,True) for p in ports)}</div><script src="filter.js?v=3"></script>""")
+<h1>All {total} ports</h1><div class="links">{link('index.html','← Browse by system')}</div></header>
+<main><p hidden id="result"></p>
+{port_table()}<script src="filter.js?v=4"></script>""")
 for t,s in systems.items():
     rows = [p for p in ports if p['target']==t]
     title = s['title']

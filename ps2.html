@@ -1,22 +1,64 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlayStation 2 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation 2 games including Quake II.">
+<title>PlayStation 2 game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for PlayStation 2 games including Doom, Duke Nukem 3D, Jazz Jackrabbit 2.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/ps2.html"><meta property="og:type" content="website">
-<meta property="og:title" content="PlayStation 2 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation 2 games including Quake II.">
+<meta property="og:title" content="PlayStation 2 game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for PlayStation 2 games including Doom, Duke Nukem 3D, Jazz Jackrabbit 2.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/ps2.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/ps2.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/ps2.jpg" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>PlayStation 2 ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#quake-ii-ps2">Quake II</a></td><td><a href="https://github.com/glampert/quake2-ps2">glampert</a></td><td>Setup notes</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="quake-ii-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<h1>PlayStation 2 ports</h1></div></div></header><main><h2 id="tier-1">Install the port <small>4</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#duke-nukem-3d-ps2">Duke Nukem 3D</a></td><td><a href="https://github.com/Arawn-Davies/ps2uke">Arawn-Davies</a></td><td>Setup notes</td></tr><tr><td><a href="#prince-of-persia-ps2">Prince of Persia</a></td><td><a href="https://github.com/alekszverr-jpg/SDLPoP-PS2">alekszverr-jpg</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-ps2">Quake</a></td><td><a href="https://github.com/Arawn-Davies/ps2quake">Arawn-Davies</a></td><td>Setup notes</td></tr><tr><td><a href="#slendytubbies-ps2">Slendytubbies</a></td><td><a href="https://github.com/LucianoDoS/slendytubbies-ps2">LucianoDoS</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-2">Add game files <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#doom-ps2">Doom</a></td><td><a href="https://github.com/israpps/prboom-plus">israpps</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-ii-ps2">Quake II</a></td><td><a href="https://github.com/glampert/quake2-ps2">glampert</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#jazz-jackrabbit-2-ps2">Jazz Jackrabbit 2</a></td><td><a href="https://github.com/deathkiller/jazz2">deathkiller</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-4">Build from source <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#touhou-6-the-embodiment-of-scarlet-devil-ps2">Touhou 6: The Embodiment of Scarlet Devil</a></td><td><a href="https://github.com/sammwyy/th06-ps2">sammwyy</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="doom-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#doom-ps2">Doom</a></h2>
+<b>Add game files</b>
+<h3>What you need</h3><p>Extract the PS2 PrBoom-Plus release to USB. Add your Doom WAD and launch the ELF from mass0: in wLaunchELF.</p>
+<h3>Setup notes</h3><p>The maintainer has not verified hard drive or memory card installs.</p>
+<details><summary>Next test</summary><p>Finish E1M1 from USB.</p></details>
+<footer><a href="https://github.com/israpps/prboom-plus">israpps ↗</a> </footer></article><article id="duke-nukem-3d-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#duke-nukem-3d-ps2">Duke Nukem 3D</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Boot the ps2uke v0.1.0 shareware ISO in PCSX2 or on a homebrew-enabled PS2.</p>
+<h3>Setup notes</h3><p>The launcher can save the selected video mode to a memory card.</p>
+<details><summary>Next test</summary><p>Switch to 480p and check that the setting survives a restart.</p></details>
+<footer><a href="https://github.com/Arawn-Davies/ps2uke">Arawn-Davies ↗</a> </footer></article><article id="jazz-jackrabbit-2-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#jazz-jackrabbit-2-ps2">Jazz Jackrabbit 2</a></h2>
+<b>Convert or patch files</b>
+<h3>What you need</h3><p>Use Content Swapper to generate a disc from the original PC data. For MX4SIO, put the ELF and converted content tree in mass0:/Games/Jazz2/.</p>
+<h3>Setup notes</h3><p>The MX4SIO build also writes saves in that directory.</p>
+<details><summary>Next test</summary><p>Reload a saved game from the SD adapter.</p></details>
+<footer><a href="https://github.com/deathkiller/jazz2">deathkiller ↗</a> </footer></article><article id="prince-of-persia-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#prince-of-persia-ps2">Prince of Persia</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Run PRINCE.ELF from the PS2 release. The package includes title.cfg for OPL Apps.</p>
+<h3>Setup notes</h3><p>The executable includes the game data. It needs no external SDLPoP.ini.</p>
+<details><summary>Next test</summary><p>Finish the opening level on a PS2 controller.</p></details>
+<footer><a href="https://github.com/alekszverr-jpg/SDLPoP-PS2">alekszverr-jpg ↗</a> </footer></article><article id="quake-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#quake-ps2">Quake</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Load the ps2quake v1 quake.iso release in PCSX2.</p>
+<h3>Setup notes</h3><p>The release author had not tested this image on a console. A separate source build accepts retail PAK0.PAK and PAK1.PAK.</p>
+<details><summary>Next test</summary><p>Boot the ISO on a PS2 and check audio in the first level.</p></details>
+<footer><a href="https://github.com/Arawn-Davies/ps2quake">Arawn-Davies ↗</a> </footer></article><article id="quake-ii-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
 <small>PC → PlayStation 2</small><h2><a href="#quake-ii-ps2">Quake II</a></h2>
 <b>Add game files</b>
 <h3>What you need</h3><p>Extract q2ps2_release_3.23.zip to USB or the internal hard drive. Add baseq2/pak0.pak from the PC game.</p>
 <h3>Setup notes</h3><p>The developer reports gameplay on PS2 and PCSX2. Both PAL and NTSC modes are available.</p>
 <details><summary>Next test</summary><p>Finish the first unit from USB and reload a save.</p></details>
-<footer><a href="https://github.com/glampert/quake2-ps2">glampert ↗</a> </footer></article></div>
+<footer><a href="https://github.com/glampert/quake2-ps2">glampert ↗</a> </footer></article><article id="slendytubbies-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#slendytubbies-ps2">Slendytubbies</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Extract the PS2 v0.1.0 release and launch SLENDY.ELF with Free McBoot.</p>
+<h3>Setup notes</h3><p>This experimental port converts Unity scene data ahead of time.</p>
+<details><summary>Next test</summary><p>Check collision at the edge of the first map.</p></details>
+<footer><a href="https://github.com/LucianoDoS/slendytubbies-ps2">LucianoDoS ↗</a> </footer></article><article id="touhou-6-the-embodiment-of-scarlet-devil-ps2" data-kind="Setup" data-system="PlayStation 2" data-ready="0">
+<small>PC → PlayStation 2</small><h2><a href="#touhou-6-the-embodiment-of-scarlet-devil-ps2">Touhou 6: The Embodiment of Scarlet Devil</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Copy the original Japanese DAT archives and bgm folder into basegame/. Run make iso with PS2DEV.</p>
+<h3>Setup notes</h3><p>The developer reports a successful build. Runtime remains unverified.</p>
+<details><summary>Next test</summary><p>Check that the title screen loads and start stage one.</p></details>
+<footer><a href="https://github.com/sammwyy/th06-ps2">sammwyy ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

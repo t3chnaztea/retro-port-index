@@ -1,22 +1,46 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Game Boy Advance game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Game Boy Advance games including Doom.">
+<title>Game Boy Advance game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Game Boy Advance games including Celeste Classic, Celeste Classic 2, Doom.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/gba.html"><meta property="og:type" content="website">
-<meta property="og:title" content="Game Boy Advance game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Game Boy Advance games including Doom.">
+<meta property="og:title" content="Game Boy Advance game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Game Boy Advance games including Celeste Classic, Celeste Classic 2, Doom.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/gba.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/gba.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/gba.png" alt=""><div><a href="index.html#handhelds">← Handhelds</a>
-<h1>Game Boy Advance ports</h1></div></div></header><main><h2 id="tier-3">Convert or patch files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#doom-gba">Doom</a></td><td><a href="https://github.com/doomhack/GBADoom">doomhack</a></td><td>Setup notes</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="doom-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
+<h1>Game Boy Advance ports</h1></div></div></header><main><h2 id="tier-1">Install the port <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#eight-gba">Eight</a></td><td><a href="https://farjer.itch.io/eight-gba">farjer</a></td><td>Setup notes</td></tr><tr><td><a href="#slide-o-snake-gba">Slide-o-Snake</a></td><td><a href="https://mikebloke.itch.io/slideosnakegba">mikebloke</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#doom-gba">Doom</a></td><td><a href="https://github.com/doomhack/GBADoom">doomhack</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-4">Build from source <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#celeste-classic-gba">Celeste Classic</a></td><td><a href="https://github.com/JeffRuLz/Celeste-Classic-GBA">JeffRuLz</a></td><td>Setup notes</td></tr><tr><td><a href="#celeste-classic-2-gba">Celeste Classic 2</a></td><td><a href="https://github.com/Skaleee/Celeste2-GBA">Skaleee</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="celeste-classic-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
+<small>PICO-8 → Game Boy Advance</small><h2><a href="#celeste-classic-gba">Celeste Classic</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Install devkitPro with GBA Development support and run make from the project directory.</p>
+<h3>Setup notes</h3><p>The port changes a few graphics to fit the handheld.</p>
+<details><summary>Next test</summary><p>Check wall jumps and dash timing on a GBA.</p></details>
+<footer><a href="https://github.com/JeffRuLz/Celeste-Classic-GBA">JeffRuLz ↗</a> </footer></article><article id="celeste-classic-2-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
+<small>PICO-8 → Game Boy Advance</small><h2><a href="#celeste-classic-2-gba">Celeste Classic 2</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Install devkitPro with GBA Development selected. Run make to create the GBA file in the project folder.</p>
+<h3>Setup notes</h3><p>The developer tested on an original GBA. The audio differs from the original.</p>
+<details><summary>Next test</summary><p>Compare grapple timing and audio on the first climb.</p></details>
+<footer><a href="https://github.com/Skaleee/Celeste2-GBA">Skaleee ↗</a> </footer></article><article id="doom-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
 <small>PC → Game Boy Advance</small><h2><a href="#doom-gba">Doom</a></h2>
 <b>Convert or patch files</b>
 <h3>What you need</h3><p>Use GbaWadUtil to combine the prebuilt GBADoom engine with your own compatible Doom WAD.</p>
 <h3>Setup notes</h3><p>The engine alone contains no maps. Optional PWADs need the matching base IWAD.</p>
 <details><summary>Next test</summary><p>Compare sound and play speed between a corridor and a large room.</p></details>
-<footer><a href="https://github.com/doomhack/GBADoom">doomhack ↗</a> </footer></article></div>
+<footer><a href="https://github.com/doomhack/GBADoom">doomhack ↗</a> </footer></article><article id="eight-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
+<small>PICO-8 → Game Boy Advance</small><h2><a href="#eight-gba">Eight</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Use the purchased GBA edition or load the free bedroom demo in a GBA emulator.</p>
+<h3>Setup notes</h3><p>The demo covers the first room. The full mystery spans four rooms.</p>
+<details><summary>Next test</summary><p>Follow the spider&#x27;s silk back to a ledge and check movement.</p></details>
+<footer><a href="https://farjer.itch.io/eight-gba">farjer ↗</a> </footer></article><article id="slide-o-snake-gba" data-kind="Setup" data-system="Game Boy Advance" data-ready="0">
+<small>PICO-8 → Game Boy Advance</small><h2><a href="#slide-o-snake-gba">Slide-o-Snake</a></h2>
+<b>Install the port</b>
+<h3>What you need</h3><p>Load slide_o_snake.gba with a GBA flash cart or emulator.</p>
+<h3>Setup notes</h3><p>The handheld release includes Easy, Pillar, Bridges and Crater. Crater has a 46-point goal.</p>
+<details><summary>Next test</summary><p>Finish Crater and check the move count.</p></details>
+<footer><a href="https://mikebloke.itch.io/slideosnakegba">mikebloke ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

@@ -1,22 +1,64 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atari Jaguar game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Atari Jaguar games including Doom.">
+<title>Atari Jaguar game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Atari Jaguar games including Crisis Force, Doom, Indiana Jones and the Fate of Atlantis.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/jaguar.html"><meta property="og:type" content="website">
-<meta property="og:title" content="Atari Jaguar game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Atari Jaguar games including Doom.">
+<meta property="og:title" content="Atari Jaguar game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Atari Jaguar games including Crisis Force, Doom, Indiana Jones and the Fate of Atlantis.">
 <meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/jaguar.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/jaguar.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head><body>
-<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">Port table</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
 <div class="intro"><img src="images/jaguar.jpg" alt=""><div><a href="index.html#consoles">← Consoles</a>
-<h1>Atari Jaguar ports</h1></div></div></header><main><h2 id="tier-4">Build from source <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#doom-jaguar">Doom</a></td><td><a href="https://github.com/ChillyWillyGuru/JagDoomEX">ChillyWillyGuru</a></td><td>Setup notes</td></tr></tbody></table>
-<h2>Game details</h2><div class="cards"><article id="doom-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<h1>Atari Jaguar ports</h1></div></div></header><main><h2 id="tier-4">Build from source <small>8</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#crisis-force-jaguar">Crisis Force</a></td><td><a href="https://github.com/eastchild/Crisis-Force-Jaguar">eastchild</a></td><td>Setup notes</td></tr><tr><td><a href="#doom-jaguar">Doom</a></td><td><a href="https://github.com/ChillyWillyGuru/JagDoomEX">ChillyWillyGuru</a></td><td>Setup notes</td></tr><tr><td><a href="#indiana-jones-and-the-fate-of-atlantis-jaguar">Indiana Jones and the Fate of Atlantis</a></td><td><a href="https://github.com/vs-sr-dev/jag-indianajonesfoa">vs-sr-dev</a></td><td>Setup notes</td></tr><tr><td><a href="#skyroads-jaguar">SkyRoads</a></td><td><a href="https://github.com/vs-sr-dev/jag-skyroads">vs-sr-dev</a></td><td>Setup notes</td></tr><tr><td><a href="#the-secret-of-monkey-island-jaguar">The Secret of Monkey Island</a></td><td><a href="https://github.com/vs-sr-dev/jag-monkeyisland">vs-sr-dev</a></td><td>Setup notes</td></tr><tr><td><a href="#trigger-rally-jaguar">Trigger Rally</a></td><td><a href="https://github.com/haroldo-ok/trigger-rally-jaguar">haroldo-ok</a></td><td>Setup notes</td></tr><tr><td><a href="#wacky-races-jaguar">Wacky Races</a></td><td><a href="https://github.com/eastchild/Wacky-Races-Jaguar">eastchild</a></td><td>Setup notes</td></tr><tr><td><a href="#wolfenstein-3d-jaguar">Wolfenstein 3D</a></td><td><a href="https://github.com/Jabba/wolf3d-jag">Jabba</a></td><td>Setup notes</td></tr></tbody></table><script defer src="filter.js?v=4"></script>
+<h2>Game details</h2><div class="cards"><article id="crisis-force-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>Famicom → Atari Jaguar</small><h2><a href="#crisis-force-jaguar">Crisis Force</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Put the Japanese .nes dump in the project folder. Run python build.py to generate output/CrisisForce.j64.</p>
+<h3>Setup notes</h3><p>The developer played through the first boss. Two-player mode remains untested.</p>
+<details><summary>Next test</summary><p>Start a two-player game and finish stage one.</p></details>
+<footer><a href="https://github.com/eastchild/Crisis-Force-Jaguar">eastchild ↗</a> </footer></article><article id="doom-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
 <small>Doom for Atari Jaguar → Atari Jaguar</small><h2><a href="#doom-jaguar">Doom</a></h2>
 <b>Build from source</b>
 <h3>What you need</h3><p>Save your cartridge dump as src/Doom.j64. Run make wad and follow the Linux build with dosemu2.</p>
 <h3>Setup notes</h3><p>The 4 MiB JagDoomEX.j64 runs from a GameDrive or Skunkboard. The author also lists BigPEmu.</p>
 <details><summary>Next test</summary><p>Finish the first map on a GameDrive and check the next map loads.</p></details>
-<footer><a href="https://github.com/ChillyWillyGuru/JagDoomEX">ChillyWillyGuru ↗</a> <a href="https://www.reddit.com/r/AtariJaguar/comments/1m1cbaa/">Reddit discussion ↗</a> </footer></article></div>
+<footer><a href="https://github.com/ChillyWillyGuru/JagDoomEX">ChillyWillyGuru ↗</a> <a href="https://www.reddit.com/r/AtariJaguar/comments/1m1cbaa/">Reddit discussion ↗</a> </footer></article><article id="indiana-jones-and-the-fate-of-atlantis-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>PC → Atari Jaguar</small><h2><a href="#indiana-jones-and-the-fate-of-atlantis-jaguar">Indiana Jones and the Fate of Atlantis</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Build from the English DOS floppy edition with ATLANTIS.000 and ATLANTIS.001. Keep the manual handy. Use a RetroHQ GameDrive.</p>
+<h3>Setup notes</h3><p>The game exceeds the standard cartridge window. IQ points disappear at power-off.</p>
+<details><summary>Next test</summary><p>Check saving and loading on the Wits path.</p></details>
+<footer><a href="https://github.com/vs-sr-dev/jag-indianajonesfoa">vs-sr-dev ↗</a> </footer></article><article id="skyroads-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>PC → Atari Jaguar</small><h2><a href="#skyroads-jaguar">SkyRoads</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>With RMAC and the Jaguar SDK configured, run build.bat with the original freeware archive or its extracted folder.</p>
+<h3>Setup notes</h3><p>The build produces a 4 MB skyroads.j64 cartridge. The game records completed roads in EEPROM.</p>
+<details><summary>Next test</summary><p>Complete a road and check progress after a power cycle.</p></details>
+<footer><a href="https://github.com/vs-sr-dev/jag-skyroads">vs-sr-dev ↗</a> </footer></article><article id="the-secret-of-monkey-island-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>PC → Atari Jaguar</small><h2><a href="#the-secret-of-monkey-island-jaguar">The Secret of Monkey Island</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Build from the English or Italian DOS VGA floppies. Put 000.LFL, 901.LFL through 904.LFL and DISK01.LEC through DISK04.LEC in MI_1/.</p>
+<h3>Setup notes</h3><p>The 6 MB cartridge saves to a RetroHQ GameDrive SD card.</p>
+<details><summary>Next test</summary><p>Save at the Scumm Bar and reload after a restart.</p></details>
+<footer><a href="https://github.com/vs-sr-dev/jag-monkeyisland">vs-sr-dev ↗</a> </footer></article><article id="trigger-rally-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>PC → Atari Jaguar</small><h2><a href="#trigger-rally-jaguar">Trigger Rally</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Install the Python requirements and run make -j4 all. Use releases/trigger-rally-jaguar.j64.</p>
+<h3>Setup notes</h3><p>The experimental 4 MB build lets you drive. The full game conversion is unfinished.</p>
+<details><summary>Next test</summary><p>Drive a lap and check steering response.</p></details>
+<footer><a href="https://github.com/haroldo-ok/trigger-rally-jaguar">haroldo-ok ↗</a> </footer></article><article id="wacky-races-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>Game Boy Color → Atari Jaguar</small><h2><a href="#wacky-races-jaguar">Wacky Races</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Put your European six-language .gbc dump in the project folder. Run python build.py to make build/wacky.j64.</p>
+<h3>Setup notes</h3><p>The developer reports that races run at about half speed on a Jaguar, even when emulators show full speed.</p>
+<details><summary>Next test</summary><p>Compare one lap on hardware with the same lap in BigPEmu.</p></details>
+<footer><a href="https://github.com/eastchild/Wacky-Races-Jaguar">eastchild ↗</a> </footer></article><article id="wolfenstein-3d-jaguar" data-kind="Setup" data-system="Atari Jaguar" data-ready="0">
+<small>PC → Atari Jaguar</small><h2><a href="#wolfenstein-3d-jaguar">Wolfenstein 3D</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Build the toolchain and run make rom with DATA pointing to the shareware v1.4 WL1 files.</p>
+<h3>Setup notes</h3><p>Only the first episode works. The six-episode WL6 release is unsupported.</p>
+<details><summary>Next test</summary><p>Finish the shareware episode on a Jaguar.</p></details>
+<footer><a href="https://github.com/Jabba/wolf3d-jag">Jabba ↗</a> </footer></article></div>
 <div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>
