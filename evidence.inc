@@ -22,4 +22,4 @@
 <p><strong>Setup documented · 3/5.</strong> Clownacy gives the exact path for Data.rsdk in the <a href="https://github.com/Clownacy/Sonic-CD-11-Decompilation-Wii-U/releases/tag/wiiu-v1.0">wiiu-v1.0 instructions</a>. I'd like a report from someone who played it on a Wii U.</p>
 <h2>What to send</h2>
 <p>Tell me your game edition, build, console or emulator, loader, settings and last checkpoint. Include the steps that failed. A black screen with a version number is useful.</p>
-<div class="links"><a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Report a test</a><a href="index.html">Browse all ports</a></div>
+<div class="links"><a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Report a test</a><a href="index.html">Browse by system</a></div>

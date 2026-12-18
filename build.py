@@ -1,128 +1,186 @@
-"""Build the static Retro Port Index from ports.json with Python 3.10+."""
+"""Generate the Retro Port Index. Requires Python 3.10+."""
 import json
 import re
 from collections import Counter
 from html import escape as h
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import quote_plus, urlsplit, parse_qs
 
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://t3chnaztea.github.io/retro-port-index/'
 REPO = 'https://github.com/t3chnaztea/retro-port-index'
-CHECKED = '17 December 2026'
-SYSTEMS = {
-    'Saturn': ('saturn', 'Sega Saturn', 'Check disc editions, SAROO reports and CD-R tests for Sonic CD, Snatcher and Night Trap.'),
-    'GameCube': ('gamecube', 'Nintendo GameCube', 'Find the Swiss settings for Mario Kart Arcade GP 2 or set up Cannon Fodder and Quake on a GameCube.'),
-    'PSP': ('psp', 'PSP', 'Check the Dreamcast revision for Jet Grind Radio, the US ROM for Mario Kart 64 and the PSP models that can run Quake III.'),
-    'PS Vita': ('vita', 'PS Vita', 'Check Android package versions, plugin requirements and file locations for GTA, Max Payne, Final Fantasy and more.'),
-    'Nintendo 3DS': ('3ds', 'Nintendo 3DS', 'Find the right 3DS homebrew archive for Tyrian, Rick Dangerous, SuperTux and more.'),
-    'Wii U': ('wii-u', 'Wii U', 'Sonic CD and Sonic Mania both use Data.rsdk. They look in different folders. Check the paths here.'),
-    'Switch': ('switch', 'Nintendo Switch', 'Find the right game files for Perfect Dark, Duke Nukem 3D, Quake, Blood and Unreal on Switch.'),
-    'Desktop': ('desktop', 'PC and Mac', 'Compare desktop ports of classic console and computer games. Check the project page for supported operating systems.'),
-    'PortMaster (Linux handhelds)': ('portmaster', 'PortMaster', 'See which Linux handheld ports include playable data and which ones need files from your own copy.')
+THREAD = 'https://www.reddit.com/r/PSP/comments/1x1qrgu/megathread_the_ultimate_collection_of_psp_ports/'
+TIERS = {1:'Install the port', 2:'Add game files', 3:'Convert or patch files', 4:'Build from source', 5:'Archived releases'}
+BADGES = {'Setup':'Setup notes','Console':'Console report','Emulator':'Emulator report'}
+MODELS = {'yes':'Yes','no':'No','unknown':'Unknown','experimental':'Experimental'}
+SHOTS = {
+    ('GameCube','Mario Kart Arcade GP 2'): ('gp2','GameCube · DOL-001','mario-kart-gp2-gamecube/releases/tag/v1.0.0'),
+    ('Saturn','Night Trap'): ('trap','Beetle Saturn','night-trap-saturn/blob/main/docs/media/gameplay.mp4'),
+    ('Saturn','Snatcher'): ('snatcher','Beetle Saturn','snatcher-saturn/blob/main/media/gameplay.mp4')
 }
-BADGES = {'Setup':'Setup notes only','Console':'Console report','Emulator':'Emulator report only'}
-ports = json.loads((ROOT/'ports.json').read_text())
-counts = Counter(r['target'] for r in ports)
+systems, ports, survey = [json.loads((ROOT/f'{k}.json').read_text()) for k in ('systems','ports','survey')]
+variants = Counter((p["target"],p["game"]) for p in ports)
+counts = Counter(p['target'] for p in ports)
 total = len(ports)
-games = len({r['game'] for r in ports})
-assert set(counts) == set(SYSTEMS)
-assert len({(r['game'], r['target'], r['source']) for r in ports}) == total
-for r in ports:
-    for url in (r['source'], r.get('patcher', BASE)):
-        assert urlsplit(url).scheme == 'https' and urlsplit(url).netloc in (
-            'github.com','portmaster.games','t3chnaztea.github.io')
-    assert all(r[k] for k in ('game','origin','requirements','notes','next_test'))
+paths = []
+groups = ['Consoles','Handhelds','Computers']
 
 
 def link(url, text):
     return f'<a href="{h(url)}">{h(text)}</a>'
 
 
-def anchor(r):
-    return re.sub('[^a-z0-9]+','-',r['game'].lower()).strip('-')+'-'+SYSTEMS[r['target']][0]
+def slug(t):
+    return systems[t]['slug']
 
 
-def card(r, system_page=False):
-    name, target, source = r['game'], r['target'], r['source']
-    slug, title, _ = SYSTEMS[target]
-    evidence = r['evidence']
-    key = anchor(r)
-    url = '#'+key if system_page else f'{slug}.html#{key}'
-    pm = urlsplit(source).netloc == 'portmaster.games'
-    credit = 'PortMaster' if pm else urlsplit(source).path.split('/')[1]
-    links = [link(source,credit+' ↗')]
-    if pm:
-        package = parse_qs(urlsplit(source).query)['name'][0]
-        links.append(link('https://github.com/PortsMaster/PortMaster-New/tree/main/ports/'+package,'Package ↗'))
-    if 'patcher' in r:
-        links.append(link(r['patcher'],'Patcher ↗'))
-    alias = {'Saturn':'sega saturn', 'GameCube':'nintendo gamecube gcn', 'PSP':'playstation portable',
-             'PS Vita':'playstation vita', 'Desktop':'pc', 'Switch':'nintendo switch'}.get(target,'')
-    return f"""<article id="{key}" data-kind="{evidence}" data-system="{h(target)}" data-ready="{'yes' if r.get('ready') else 'no'}" data-search="{h(alias+' '+source)}">
-<small>{h(r['origin'])} → {h(target)}</small>
-<h2>{link(url,name)}</h2><b>{BADGES[evidence]}</b>
-<h3>What you need</h3><p>{h(r['requirements'])}</p>
-<h3>What we know</h3><p>{h(r['notes'])}</p>
-<details><summary>Next test</summary><p>{h(r['next_test'])}</p></details>
-<footer>{' '.join(links)}</footer></article>"""
+def author(p):
+    u = urlsplit(p['source'])
+    if p.get('author'):
+        return p['author']
+    if u.netloc == 'github.com':
+        return u.path.split('/')[1]
+    if u.netloc == 'portmaster.games':
+        return 'PortMaster'
+    return u.netloc.removeprefix('www.').removesuffix('.itch.io')
 
 
-def page(file,title,description,body):
-    url = BASE + ('' if file == 'index.html' else file)
+def anchor(p):
+    name = p['game'] + ('-'+author(p) if variants[p['target'],p['game']]>1 else '')
+    return re.sub('[^a-z0-9]+','-',name.lower()).strip('-')+'-'+slug(p['target'])
+
+
+assert counts.keys() == systems.keys()
+assert len(set(map(slug, systems))) == len(systems)
+assert len(set(map(anchor, ports))) == total
+for p in ports:
+    assert all(p[k] for k in ('origin','game','requirements','notes','next_test'))
+    assert p['tier'] in TIERS and p['evidence'] in BADGES
+    for key in ('source','patcher','discussion'):
+        if key in p:
+            u = urlsplit(p[key])
+            assert u.scheme == 'https' and u.hostname and not u.username, p
+
+
+def page(file, title, desc, body, photo='gp2.png'):
+    path = '' if file == 'index.html' else file
+    paths.append(path)
+    url = BASE + path
     (ROOT/file).write_text(f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{h(title)}</title><meta name="description" content="{h(description)}">
+<title>{h(title)}</title><meta name="description" content="{h(desc)}">
 <link rel="canonical" href="{url}"><meta property="og:type" content="website">
-<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(description)}">
-<meta property="og:url" content="{url}"><link rel="stylesheet" href="style.css">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}images/{photo}">
+<link rel="stylesheet" href="style.css?v=3">
 </head><body>
-<header><nav><span>{link('index.html','Tech Nasty / Retro Port Index')}</span>{link('evidence.html','How I rate evidence')}{link(REPO,'GitHub ↗')}</nav>
+<header><nav>{link('index.html','Retro Port Index')}{link('all.html','All ports')}{link('coverage.html','Coverage')}{link(REPO,'GitHub ↗')}</nav>
 {body}
-<div class="end">Sources checked {CHECKED}. Reports apply to the builds and hardware named. {link(REPO+'/issues/new','Add a port or report a test')} · {link('ports.json','Download JSON')}</div>
+<div class="end">{link('index.html','Systems')} {link('evidence.html','Test reports')} {link('credits.html','Image credits')} {link(REPO+'/issues/new','Suggest a port ↗')} {link('ports.json','JSON')}<br>Updated December 17, 2026</div>
 </main></body></html>
 """)
 
 
-def systems():
-    return '<div class="links">' + ''.join(link(slug+'.html',('PortMaster' if name.startswith('PortMaster') else name)+' · '+str(counts[name])) for name,(slug,_,_) in SYSTEMS.items()) + '</div>'
+def shot(t, name):
+    img, device, _ = SHOTS[t,name]
+    return f'<a class="shot" href="images/{img}.png"><img loading="lazy" src="images/{img}.png" alt="{h(name)} gameplay"><span>{h(name)} · {device}</span></a>'
 
 
-def cards(rows,system_page):
-    return '\n'.join(card(r,system_page) for r in rows)
+def tile(t):
+    s = systems[t]
+    n = counts[t]
+    return f"""<a class="tile" href="{slug(t)}.html"><img loading="lazy" alt="" src="images/{s['image']}">
+<strong>{h(s['title'])}</strong><small>{n} port{'s' if n!=1 else ''}</small></a>"""
 
 
-assert len(set(map(anchor,ports))) == total
-options = ''.join(f'<option value="{h(k)}">{h(k)} ({v})</option>' for k,v in sorted(counts.items()))
-description = f'Browse {total} retro game ports for {len(counts)} targets. Find the original files you need, setup instructions and real hardware reports for console and handheld ports.'
-ready = sum(r.get('ready',False) for r in ports)
-page('index.html','Retro Port Index | Retro game ports for consoles, handhelds and PC',description,f"""
-<h1>Retro Port Index<span>.</span></h1>
-<p><strong>{games} games · {total} ports</strong> &nbsp; Pick a system. Check your copy. See how far someone got on real hardware.</p>
-{systems()}</header><main>
-<form hidden>
-<div class="filters">
-<label>Game, file or loader<input type="search" name="q" placeholder="Try Sonic CD, SAROO or Swiss"></label>
-<label>Play on<select name="on"><option value="">All {len(counts)} targets</option>{options}</select></label>
-<label>Evidence<select name="proof"><option value="">All records</option><option value="Console">Console report</option><option value="Emulator">Emulator report only</option><option value="Setup">Setup notes only</option></select></label>
-<label>Order<select name="sort"><option value="">Game A to Z</option><option value="system">System A to Z</option><option value="kind">Reports first</option></select></label>
-</div>
-<div class="tools row"><label><input type="checkbox" name="ready" value="1">Ready to run on PortMaster ({ready}, including demos)</label>
-<button type="button" id="clear">Clear filters</button></div></form>
-<aside class="row"><span id="count" aria-live="polite">{total} of {total} ports</span>{link(REPO+'/issues/new','Suggest a port ↗')}</aside>
-<p id="empty" hidden>No matching port. Clear filters to see all ports.</p>
-<section data-sort="">{cards(ports,False)}</section>
-<script src="filter.js"></script>""")
-for system,(slug,title,description) in SYSTEMS.items():
-    rows = [r for r in ports if r['target']==system]
-    page(slug+'.html',f'{title} game ports | Retro Port Index',description,f"""
-<h1>{h(title)} ports<span>.</span></h1><p>{h(description)}</p>
-<div class="links">{link('index.html','← All ports')}{link('evidence.html','Reading the reports')}</div>
-</header><main><section>{cards(rows,True)}</section>{systems()}""")
+def card(p, full=False):
+    t, name, source = p['target'], p['game'], p['source']
+    links = [link(source,author(p)+' ↗')]
+    if 'patcher' in p:
+        links.append(link(p['patcher'],'Patcher ↗'))
+    if 'discussion' in p:
+        links.append(link(p['discussion'],'Reddit discussion ↗'))
+    if urlsplit(source).hostname=='portmaster.games':
+        pkg = parse_qs(urlsplit(source).query)['name'][0]
+        links.append(link('https://github.com/PortsMaster/PortMaster-New/tree/main/ports/'+pkg,'Package ↗'))
+    key = anchor(p)
+    url = (slug(t)+'.html' if full else '')+'#'+key
+    model = ' · PSP-1000 '+MODELS[p['model']] if t=='PSP' else ''
+    img = shot(t,name) if (t,name) in SHOTS else ''
+    return f"""<article id="{key}" data-kind="{p['evidence']}" data-system="{h(t)}" data-ready="{int(bool(p.get('ready')))}">
+<small>{h(p['origin'])} → {h(t)}</small><h2>{link(url,name)}</h2>
+<b>{TIERS[p['tier']]}{model}</b>{img}
+<h3>What you need</h3><p>{h(p['requirements'])}</p>
+<h3>{BADGES[p['evidence']]}</h3><p>{h(p['notes'])}</p>
+<details><summary>Next test</summary><p>{h(p['next_test'])}</p></details>
+<footer>{' '.join(links)} {link("#tier-"+str(p["tier"]),"↑ List") if not full and counts[t]>10 else ""}</footer></article>"""
+
+
+def listing(t, rows):
+    psp = t == 'PSP'
+    out = ''
+    if psp:
+        out = f'<p>PSP-1000 support is based on {link(THREAD,"the r/PSP megathread")} and project notes. These are reported compatibility claims. Experimental builds still need hardware tests.</p>'
+    if len(rows)>10:
+        out += '<div class="links">'+''.join(link('#tier-'+str(n),label) for n,label in TIERS.items() if any(p['tier']==n for p in rows))+'</div>'
+    for tier, label in TIERS.items():
+        subset = [p for p in rows if p['tier']==tier]
+        if not subset:
+            continue
+        heads = ['Game','Project','PSP-1000' if psp else 'Evidence']
+        out += f'<h2 id="tier-{tier}">{label} <small>{len(subset)}</small></h2><table><thead><tr>'+''.join(f'<th>{k}</th>' for k in heads)+'</tr></thead><tbody>'
+        for p in subset:
+            status = MODELS[p['model']] if psp else BADGES[p['evidence']]
+            out += f"""<tr><td>{link('#'+anchor(p),p['game'])}</td><td>{link(p['source'],author(p))}</td><td>{status}</td></tr>"""
+        out += '</tbody></table>'
+    return out
+
+
+jumps = ''.join(link('#'+g.lower(),g) for g in groups)
+tiles = ''
+for g in groups:
+    names = sorted((t for t in systems if systems[t]['group']==g),key=lambda t:systems[t]['title'].lower())
+    tiles += f'<h2 id="{g.lower()}">{g} <small>{len(names)}</small></h2><div class="tiles">'+''.join(map(tile,names))+'</div>'
+gallery = ''.join(shot(*k) for k in SHOTS)
+desc = f'Browse {total} fan ports, source ports and homebrew projects by system. Find game files, installation notes and hardware reports.'
+page('index.html','Retro Port Index | Console, handheld and PC game ports',desc,f"""
+<h1>Browse by system</h1><div class="links">{jumps}{link('#screenshots','Screenshots')}{link('all.html',f'All {total} ports →')}</div>
+</header><main>{tiles}<h2 id="screenshots">Gameplay screenshots</h2><div class="cards">{gallery}</div>
+<script src="filter.js?v=3"></script>""")
+page('all.html','All retro game ports | Retro Port Index',desc,f"""
+<h1>All {total} ports</h1></header><main><p hidden id="result"></p>
+<div class="cards">{''.join(card(p,True) for p in ports)}</div><script src="filter.js?v=3"></script>""")
+for t,s in systems.items():
+    rows = [p for p in ports if p['target']==t]
+    title = s['title']
+    summary = f'Installation notes and project links for {title} games including '+', '.join(p['game'] for p in rows[:3])+'.'
+    page(slug(t)+'.html',title+' game ports | Retro Port Index',summary,f"""
+<div class="intro"><img src="images/{s['image']}" alt=""><div>{link('index.html#'+s['group'].lower(),'← '+s['group'])}
+<h1>{h(title)} ports</h1></div></div></header><main>{listing(t,rows)}
+<h2>Game details</h2><div class="cards">{''.join(card(p) for p in rows)}</div>""",s['image'])
 page('evidence.html','Hardware tests and evidence scores | Retro Port Index',
-     'How to tell a setup guide from a hardware test. Compare evidence for specific builds, consoles and emulators.',
-     (ROOT/'evidence.inc').read_text())
-paths = ['','evidence.html']+[v[0]+'.html' for v in SYSTEMS.values()]
+     'How to read hardware reports for specific builds, consoles and emulators.', (ROOT/'evidence.inc').read_text())
+coverage = f"""<h1>System coverage</h1></header><main class="guide"><p>I searched for ports on {len(survey)} systems from the lists of
+{link('https://en.wikipedia.org/wiki/List_of_home_video_game_consoles','home consoles')} and
+{link('https://en.wikipedia.org/wiki/List_of_handheld_game_consoles','handhelds')} on December 17, 2026.
+The index also covers systems outside those lists. A missing entry means I still need a project link. Xbox UWP support varies by model.</p>"""
+for group in ('Home','Handheld'):
+    coverage += f'<h2>{group} systems</h2><table><tr><th>System</th><th>Ports</th></tr>'
+    for name,(kind,k) in sorted(survey.items()):
+        if kind.startswith('Handheld') != (group=='Handheld'):
+            continue
+        action = link(k+'.html','View ports') if k else link(REPO+'/issues/new?title='+quote_plus(name+' port'),'Suggest a port ↗')
+        coverage += f'<tr><td>{h(name)}</td><td>{action}</td></tr>'
+    coverage += '</table>'
+page('coverage.html','Console and handheld coverage | Retro Port Index','Systems surveyed and missing ports.',coverage)
+credits = '<h1>Image credits</h1></header><main class="guide"><h2>Gameplay</h2><p>Frames from my gameplay recordings. Game artwork belongs to its respective owners.</p>'
+for (t,name),(img,device,url) in SHOTS.items():
+    credits += '<p>'+link('https://github.com/t3chnaztea/'+url,name+' · '+device)+'</p>'
+credits += '<h2>Hardware</h2><p>Images from Wikimedia Commons. Metadata removed. Each image retains its listed license. The PortMaster photo shows an example handheld.</p>'
+for t,s in systems.items():
+    lic = link(s['license_url'],s['license']) if s['license_url'] else h(s['license'])
+    credits += f"""<p>{link(s['credit'],s['title'])} · {h(s['artist'])} · {lic}</p>"""
+page('credits.html','Image credits | Retro Port Index','Sources and licenses for system photos and gameplay frames.',credits)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
     ''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in paths)+'</urlset>\n')

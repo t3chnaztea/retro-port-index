@@ -1,49 +1,46 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nintendo Switch game ports | Retro Port Index</title><meta name="description" content="Find the right game files for Perfect Dark, Duke Nukem 3D, Quake, Blood and Unreal on Switch.">
+<title>Nintendo Switch game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Nintendo Switch games including Blood, Duke Nukem 3D, Perfect Dark.">
 <link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/switch.html"><meta property="og:type" content="website">
-<meta property="og:title" content="Nintendo Switch game ports | Retro Port Index"><meta property="og:description" content="Find the right game files for Perfect Dark, Duke Nukem 3D, Quake, Blood and Unreal on Switch.">
-<meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/switch.html"><link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Nintendo Switch game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Nintendo Switch games including Blood, Duke Nukem 3D, Perfect Dark.">
+<meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/switch.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/switch.jpg">
+<link rel="stylesheet" href="style.css?v=3">
 </head><body>
-<header><nav><span><a href="index.html">Tech Nasty / Retro Port Index</a></span><a href="evidence.html">How I rate evidence</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
 
-<h1>Nintendo Switch ports<span>.</span></h1><p>Find the right game files for Perfect Dark, Duke Nukem 3D, Quake, Blood and Unreal on Switch.</p>
-<div class="links"><a href="index.html">← All ports</a><a href="evidence.html">Reading the reports</a></div>
-</header><main><section><article id="blood-switch" data-kind="Setup" data-system="Switch" data-ready="no" data-search="nintendo switch https://github.com/aagallag/NXBlood">
-<small>PC → Switch</small>
-<h2><a href="#blood-switch">Blood</a></h2><b>Setup notes only</b>
+<div class="intro"><img src="images/switch.jpg" alt=""><div><a href="index.html#handhelds">← Handhelds</a>
+<h1>Nintendo Switch ports</h1></div></div></header><main><h2 id="tier-2">Add game files <small>4</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#blood-switch">Blood</a></td><td><a href="https://github.com/aagallag/NXBlood">aagallag</a></td><td>Setup notes</td></tr><tr><td><a href="#duke-nukem-3d-switch">Duke Nukem 3D</a></td><td><a href="https://github.com/fgsfdsfgs/eduke32/releases/tag/r8093_nx_2">fgsfdsfgs</a></td><td>Setup notes</td></tr><tr><td><a href="#perfect-dark-switch">Perfect Dark</a></td><td><a href="https://github.com/fgsfdsfgs/perfect_dark">fgsfdsfgs</a></td><td>Setup notes</td></tr><tr><td><a href="#quake-switch">Quake</a></td><td><a href="https://github.com/fgsfdsfgs/QuakespasmNX">fgsfdsfgs</a></td><td>Setup notes</td></tr></tbody></table><h2 id="tier-3">Convert or patch files <small>1</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#unreal-switch">Unreal</a></td><td><a href="https://github.com/fgsfdsfgs/unreal_nx">fgsfdsfgs</a></td><td>Setup notes</td></tr></tbody></table>
+<h2>Game details</h2><div class="cards"><article id="blood-switch" data-kind="Setup" data-system="Switch" data-ready="0">
+<small>PC → Switch</small><h2><a href="#blood-switch">Blood</a></h2>
+<b>Add game files</b>
 <h3>What you need</h3><p>Blood 1.21 data files per the NXBlood checklist. Create nblood at the root of the SD card.</p>
-<h3>What we know</h3><p>Include the project’s nblood.pk3 alongside the game data. Check the RFF and ART filenames.</p>
+<h3>Setup notes</h3><p>Include the project’s nblood.pk3 alongside the game data. Check the RFF and ART filenames.</p>
 <details><summary>Next test</summary><p>Start the first episode. Check music and save loading.</p></details>
-<footer><a href="https://github.com/aagallag/NXBlood">aagallag ↗</a></footer></article>
-<article id="duke-nukem-3d-switch" data-kind="Setup" data-system="Switch" data-ready="no" data-search="nintendo switch https://github.com/fgsfdsfgs/eduke32/releases/tag/r8093_nx_2">
-<small>PC → Switch</small>
-<h2><a href="#duke-nukem-3d-switch">Duke Nukem 3D</a></h2><b>Setup notes only</b>
+<footer><a href="https://github.com/aagallag/NXBlood">aagallag ↗</a> </footer></article><article id="duke-nukem-3d-switch" data-kind="Setup" data-system="Switch" data-ready="0">
+<small>PC → Switch</small><h2><a href="#duke-nukem-3d-switch">Duke Nukem 3D</a></h2>
+<b>Add game files</b>
 <h3>What you need</h3><p>Copy DUKE3D.GRP and DUKE3D.RTS if present to sdmc:/switch/eduke32/.</p>
-<h3>What we know</h3><p>For r8093_nx_2, exit through the game menu to save settings. Restart hbmenu before relaunching to avoid a reported crash.</p>
+<h3>Setup notes</h3><p>For r8093_nx_2, exit through the game menu to save settings. Restart hbmenu before relaunching to avoid a reported crash.</p>
 <details><summary>Next test</summary><p>Change one setting, quit through the menu and verify it persists.</p></details>
-<footer><a href="https://github.com/fgsfdsfgs/eduke32/releases/tag/r8093_nx_2">fgsfdsfgs ↗</a></footer></article>
-<article id="perfect-dark-switch" data-kind="Setup" data-system="Switch" data-ready="no" data-search="nintendo switch https://github.com/fgsfdsfgs/perfect_dark">
-<small>Nintendo 64 → Switch</small>
-<h2><a href="#perfect-dark-switch">Perfect Dark</a></h2><b>Setup notes only</b>
+<footer><a href="https://github.com/fgsfdsfgs/eduke32/releases/tag/r8093_nx_2">fgsfdsfgs ↗</a> </footer></article><article id="perfect-dark-switch" data-kind="Setup" data-system="Switch" data-ready="0">
+<small>Nintendo 64 → Switch</small><h2><a href="#perfect-dark-switch">Perfect Dark</a></h2>
+<b>Add game files</b>
 <h3>What you need</h3><p>Match the N64 ROM region to the Switch build. US example: pd.ntsc-final.z64.</p>
-<h3>What we know</h3><p>The archive has separate US, PAL and Japanese folders. The ROM belongs inside the selected data directory.</p>
+<h3>Setup notes</h3><p>The archive has separate US, PAL and Japanese folders. The ROM belongs inside the selected data directory.</p>
 <details><summary>Next test</summary><p>Record region and build. Test control input in the first mission.</p></details>
-<footer><a href="https://github.com/fgsfdsfgs/perfect_dark">fgsfdsfgs ↗</a></footer></article>
-<article id="quake-switch" data-kind="Setup" data-system="Switch" data-ready="no" data-search="nintendo switch https://github.com/fgsfdsfgs/QuakespasmNX">
-<small>PC → Switch</small>
-<h2><a href="#quake-switch">Quake</a></h2><b>Setup notes only</b>
+<footer><a href="https://github.com/fgsfdsfgs/perfect_dark">fgsfdsfgs ↗</a> </footer></article><article id="quake-switch" data-kind="Setup" data-system="Switch" data-ready="0">
+<small>PC → Switch</small><h2><a href="#quake-switch">Quake</a></h2>
+<b>Add game files</b>
 <h3>What you need</h3><p>QuakespasmNX uses /switch/quakespasm/id1/ on SD. Supply pak0.pak for shareware or both pak0.pak and pak1.pak for retail.</p>
-<h3>What we know</h3><p>Mission packs have separate folders. Keep their identically named files out of id1.</p>
+<h3>Setup notes</h3><p>Mission packs have separate folders. Keep their identically named files out of id1.</p>
 <details><summary>Next test</summary><p>Load the first map and compare handheld and docked controls.</p></details>
-<footer><a href="https://github.com/fgsfdsfgs/QuakespasmNX">fgsfdsfgs ↗</a></footer></article>
-<article id="unreal-switch" data-kind="Setup" data-system="Switch" data-ready="no" data-search="nintendo switch https://github.com/fgsfdsfgs/unreal_nx">
-<small>PC → Switch</small>
-<h2><a href="#unreal-switch">Unreal</a></h2><b>Setup notes only</b>
+<footer><a href="https://github.com/fgsfdsfgs/QuakespasmNX">fgsfdsfgs ↗</a> </footer></article><article id="unreal-switch" data-kind="Setup" data-system="Switch" data-ready="0">
+<small>PC → Switch</small><h2><a href="#unreal-switch">Unreal</a></h2>
+<b>Convert or patch files</b>
 <h3>What you need</h3><p>Apply OldUnreal 227j to Unreal or Unreal Gold. Check for SystemARM.</p>
-<h3>What we know</h3><p>Copy game files into /switch/unreal/ before extracting UnrealNX there. The author warns that errors can cause crashes.</p>
+<h3>Setup notes</h3><p>Copy game files into /switch/unreal/ before extracting UnrealNX there. The author warns that errors can cause crashes.</p>
 <details><summary>Next test</summary><p>Try the first level change and record the patch version.</p></details>
-<footer><a href="https://github.com/fgsfdsfgs/unreal_nx">fgsfdsfgs ↗</a></footer></article></section><div class="links"><a href="saturn.html">Saturn · 3</a><a href="gamecube.html">GameCube · 3</a><a href="psp.html">PSP · 4</a><a href="vita.html">PS Vita · 10</a><a href="3ds.html">Nintendo 3DS · 9</a><a href="wii-u.html">Wii U · 3</a><a href="switch.html">Switch · 5</a><a href="desktop.html">Desktop · 13</a><a href="portmaster.html">PortMaster · 52</a></div>
-<div class="end">Sources checked 17 December 2026. Reports apply to the builds and hardware named. <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Add a port or report a test</a> · <a href="ports.json">Download JSON</a></div>
+<footer><a href="https://github.com/fgsfdsfgs/unreal_nx">fgsfdsfgs ↗</a> </footer></article></div>
+<div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
 </main></body></html>

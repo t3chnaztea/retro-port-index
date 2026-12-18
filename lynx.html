@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atari Lynx game ports | Retro Port Index</title><meta name="description" content="Installation notes and project links for Atari Lynx games including Pang, Super Mario Bros..">
+<link rel="canonical" href="https://t3chnaztea.github.io/retro-port-index/lynx.html"><meta property="og:type" content="website">
+<meta property="og:title" content="Atari Lynx game ports | Retro Port Index"><meta property="og:description" content="Installation notes and project links for Atari Lynx games including Pang, Super Mario Bros..">
+<meta property="og:url" content="https://t3chnaztea.github.io/retro-port-index/lynx.html"><meta property="og:image" content="https://t3chnaztea.github.io/retro-port-index/images/lynx.jpg">
+<link rel="stylesheet" href="style.css?v=3">
+</head><body>
+<header><nav><a href="index.html">Retro Port Index</a><a href="all.html">All ports</a><a href="coverage.html">Coverage</a><a href="https://github.com/t3chnaztea/retro-port-index">GitHub ↗</a></nav>
+
+<div class="intro"><img src="images/lynx.jpg" alt=""><div><a href="index.html#handhelds">← Handhelds</a>
+<h1>Atari Lynx ports</h1></div></div></header><main><h2 id="tier-4">Build from source <small>2</small></h2><table><thead><tr><th>Game</th><th>Project</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="#pang-lynx">Pang</a></td><td><a href="https://github.com/pwsqrd/lynx_pang">pwsqrd</a></td><td>Setup notes</td></tr><tr><td><a href="#super-mario-bros-lynx">Super Mario Bros.</a></td><td><a href="https://github.com/pwsqrd/lynx_smb">pwsqrd</a></td><td>Setup notes</td></tr></tbody></table>
+<h2>Game details</h2><div class="cards"><article id="pang-lynx" data-kind="Setup" data-system="Atari Lynx" data-ready="0">
+<small>Amiga → Atari Lynx</small><h2><a href="#pang-lynx">Pang</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Place the 1990 Amiga ADF in rom/ and run build.sh or build-windows.bat with Docker.</p>
+<h3>Setup notes</h3><p>The first build compiles llvm-mos. The output is Pang.lnx.</p>
+<details><summary>Next test</summary><p>Clear two stages on a Lynx and check collision detection on small bubbles.</p></details>
+<footer><a href="https://github.com/pwsqrd/lynx_pang">pwsqrd ↗</a> </footer></article><article id="super-mario-bros-lynx" data-kind="Setup" data-system="Atari Lynx" data-ready="0">
+<small>NES → Atari Lynx</small><h2><a href="#super-mario-bros-lynx">Super Mario Bros.</a></h2>
+<b>Build from source</b>
+<h3>What you need</h3><p>Put Super Mario Bros (JU) (PRG 0).nes in rom/ and build smb.lnx with Docker.</p>
+<h3>Setup notes</h3><p>The original game logic runs on the Lynx 65C02 processor.</p>
+<details><summary>Next test</summary><p>Check scrolling and audio when entering the underground section of World 1-1.</p></details>
+<footer><a href="https://github.com/pwsqrd/lynx_smb">pwsqrd ↗</a> </footer></article></div>
+<div class="end"><a href="index.html">Systems</a> <a href="evidence.html">Test reports</a> <a href="credits.html">Image credits</a> <a href="https://github.com/t3chnaztea/retro-port-index/issues/new">Suggest a port ↗</a> <a href="ports.json">JSON</a><br>Updated December 17, 2026</div>
+</main></body></html>

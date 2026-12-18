@@ -1,0 +1,614 @@
+{
+  "Microvision": [
+    "Handheld",
+    null
+  ],
+  "Entex Select-A-Game": [
+    "Handheld",
+    null
+  ],
+  "Entex Adventure Vision": [
+    "Handheld",
+    null
+  ],
+  "Palmtex Portable Videogame System": [
+    "Handheld",
+    null
+  ],
+  "Digi Casse": [
+    "Handheld",
+    null
+  ],
+  "Epoch Game Pocket Computer": [
+    "Handheld",
+    null
+  ],
+  "Etch A Sketch Animator 2000": [
+    "Handheld",
+    null
+  ],
+  "Game Boy": [
+    "Handheld",
+    "gb"
+  ],
+  "Atari Lynx": [
+    "Handheld",
+    "lynx"
+  ],
+  "Game Gear": [
+    "Handheld",
+    "game-gear"
+  ],
+  "TurboExpress": [
+    "Handheld",
+    null
+  ],
+  "Gamate": [
+    "Handheld",
+    null
+  ],
+  "Game Master": [
+    "Handheld",
+    null
+  ],
+  "Watara Supervision": [
+    "Handheld",
+    null
+  ],
+  "Mega Duck": [
+    "Handheld",
+    "mega-duck"
+  ],
+  "Nomad": [
+    "Handheld",
+    null
+  ],
+  "Design Master Senshi Mangajukuu": [
+    "Handheld",
+    null
+  ],
+  "Game.com": [
+    "Handheld",
+    null
+  ],
+  "Game Boy Color": [
+    "Handheld",
+    "gbc"
+  ],
+  "Neo Geo Pocket": [
+    "Handheld",
+    null
+  ],
+  "WonderSwan": [
+    "Handheld",
+    "ws"
+  ],
+  "Cybiko": [
+    "Handheld",
+    null
+  ],
+  "Game Boy Advance": [
+    "Handheld",
+    "gba"
+  ],
+  "GP32": [
+    "Handheld",
+    "gp32"
+  ],
+  "P/ECE": [
+    "Handheld",
+    null
+  ],
+  "N-Gage": [
+    "Handheld",
+    "ngage"
+  ],
+  "GameKing": [
+    "Handheld",
+    null
+  ],
+  "Tapwave Zodiac": [
+    "Handheld",
+    null
+  ],
+  "Nintendo DS": [
+    "Handheld",
+    "ds"
+  ],
+  "PlayStation Portable": [
+    "Handheld",
+    "psp"
+  ],
+  "Gizmondo": [
+    "Handheld",
+    "giz"
+  ],
+  "GP2X": [
+    "Handheld",
+    "gp2x"
+  ],
+  "Dingoo A320": [
+    "Handheld",
+    "dingoo"
+  ],
+  "GP2X Wiz": [
+    "Handheld",
+    "wiz"
+  ],
+  "Pandora": [
+    "Handheld",
+    "pandora"
+  ],
+  "CAANOO": [
+    "Handheld",
+    null
+  ],
+  "Nintendo 3DS": [
+    "Handheld",
+    "3ds"
+  ],
+  "PlayStation Vita": [
+    "Handheld",
+    "vita"
+  ],
+  "Neo Geo X": [
+    "Handheld",
+    null
+  ],
+  "Game Gadget": [
+    "Handheld",
+    null
+  ],
+  "GCW Zero": [
+    "Handheld",
+    "gcw"
+  ],
+  "Nvidia Shield Portable": [
+    "Handheld",
+    null
+  ],
+  "GPD XD": [
+    "Handheld",
+    null
+  ],
+  "Arduboy": [
+    "Handheld",
+    "arduboy"
+  ],
+  "GPD Win": [
+    "Handheld",
+    null
+  ],
+  "Nintendo Switch": [
+    "Hybrid",
+    "switch"
+  ],
+  "Evercade": [
+    "Handheld",
+    null
+  ],
+  "Analogue Pocket": [
+    "Handheld",
+    "pocket"
+  ],
+  "Ayaneo": [
+    "Handheld",
+    null
+  ],
+  "Steam Deck": [
+    "Handheld",
+    null
+  ],
+  "Thumby": [
+    "Handheld",
+    "thumby"
+  ],
+  "Playdate": [
+    "Handheld",
+    "playdate"
+  ],
+  "Ayaneo 2": [
+    "Handheld",
+    null
+  ],
+  "ROG Ally": [
+    "Handheld",
+    null
+  ],
+  "TECNO Pocket Go": [
+    "Handheld",
+    null
+  ],
+  "Nintendo Switch 2": [
+    "Hybrid",
+    null
+  ],
+  "ROG Xbox Ally": [
+    "Handheld",
+    null
+  ],
+  "Channel F": [
+    "Console",
+    "channel-f"
+  ],
+  "RCA Studio II": [
+    "Console",
+    null
+  ],
+  "Bally Astrocade": [
+    "Console",
+    "bally"
+  ],
+  "Atari 2600 / Video Computer System": [
+    "Console",
+    "2600"
+  ],
+  "APF-MP1000": [
+    "Console",
+    null
+  ],
+  "Champion 2711": [
+    "Console",
+    null
+  ],
+  "Interton VC 4000": [
+    "Console",
+    null
+  ],
+  "1292 Advanced Programmable Video System": [
+    "Console",
+    null
+  ],
+  "Odyssey 2": [
+    "Console",
+    "odyssey"
+  ],
+  "APF Imagination Machine": [
+    "Console",
+    null
+  ],
+  "Bandai Super Vision 8000": [
+    "Console",
+    null
+  ],
+  "Intellivision": [
+    "Console",
+    "intellivision"
+  ],
+  "VTech CreatiVision": [
+    "Console",
+    null
+  ],
+  "Cassette Vision": [
+    "Console",
+    null
+  ],
+  "Arcadia 2001 and its variants and clones": [
+    "Console",
+    null
+  ],
+  "ColecoVision": [
+    "Console",
+    "coleco"
+  ],
+  "Atari 5200": [
+    "Console",
+    "5200"
+  ],
+  "Vectrex": [
+    "Console",
+    "vectrex"
+  ],
+  "Compact Vision TV Boy": [
+    "Console",
+    null
+  ],
+  "Videopac+ G7400": [
+    "Console",
+    null
+  ],
+  "My Vision": [
+    "Console",
+    null
+  ],
+  "Pyuuta Jr.": [
+    "Console",
+    null
+  ],
+  "SG-1000": [
+    "Console",
+    "sg"
+  ],
+  "NES/Family Computer": [
+    "Console",
+    "nes"
+  ],
+  "PV-1000": [
+    "Console",
+    null
+  ],
+  "Super Cassette Vision": [
+    "Console",
+    null
+  ],
+  "Bridge Companion": [
+    "Console",
+    null
+  ],
+  "Video Art": [
+    "Console",
+    null
+  ],
+  "Zemmix": [
+    "Console",
+    null
+  ],
+  "Sega Mark III/Master System": [
+    "Console",
+    "master-system"
+  ],
+  "Family Computer Disk System": [
+    "Console",
+    null
+  ],
+  "Videosmarts": [
+    "Console",
+    null
+  ],
+  "Atari 7800": [
+    "Console",
+    "7800"
+  ],
+  "Atari XEGS": [
+    "Console",
+    null
+  ],
+  "Video Challenger": [
+    "Console",
+    null
+  ],
+  "Action Max": [
+    "Console",
+    null
+  ],
+  "View-Master Interactive Vision": [
+    "Console",
+    null
+  ],
+  "Terebikko": [
+    "Console",
+    null
+  ],
+  "VTech Socrates": [
+    "Console",
+    null
+  ],
+  "Video Driver": [
+    "Console",
+    null
+  ],
+  "GX4000": [
+    "Console",
+    null
+  ],
+  "Commodore 64 Games System": [
+    "Console",
+    null
+  ],
+  "PC Engine/TurboGrafx-16": [
+    "Console",
+    "pce"
+  ],
+  "Sega Genesis/Mega Drive": [
+    "Console",
+    "genesis"
+  ],
+  "TurboGrafx-CD/CD-ROM²": [
+    "Console",
+    "turbocd"
+  ],
+  "PC Engine2/SuperGrafx": [
+    "Console",
+    "supergrafx"
+  ],
+  "Neo Geo AES": [
+    "Console",
+    "ng"
+  ],
+  "Super NES/Super Famicom": [
+    "Console",
+    "snes"
+  ],
+  "CDTV": [
+    "Console",
+    null
+  ],
+  "CD-i": [
+    "Console",
+    "cdi"
+  ],
+  "Sega CD/Mega-CD": [
+    "Console",
+    "sega-cd"
+  ],
+  "Picno": [
+    "Console",
+    null
+  ],
+  "Video Information System": [
+    "Console",
+    null
+  ],
+  "FM Towns Marty": [
+    "Console",
+    null
+  ],
+  "Sega Pico": [
+    "Console",
+    null
+  ],
+  "Pioneer LaserActive": [
+    "Console",
+    null
+  ],
+  "Amiga CD32": [
+    "Console",
+    "amiga"
+  ],
+  "3DO": [
+    "Console",
+    "3do"
+  ],
+  "Atari Jaguar": [
+    "Console",
+    "jaguar"
+  ],
+  "CPS Changer": [
+    "Console",
+    null
+  ],
+  "Neo Geo CD": [
+    "Console",
+    "neo-cd"
+  ],
+  "Playdia": [
+    "Console",
+    null
+  ],
+  "32X": [
+    "Console",
+    "32x"
+  ],
+  "Sega Saturn": [
+    "Console",
+    "saturn"
+  ],
+  "PlayStation": [
+    "Console",
+    "ps1"
+  ],
+  "PC-FX": [
+    "Console",
+    "pcfx"
+  ],
+  "Pippin": [
+    "Console",
+    null
+  ],
+  "Satellaview": [
+    "Console",
+    null
+  ],
+  "Atari Jaguar CD": [
+    "Console",
+    "jagcd"
+  ],
+  "Casio Loopy": [
+    "Console",
+    null
+  ],
+  "Super A'Can": [
+    "Console",
+    null
+  ],
+  "Nintendo 64": [
+    "Console",
+    "n64"
+  ],
+  "Dreamcast": [
+    "Console",
+    "dreamcast"
+  ],
+  "Nintendo 64DD": [
+    "Console",
+    null
+  ],
+  "Nuon": [
+    "Console",
+    "nuon"
+  ],
+  "PlayStation 2": [
+    "Console",
+    "ps2"
+  ],
+  "GameCube": [
+    "Console",
+    "gamecube"
+  ],
+  "Xbox": [
+    "Console",
+    "xbox"
+  ],
+  "Xavix PORT": [
+    "Console",
+    null
+  ],
+  "V.Smile": [
+    "Console",
+    null
+  ],
+  "Advanced Pico Beena": [
+    "Console",
+    null
+  ],
+  "V.Smile Baby Infant Development System": [
+    "Console",
+    null
+  ],
+  "Game Wave Family Entertainment System": [
+    "Console",
+    null
+  ],
+  "Xbox 360": [
+    "Console",
+    "xbox-360"
+  ],
+  "V.Flash": [
+    "Console",
+    null
+  ],
+  "HyperScan": [
+    "Console",
+    null
+  ],
+  "PlayStation 3": [
+    "Console",
+    "ps3"
+  ],
+  "Wii": [
+    "Console",
+    "wii"
+  ],
+  "Zeebo": [
+    "Console",
+    null
+  ],
+  "Wii U": [
+    "Console",
+    "wii-u"
+  ],
+  "PlayStation 4": [
+    "Console",
+    "ps4"
+  ],
+  "Xbox One": [
+    "Console",
+    "xbox-one"
+  ],
+  "Xbox Series X/S": [
+    "Console",
+    "xbox-one"
+  ],
+  "PlayStation 5": [
+    "Console",
+    "ps5"
+  ],
+  "Evercade VS": [
+    "Console",
+    null
+  ],
+  "Nex Playground": [
+    "Console",
+    null
+  ]
+}
